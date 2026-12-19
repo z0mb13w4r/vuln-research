@@ -8,7 +8,7 @@
 | Firmware Version: | v3.1.0.956_24022103 |
 | Updated Date: | 22 Feb. 2024 Updated |
 
-##Note & What's New:
+## Release Notes
 
-1. Optimize related network protocols and some known bugs.
+1. Optimised related network protocols and fixed some known bugs.
 
