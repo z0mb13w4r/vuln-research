@@ -1,7 +1,7 @@
 # v3.1.0.956_24022103
 
 | Title | Description |
-| ----- | ----------- |
+| --- | --- |
 | Product: | RLC-810A |
 | File: | RLC_810A_956_24022103.zip |
 | Hardware Version: | IPC_523128M8MP |
