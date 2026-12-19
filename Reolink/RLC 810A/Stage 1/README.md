@@ -23,3 +23,41 @@
 | Infrared Night Vision: | 30 meters (100ft) (LED: 18pcs/14mil/850nm) |
 | Audio: | Audio recording |
 
+| Power |    |
+| ----- | -- |
+| PoE: | IEEE 802.3af, 48V Active |
+| DC Power: | DC 12.0V⎓1A, <12W |
+
+| Interface |    |
+| --------- | -- |
+| Power: | DC power port |
+| System: | Reset button |
+| Ethernet: | One 10M/100Mbps; RJ45 |
+| Storage: | microSD card slot (support up to 512GB) |
+| Audio: | Built-in microphone |
+
+| Software Features |    |
+| ----------------- | -- |
+| Frame Rate: | Mainstream: 2fps - 25fps (default: 25fps) |
+| | Substream: 4fps - 15fps (default: 10fps) |
+| Code Rate: | Mainstream: 4096Kbps - 8192Kbps (default: 6144Kbps) |
+| | Substream: 64Kbps - 512Kbps (default: 256Kbps) |
+| Browser Supported: | Edge, Chrome, Firefox, Safari |
+| OS Supported: | PC: Windows, Mac OS; Smartphone: iOS, Android |
+| Smart Alarm: | Motion detection; Person/vehicle/animal detection |
+| Record Modes: | Motion-triggered recording (default); Scheduled recording; 24/7 recording |
+| Protocol & Standard: | HTTPS, SSL, TCP/IP, UDP, HTTP, IPv4, UPnP, RTSP, RTMP, SMTP, NTP, DHCP, DNS, DDNS, FTP, P2P |
+| Maximal User Access: | 20 users (1 admin account & 19 user accounts); support up to 12 simultaneous video streams (10 substreams & 2 mainstreams) |
+| Smart Home: | Google Assistant |
+
+| Working Environment |    |
+| ------------------- | -- |
+| Operating Temperature: | -10°C - +55°C (14°F - 131°F) |
+| Humidity: | 10% - 90% |
+| Weatherproof: | IP67 |
+
+| Size & Weight |    |
+| ------------- | -- |
+| Dimensions: | 60 x 66 x 192mm |
+| Weight: | 485.5g |
+
