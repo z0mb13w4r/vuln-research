@@ -3,7 +3,7 @@ firmwalker-ng.sh v1.3
 [00;32mls -al rootfs/etc/:[00m
 total 112
 drwxrwxr-x  6 remnux remnux 4096 Oct  5 04:47 .
-drwxrwxr-x 14 remnux remnux 4096 Dec 20 10:51 ..
+drwxrwxr-x 14 remnux remnux 4096 Dec 20 15:23 ..
 -rw-rw-r--  1 remnux remnux  293 Feb 21  2024 application.dtb
 -rw-rw-r--  1 remnux remnux   43 Feb 21  2024 bootchartd.conf
 -rw-rw-r--  1 remnux remnux   75 Feb 21  2024 firmware.info
@@ -647,17 +647,17 @@ PROCESS_ACCOUNTING="yes"
 [00;32mls -al rootfs/proc/:[00m
 total 8
 drwxrwxr-x  2 remnux remnux 4096 Feb 21  2024 .
-drwxrwxr-x 14 remnux remnux 4096 Dec 20 10:51 ..
+drwxrwxr-x 14 remnux remnux 4096 Dec 20 15:23 ..
 
 [00;32mls -al rootfs/root/:[00m
 total 8
 drwxrwxr-x  2 remnux remnux 4096 Feb 21  2024 .
-drwxrwxr-x 14 remnux remnux 4096 Dec 20 10:51 ..
+drwxrwxr-x 14 remnux remnux 4096 Dec 20 15:23 ..
 
 [00;32mls -al rootfs/bin/:[00m
 total 960
 drwxrwxr-x  2 remnux remnux   4096 Feb 21  2024 .
-drwxrwxr-x 14 remnux remnux   4096 Dec 20 10:51 ..
+drwxrwxr-x 14 remnux remnux   4096 Dec 20 15:23 ..
 lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 ash -> busybox
 -rw-rw-r--  1 remnux remnux 830544 Feb 21  2024 busybox
 lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 cat -> busybox
@@ -796,6 +796,8 @@ rootfs/mnt/src/sensor/sen_os12d40.cfg
 rootfs/mnt/src/sensor/sen_imx415.cfg
 rootfs/mnt/src/sensor/sen_sc8238.cfg
 rootfs/mnt/src/sensor/sen_os05a10.cfg
+rootfs/mnt/src/sensor/sensor.dtb
+rootfs/etc/application.dtb
 
 [00;33m### DATABASE RELATED FILES ###############################[00m
 
@@ -859,7 +861,6 @@ rootfs/usr/sbin/ddns/ddnsrun.swann:config
 
 [00;33m### WEB SERVERS ##########################################[00m
 rootfs/usr/sbin/httpd
-
 
 
 [00;33m### COMMAND INJECTION FUNCTIONS ##########################[00m
