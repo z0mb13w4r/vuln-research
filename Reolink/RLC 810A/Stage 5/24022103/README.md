@@ -118,4 +118,38 @@ find rootfs/ -name "telnet"
 
 ![find telnet](IMAGE-20.png)
 
+```bash
+find rootfs/ -name "telnetd"
+```
+
+![find telnet](IMAGE-21.png)
+
+```bash
+find rootfs/ -name "ftpget"
+```
+
+![find ftpget](IMAGE-22.png)
+
+```bash
+find rootfs/ -name "ftpput"
+```
+
+![find ftpput](IMAGE-23.png)
+
+```bash
+grep -sRIEho '[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}' --exclude-dir='dev' rootfs/ | sort -u
+```
+![grep ip](IMAGE-24.png)
+
+```bash
+grep -sRIEoh '(http|https)://[^/"]+' --exclude-dir='dev' rootfs/ | sort -u
+```
+
+![grep http](IMAGE-25.png)
+
+```bash
+grep -sRIEoh '([[:alnum:]_.-]+@[[:alnum:]_.-]+?\.[[:alpha:].]{2,6})' "$@" --exclude-dir='dev' rootfs/ | sort -u
+```
+
+![grep email](IMAGE-26.png)
 
