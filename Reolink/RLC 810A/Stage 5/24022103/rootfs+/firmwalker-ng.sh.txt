@@ -1,0 +1,947 @@
+firmwalker-ng.sh v1.3
+[00;33m### SYSTEM FILES #########################################[00m
+[00;32mls -al rootfs/etc/:[00m
+total 112
+drwxrwxr-x  6 remnux remnux 4096 Oct  5 04:47 .
+drwxrwxr-x 14 remnux remnux 4096 Dec 20 10:51 ..
+-rw-rw-r--  1 remnux remnux  293 Feb 21  2024 application.dtb
+-rw-rw-r--  1 remnux remnux   43 Feb 21  2024 bootchartd.conf
+-rw-rw-r--  1 remnux remnux   75 Feb 21  2024 firmware.info
+-rw-rw-r--  1 remnux remnux  414 Feb 21  2024 fstab
+-rw-rw-r--  1 remnux remnux   10 Feb 21  2024 group
+-rw-rw-r--  1 remnux remnux    9 Feb 21  2024 hostname
+-rw-rw-r--  1 remnux remnux   25 Feb 21  2024 hosts
+-rw-rw-r--  1 remnux remnux 3016 Feb 21  2024 inetd.conf
+drwxrwxr-x  2 remnux remnux 4096 Feb 21  2024 init.d
+-rw-rw-r--  1 remnux remnux 3466 Feb 21  2024 inittab
+-rw-rw-r--  1 remnux remnux  119 Feb 21  2024 localtime
+drwxrwxr-x  2 remnux remnux 4096 Feb 21  2024 mdev-script
+-rw-rw-r--  1 remnux remnux  930 Feb 21  2024 mdev.conf
+drwxrwxr-x  2 remnux remnux 4096 Feb 21  2024 network
+-rw-rw-r--  1 remnux remnux   42 Feb 21  2024 passwd
+-rw-rw-r--  1 remnux remnux  774 Feb 21  2024 profile
+-rw-rw-r--  1 remnux remnux 1803 Feb 21  2024 profile_prjcfg
+lrwxrwxrwx  1 remnux remnux    9 Oct  5 04:47 resolv.conf -> /dev/null
+-rw-rw-r--  1 remnux remnux  666 Feb 21  2024 services
+-rw-rw-r--  1 remnux remnux 2057 Feb 21  2024 sysctl.conf
+drwxrwxr-x  2 remnux remnux 4096 Feb 21  2024 timezone
+-rw-rw-r--  1 remnux remnux 4197 Feb 21  2024 udhcpd.conf
+-rw-rw-r--  1 remnux remnux 4206 Feb 21  2024 udhcpdw.conf
+-rw-rw-r--  1 remnux remnux 2387 Feb 21  2024 wifiap_wpa2.conf
+-rw-rw-r--  1 remnux remnux  110 Feb 21  2024 wpa_supplicant.conf
+
+[00;32mcat rootfs/etc/hostname:[00m
+BAICHUAN
+
+[00;32mcat rootfs/etc/hosts:[00m
+127.0.0.1    localhost
+
+[00;32mcat rootfs/etc/fstab:[00m
+proc		/proc			proc	defaults	0	0
+sysfs		/sys			sysfs	defaults	0	0
+tmpfs		/dev			tmpfs	defaults	0	0
+tmpfs           /tmp                    tmpfs   defaults,noatime,nosuid,nodev,exec,mode=1777,size=5M 0 0
+tmpfs		/var/run		tmpfs	defaults,rw,nosuid,mode=0755	0	0
+tmpfs       /mnt/tmp                    tmpfs   defaults,noatime,nosuid,nodev,exec,mode=1777,size=20M 0 0 
+debugfs		/sys/kernel/debug	debugfs	defaults	0	0
+
+[00;32mcat rootfs/etc/group:[00m
+root:x:0:
+
+[00;32mcat rootfs/etc/passwd:[00m
+root:XF4sg5T82tV4k:0:0:root:/root:/bin/sh
+
+[00;32mcat rootfs/etc/inetd.conf:[00m
+# /etc/inetd.conf:  see inetd(8) for further informations.
+#
+# Internet server configuration database
+#
+#
+# If you want to disable an entry so it isn't touched during
+# package updates just comment it out with a single '#' character.
+#
+# If you make changes to this file, either reboot your machine or
+# send the inetd process a HUP signal:
+# Do a "ps x" as root and look up the pid of inetd. Then do a
+#     kill -HUP <pid of inetd>
+# inetd will re-read this file whenever it gets that signal.
+# <service_name> <sock_type> <proto> <flags> <user> <server_path> <args>
+#
+#:INTERNAL: Internal services
+# It is generally considered safer to keep these off.
+echo     stream  tcp	nowait	root	internal
+echo     dgram   udp	wait	root	internal
+#discard  stream  tcp	nowait	root	internal
+#discard  dgram   udp	wait	root	internal
+daytime  stream  tcp	nowait	root	internal
+daytime  dgram   udp	wait	root	internal
+#chargen  stream  tcp	nowait	root	internal
+#chargen  dgram   udp	wait	root	internal
+time     stream  tcp	nowait	root	internal
+time     dgram   udp	wait	root	internal
+
+# These are standard services.
+#
+#ftp	stream	tcp	nowait	root	/usr/sbin/tcpd	in.ftpd
+#telnet	stream	tcp	nowait	root	/sbin/telnetd	/sbin/telnetd
+#nntp	stream	tcp	nowait	root	tcpd	in.nntpd
+#smtp  stream  tcp     nowait  root    tcpd    sendmail -v
+#
+# Shell, login, exec and talk are BSD protocols.
+#
+# If you run an ntalk daemon (such as netkit-ntalk) on the old talk
+# port, that is, "talk" as opposed to "ntalk", it won't work and may
+# cause certain broken talk clients to malfunction.
+#
+# The talkd from netkit-ntalk 0.12 and higher, however, can speak the
+# old talk protocol and can be used safely.
+#
+#shell	stream	tcp	nowait	root	/usr/sbin/tcpd	in.rshd -L
+#login	stream	tcp	nowait	root	/usr/sbin/tcpd	in.rlogind -L
+#exec	stream	tcp	nowait	root	/usr/sbin/tcpd	in.rexecd
+#talk	dgram	udp	wait	root	/usr/sbin/tcpd	in.talkd
+#ntalk	dgram	udp	wait	root	/usr/sbin/tcpd	in.talkd
+#
+# Pop et al
+# Leave these off unless you're using them.
+#pop2	stream	tcp	nowait	root	/usr/sbin/tcpd	in.pop2d
+#pop3	stream	tcp	nowait	root	/usr/sbin/tcpd	in.pop3d
+#
+# The Internet UUCP service.
+# uucp	stream	tcp	nowait	uucp	/usr/sbin/tcpd	/usr/lib/uucp/uucico	-l
+#
+# Tftp service is provided primarily for booting.  Most sites
+# run this only on machines acting as "boot servers." If you don't
+# need it, don't use it.
+#
+#tftp	dgram	udp	wait	nobody	/usr/sbin/tcpd	in.tftpd
+#bootps	dgram	udp	wait	root	/usr/sbin/in.bootpd	in.bootpd
+#
+# Finger, systat and netstat give out user information which may be
+# valuable to potential "system crackers."  Many sites choose to disable
+# some or all of these services to improve security.
+#
+#finger	stream	tcp	nowait	nobody	/usr/sbin/tcpd	in.fingerd -w
+#systat	stream	tcp	nowait	nobody	/usr/sbin/tcpd	/bin/ps	-auwwx
+#netstat	stream	tcp	nowait	root	/bin/netstat	/bin/netstat	-a
+#ident	stream	tcp	nowait	root	/usr/sbin/in.identd	in.identd
+
+21 stream tcp nowait root ftpd ftpd -w /mnt/sd
+69 dgram udp nowait root tftpd tftpd -l -c /home
+
+[00;32mcat rootfs/etc/inittab:[00m
+# /etc/inittab init(8) configuration for BusyBox
+#
+# Copyright (C) 1999-2004 by Erik Andersen <andersen@codepoet.org>
+#
+#
+# Note, BusyBox init doesn't support runlevels.  The runlevels field is
+# completely ignored by BusyBox init. If you want runlevels, use sysvinit.
+#
+#
+# Format for each entry: <id>:<runlevels>:<action>:<process>
+#
+# <id>: WARNING: This field has a non-traditional meaning for BusyBox init!
+#
+#	The id field is used by BusyBox init to specify the controlling tty for
+#	the specified process to run on.  The contents of this field are
+#	appended to "/dev/" and used as-is.  There is no need for this field to
+#	be unique, although if it isn't you may have strange results.  If this
+#	field is left blank, it is completely ignored.  Also note that if
+#	BusyBox detects that a serial console is in use, then all entries
+#	containing non-empty id fields will be ignored.  BusyBox init does
+#	nothing with utmp.  We don't need no stinkin' utmp.
+#
+# <runlevels>: The runlevels field is completely ignored.
+#
+# <action>: Valid actions include: sysinit, respawn, askfirst, wait, once,
+#                                  restart, ctrlaltdel, and shutdown.
+#
+#       Note: askfirst acts just like respawn, but before running the specified
+#       process it displays the line "Please press Enter to activate this
+#       console." and then waits for the user to press enter before starting
+#       the specified process.
+#
+#       Note: unrecognized actions (like initdefault) will cause init to emit
+#       an error message, and then go along with its business.
+#
+# <process>: Specifies the process to be executed and it's command line.
+#
+# Note: BusyBox init works just fine without an inittab. If no inittab is
+# found, it has the following default behavior:
+#         ::sysinit:/etc/init.d/rcS
+#         ::askfirst:/bin/sh
+#         ::ctrlaltdel:/sbin/reboot
+#         ::shutdown:/sbin/swapoff -a
+#         ::shutdown:/bin/umount -a -r
+#         ::restart:/sbin/init
+#
+# if it detects that /dev/console is _not_ a serial console, it will
+# also run:
+#         tty2::askfirst:/bin/sh
+#         tty3::askfirst:/bin/sh
+#         tty4::askfirst:/bin/sh
+#
+# Boot-time system configuration/initialization script.
+# This is run first except when booting in single-user mode.
+#
+::sysinit:sh /etc/init.d/rcS
+
+# /bin/sh invocations on selected ttys
+#
+# Note below that we prefix the shell commands with a "-" to indicate to the
+# shell that it is supposed to be a login shell.  Normally this is handled by
+# login, but since we are bypassing login in this case, BusyBox lets you do
+# this yourself...
+#
+# Start an "askfirst" shell on the console (whatever that may be)
+# Start a shell whatever it is.
+::respawn:-/bin/login 
+#ttyS0::sysinit:/bin/sh
+#ttyUSB0::sysinit:/bin/sh
+# Start an "askfirst" shell on /dev/tty2-4
+#tty2::askfirst:-/bin/sh
+#tty3::askfirst:-/bin/sh
+#tty4::askfirst:-/bin/sh
+
+# /sbin/getty invocations for selected ttys
+#tty4::respawn:/sbin/getty 38400 tty5
+#tty5::respawn:/sbin/getty 38400 tty6
+
+# Example of how to put a getty on a serial line (for a terminal)
+#::respawn:/sbin/getty -L ttyS0 9600 vt100
+#::respawn:/sbin/getty -L ttyS1 9600 vt100
+#
+# Example how to put a getty on a modem line.
+#::respawn:/sbin/getty 57600 ttyS2
+
+# Stuff to do when restarting the init process
+::restart:/sbin/init
+
+# Stuff to do before rebooting
+::ctrlaltdel:/sbin/reboot
+::shutdown:/etc/init.d/rcK
+::shutdown:/bin/umount -a -r
+::shutdown:/sbin/swapoff -a
+
+[00;32mcat rootfs/etc/mdev.conf:[00m
+#
+# This is a sample mdev.conf
+#
+
+# Provide user, group, and mode information for devices.  If a regex matches
+# the device name provided by sysfs, use the appropriate user:group and mode
+# instead of the default 0:0 660.
+#
+# Syntax:
+# [-]devicename_regex user:group mode [=path]|[>path]|[!] [@|$|*cmd args...]
+# [-]$ENVVAR=regex    user:group mode [=path]|[>path]|[!] [@|$|*cmd args...]
+# [-]@maj,min[-min2]  user:group mode [=path]|[>path]|[!] [@|$|*cmd args...]
+#
+# [-]: do not stop on this match, continue reading mdev.conf
+# =: move, >: move and create a symlink
+# !: do not create device node
+# @|$|*: run@cmd if $ACTION=add,  $cmd if $ACTION=remove, *cmd in all cases
+
+# support module loading on hotplug
+$MODALIAS=.*	root:root 660 @modprobe "$MODALIAS"
+
+#mmcblk[0-9]p[0-9] root:root 660 */etc/mdev-script/autosd.sh
+mmcblk[0-2] root:root 660 */etc/mdev-script/autosd.sh
+#sd[a-z] root:root 660 */etc/mdev-script/autoscsi.sh
+
+[00;32mcat rootfs/etc/profile:[00m
+# /etc/profile: system-wide .profile file for the Bourne shell (sh(1))
+# and Bourne compatible shells (bash(1), ksh(1), ash(1), ...).
+
+# source profile_prjcfg on /etc/init.d/rcS (init script cycle) and /etc/profile (after startup cycle)
+source /etc/profile_prjcfg
+export PATH="/usr/bin:/usr/sbin:/usr/local/bin:/usr/local/sbin:/bin:/sbin"
+export LD_LIBRARY_PATH="/lib:/usr/local/lib:/usr/lib:/mnt/app"
+export TERMINFO=/usr/share/terminfo
+#export LD_PRELOAD="libnvtlibc.so"
+
+if [ -f /etc/hostname ]; then
+	/bin/hostname -F /etc/hostname
+fi
+
+# coredump setting
+echo 1 > /proc/sys/kernel/core_uses_pid
+ulimit -c unlimited
+echo "/var/log/core-%e-%p-%t" > /proc/sys/kernel/core_pattern
+
+export HOSTNAME=`/bin/hostname`
+export PS1='[\u@\h:\w]\$ '
+
+echo "$HOSTNAME Linux shell..."
+
+[00;32mcat rootfs/etc/profile_prjcfg:[00m
+export MODEL=/home/zfj/520_project/sdk/v2.02/NT9852x_linux_sdk_v2.02.000/na51055_linux_sdk_bc/configs/Linux/cfg_IPCAM1_523_EVB/ModelConfig.mk
+export BOARD_DRAM_ADDR="0x00000000"
+export BOARD_DRAM_SIZE="0x08000000"
+export BOARD_FDT_ADDR="0x00100000"
+export BOARD_FDT_SIZE="0x00100000"
+export BOARD_SHMEM_ADDR="0x00200000"
+export BOARD_SHMEM_SIZE="0x00100000"
+export BOARD_LOADER_ADDR="0x01000000"
+export BOARD_LOADER_SIZE="0x00100000"
+export BOARD_LINUXTMP_ADDR="0x01100000"
+export BOARD_LINUXTMP_SIZE="0x04F00000"
+export BOARD_UBOOT_ADDR="0x06000000"
+export BOARD_UBOOT_SIZE="0x02000000"
+export BOARD_LINUX_ADDR="0x00000000"
+export BOARD_LINUX_SIZE="0x07000000"
+export BOARD_MEDIA_ADDR="0x07000000"
+export BOARD_MEDIA_SIZE="0x01000000"
+export RTOS_APP_MAIN="test"
+export EMBMEM_BLK_SIZE="0x20000"
+export EMBMEM="EMBMEM_SPI_NAND"
+export NVT_CFG_APP_EXTERNAL="dhd_priv iperf"-3
+export NVT_CFG_APP="hfs lviewd nvtrtspd nvtipcd nvteventd uctrl fslinux ugxstrg nvtsystem camctrlcgi nvtweb nvtrecordManagerd msdcnvt arm_neon_perf mem ucmd isp_demon mem_hotplug memcpy drystone"-2.0
+export NVT_ROOTFS_ETC="IPCAM1_EVB"
+export NVT_BINARY_FILE_STRIP="no"
+export NVT_CFG_KERNEL_CFG="na51055_evb_defconfig_release_bcs"
+export NVT_LINUX_SMP="NVT_LINUX_SMP_OFF"
+export NVT_DEFAULT_NETWORK_BOOT_PROTOCOL="NVT_DEFAULT_NETWORK_BOOT_PROTOCOL_STATIC_IP"
+export NVT_ROOTFS_TYPE="NVT_ROOTFS_TYPE_NAND_UBI"
+export NVT_ETHERNET="NVT_ETHERNET_EQOS"
+export NVT_SDIO_WIFI="NVT_SDIO_WIFI_NONE"
+export NVT_USB_WIFI="NVT_USB_WIFI_NONE"
+export NVT_USB_4G="NVT_USB_4G_NONE"
+export WIFI_RTK_MDL="WIFI_RTK_MDL_8189"
+export WIFI_BRCM_MDL="WIFI_BRCM_MDL_43438a1_ampk6212axtal26"
+export WIFI_NVT_MDL="WIFI_NVT_MDL_18211"
+export NVT_CURL_SSL="NVT_CURL_SSL_OPENSSL"
+export NVT_UBOOT_ENV_IN_STORG_SUPPORT="NVT_UBOOT_ENV_IN_STORG_SUPPORT_OFF"
+
+[00;32mcat rootfs/etc/services:[00m
+# Network services, Internet style
+#
+# Note that it is presently the policy of IANA to assign a single well-known
+# port number for both TCP and UDP; hence, officially ports have two entries
+# even if the protocol doesn't support UDP operations.
+#
+# Updated from http://www.iana.org/assignments/port-numbers and other
+# sources like http://www.freebsd.org/cgi/cvsweb.cgi/src/etc/services .
+# New ports will be added on request if they have been officially assigned
+# by IANA and used in the real-world or are needed by a debian package.
+# If you need a huge list of used numbers please install the nmap package.
+
+ntp		123/tcp
+ntp		123/udp				# Network Time Protocol
+
+[00;32mcat rootfs/etc/udhcpd.conf:[00m
+# Sample udhcpd configuration file (/etc/udhcpd.conf)
+# Values shown are defaults
+
+# The start and end of the IP lease block
+start		192.168.0.20
+end		192.168.0.254
+
+# The interface that udhcpd will use
+interface	eth0
+
+# The maximum number of leases (includes addresses reserved
+# by OFFER's, DECLINE's, and ARP conflicts). Will be corrected
+# if it's bigger than IP lease block, but it ok to make it
+# smaller than lease block.
+#max_leases	254
+
+# The amount of time that an IP will be reserved (leased to nobody)
+# if a DHCP decline message is received (seconds)
+#decline_time	3600
+
+# The amount of time that an IP will be reserved
+# if an ARP conflict occurs (seconds)
+#conflict_time	3600
+
+# How long an offered address is reserved (seconds)
+#offer_time	60
+
+# If client asks for lease below this value, it will be rounded up
+# to this value (seconds)
+#min_lease	60
+
+# The location of the pid file
+#pidfile	/var/run/udhcpd.pid
+
+# The location of the leases file
+#lease_file	/var/lib/misc/udhcpd.leases
+
+# The time period at which udhcpd will write out leases file.
+# If this is 0, udhcpd will never automatically write leases file.
+# Specified in seconds.
+#auto_time	7200
+
+# Every time udhcpd writes a leases file, the below script will be called
+#notify_file			# default: no script
+#notify_file	dumpleases	# useful for debugging
+
+# The following are bootp specific options
+# next server to use in bootstrap
+#siaddr		192.168.0.22	# default: 0.0.0.0 (none)
+# tftp server name
+#sname		zorak		# default: none
+# tftp file to download (e.g. kernel image)
+#boot_file	/var/nfs_root	# default: none
+
+# Static leases map
+#static_lease 00:60:08:11:CE:4E 192.168.0.54
+#static_lease 00:60:08:11:CE:3E 192.168.0.44
+
+# The remainder of options are DHCP options and can be specified with the
+# keyword 'opt' or 'option'. If an option can take multiple items, such
+# as the dns option, they can be listed on the same line, or multiple
+# lines.
+# Examples:
+#opt	dns	192.168.10.2 192.168.10.10
+opt	dns	0.0.0.0
+option	subnet	255.255.255.0
+#opt	router	192.168.10.2
+opt	router	192.168.0.2
+#opt	wins	192.168.10.10
+opt	wins	0.0.0.0
+option	dns	129.219.13.81	# appended to above DNS servers for a total of 3
+option	domain	local
+option	lease	864000		# default: 10 days
+option	msstaticroutes	10.0.0.0/8 10.127.0.1		# single static route
+option	staticroutes	10.0.0.0/8 10.127.0.1, 10.11.12.0/24 10.11.12.1
+# Arbitrary option in hex form:
+option	0x08	01020304	# option 8: "cookie server IP addr: 1.2.3.4"
+
+# Currently supported options (for more info, see options.c):
+#opt lease      NUM
+#opt subnet     IP
+#opt broadcast  IP
+#opt router     IP_LIST
+#opt ipttl      NUM
+#opt mtu        NUM
+#opt hostname   STRING		# client's hostname
+#opt domain     STRING		# client's domain suffix
+#opt search     STRING_LIST	# search domains
+#opt nisdomain  STRING
+#opt timezone   NUM		# (localtime - UTC_time) in seconds. signed
+#opt tftp       STRING		# tftp server name
+#opt bootfile   STRING		# tftp file to download (e.g. kernel image)
+#opt bootsize   NUM		# size of that file
+#opt rootpath   STRING		# (NFS) path to mount as root fs
+#opt wpad       STRING
+#opt serverid   IP		# default: server's IP
+#opt message    STRING		# error message (udhcpd sends it on success too)
+#opt vlanid     NUM		# 802.1P VLAN ID
+#opt vlanpriority NUM		# 802.1Q VLAN priority
+# Options specifying server(s)
+#opt dns        IP_LIST
+#opt wins       IP_LIST
+#opt nissrv     IP_LIST
+#opt ntpsrv     IP_LIST
+#opt lprsrv     IP_LIST
+#opt swapsrv    IP
+# Options specifying routes
+#opt routes     IP_PAIR_LIST
+#opt staticroutes   STATIC_ROUTES # RFC 3442 classless static route option
+#opt msstaticroutes STATIC_ROUTES # same, using MS option number
+# Obsolete options, no longer supported
+#opt logsrv     IP_LIST	# 704/UDP log server (not syslog!)
+#opt namesrv    IP_LIST	# IEN 116 name server, obsolete (August 1979!!!)
+#opt cookiesrv  IP_LIST	# RFC 865 "quote of the day" server, rarely (never?) used
+#opt timesrv    IP_LIST	# RFC 868 time server, rarely (never?) used
+# TODO: in development
+#opt userclass  STRING		# RFC 3004. set of LASCII strings. "I am a printer" etc
+#opt sipserv    STRING LIST	# RFC 3361. flag byte, then: 0: domain names, 1: IP addrs
+
+[00;32mcat rootfs/etc/udhcpdw.conf:[00m
+# Sample udhcpd configuration file (/etc/udhcpd.conf)
+# Values shown are defaults
+
+# The start and end of the IP lease block
+start	192.168.1.20
+end		192.168.1.254
+
+# The interface that udhcpd will use
+interface	wlan0
+
+# The maximum number of leases (includes addresses reserved
+# by OFFER's, DECLINE's, and ARP conflicts). Will be corrected
+# if it's bigger than IP lease block, but it ok to make it
+# smaller than lease block.
+#max_leases	254
+
+# The amount of time that an IP will be reserved (leased to nobody)
+# if a DHCP decline message is received (seconds)
+#decline_time	3600
+
+# The amount of time that an IP will be reserved
+# if an ARP conflict occurs (seconds)
+#conflict_time	3600
+
+# How long an offered address is reserved (seconds)
+#offer_time	60
+
+# If client asks for lease below this value, it will be rounded up
+# to this value (seconds)
+#min_lease	60
+
+# The location of the pid file
+#pidfile	/var/run/udhcpd.pid
+
+# The location of the leases file
+#lease_file	/var/lib/misc/udhcpd.leases
+
+# The time period at which udhcpd will write out leases file.
+# If this is 0, udhcpd will never automatically write leases file.
+# Specified in seconds.
+#auto_time	7200
+
+# Every time udhcpd writes a leases file, the below script will be called
+#notify_file			# default: no script
+#notify_file	dumpleases	# useful for debugging
+
+# The following are bootp specific options
+# next server to use in bootstrap
+#siaddr		192.168.1.22	# default: 0.0.0.0 (none)
+# tftp server name
+#sname		zorak		# default: none
+# tftp file to download (e.g. kernel image)
+#boot_file	/var/nfs_root	# default: none
+
+# Static leases map
+#static_lease 00:60:08:11:CE:4E 192.168.1.54
+#static_lease 00:60:08:11:CE:3E 192.168.1.44
+
+# The remainder of options are DHCP options and can be specified with the
+# keyword 'opt' or 'option'. If an option can take multiple items, such
+# as the dns option, they can be listed on the same line, or multiple
+# lines.
+# Examples:
+#opt	dns	192.168.10.2 192.168.10.10
+opt	dns	8.8.8.8 4.2.2.2
+option	subnet	255.255.255.0
+#opt	router	192.168.10.2
+opt	router	192.168.1.2
+#opt	wins	192.168.10.10
+opt	wins	0.0.0.0
+#option	dns	129.219.13.81	# appended to above DNS servers for a total of 3
+option	domain	local
+option	lease	864000		# default: 10 days
+option	msstaticroutes	10.0.0.0/8 10.127.0.1		# single static route
+option	staticroutes	10.0.0.0/8 10.127.0.1, 10.11.12.0/24 10.11.12.1
+# Arbitrary option in hex form:
+option	0x08	01020304	# option 8: "cookie server IP addr: 1.2.3.4"
+
+# Currently supported options (for more info, see options.c):
+#opt lease      NUM
+#opt subnet     IP
+#opt broadcast  IP
+#opt router     IP_LIST
+#opt ipttl      NUM
+#opt mtu        NUM
+#opt hostname   STRING		# client's hostname
+#opt domain     STRING		# client's domain suffix
+#opt search     STRING_LIST	# search domains
+#opt nisdomain  STRING
+#opt timezone   NUM		# (localtime - UTC_time) in seconds. signed
+#opt tftp       STRING		# tftp server name
+#opt bootfile   STRING		# tftp file to download (e.g. kernel image)
+#opt bootsize   NUM		# size of that file
+#opt rootpath   STRING		# (NFS) path to mount as root fs
+#opt wpad       STRING
+#opt serverid   IP		# default: server's IP
+#opt message    STRING		# error message (udhcpd sends it on success too)
+#opt vlanid     NUM		# 802.1P VLAN ID
+#opt vlanpriority NUM		# 802.1Q VLAN priority
+# Options specifying server(s)
+#opt dns        IP_LIST
+#opt wins       IP_LIST
+#opt nissrv     IP_LIST
+#opt ntpsrv     IP_LIST
+#opt lprsrv     IP_LIST
+#opt swapsrv    IP
+# Options specifying routes
+#opt routes     IP_PAIR_LIST
+#opt staticroutes   STATIC_ROUTES # RFC 3442 classless static route option
+#opt msstaticroutes STATIC_ROUTES # same, using MS option number
+# Obsolete options, no longer supported
+#opt logsrv     IP_LIST	# 704/UDP log server (not syslog!)
+#opt namesrv    IP_LIST	# IEN 116 name server, obsolete (August 1979!!!)
+#opt cookiesrv  IP_LIST	# RFC 865 "quote of the day" server, rarely (never?) used
+#opt timesrv    IP_LIST	# RFC 868 time server, rarely (never?) used
+# TODO: in development
+#opt userclass  STRING		# RFC 3004. set of LASCII strings. "I am a printer" etc
+#opt sipserv    STRING LIST	# RFC 3361. flag byte, then: 0: domain names, 1: IP addrs
+
+[00;32mcat rootfs/etc/wifiap_wpa2.conf:[00m
+interface=wlan0
+driver=rtl871xdrv
+ssid=680apwpa2
+channel=3
+ieee80211n=1
+hw_mode=g
+wpa=2
+wpa_passphrase=12345678
+wpa_key_mgmt=WPA-PSK
+wpa_pairwise=TKIP
+rsn_pairwise=CCMP
+#bridge=br0
+
+##### WPA/IEEE 802.11i configuration ##########################################
+
+# Enable WPA. Setting this variable configures the AP to require WPA (either
+# WPA-PSK or WPA-RADIUS/EAP based on other configuration). For WPA-PSK, either
+# wpa_psk or wpa_passphrase must be set and wpa_key_mgmt must include WPA-PSK.
+# For WPA-RADIUS/EAP, ieee8021x must be set (but without dynamic WEP keys),
+# RADIUS authentication server must be configured, and WPA-EAP must be included
+# in wpa_key_mgmt.
+# This field is a bit field that can be used to enable WPA (IEEE 802.11i/D3.0)
+# and/or WPA2 (full IEEE 802.11i/RSN):
+# bit0 = WPA
+# bit1 = IEEE 802.11i/RSN (WPA2) (dot11RSNAEnabled)
+#wpa=1
+
+
+# WPA pre-shared keys for WPA-PSK. This can be either entered as a 256-bit
+# secret in hex format (64 hex digits), wpa_psk, or as an ASCII passphrase
+# (8..63 characters) that will be converted to PSK. This conversion uses SSID
+# so the PSK changes when ASCII passphrase is used and the SSID is changed.
+# wpa_psk (dot11RSNAConfigPSKValue)
+# wpa_passphrase (dot11RSNAConfigPSKPassPhrase)
+#wpa_psk=0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef
+#wpa_passphrase=secret passphrase
+
+
+# Set of accepted key management algorithms (WPA-PSK, WPA-EAP, or both). The
+# entries are separated with a space. WPA-PSK-SHA256 and WPA-EAP-SHA256 can be
+# added to enable SHA256-based stronger algorithms.
+# (dot11RSNAConfigAuthenticationSuitesTable)
+#wpa_key_mgmt=WPA-PSK WPA-EAP
+
+
+# Set of accepted cipher suites (encryption algorithms) for pairwise keys
+# (unicast packets). This is a space separated list of algorithms:
+# CCMP = AES in Counter mode with CBC-MAC [RFC 3610, IEEE 802.11i/D7.0]
+# TKIP = Temporal Key Integrity Protocol [IEEE 802.11i/D7.0]
+# Group cipher suite (encryption algorithm for broadcast and multicast frames)
+# is automatically selected based on this configuration. If only CCMP is
+# allowed as the pairwise cipher, group cipher will also be CCMP. Otherwise,
+# TKIP will be used as the group cipher.
+# (dot11RSNAConfigPairwiseCiphersTable)
+# Pairwise cipher for WPA (v1) (default: TKIP)
+#wpa_pairwise=TKIP CCMP
+# Pairwise cipher for RSN/WPA2 (default: use wpa_pairwise value)
+#rsn_pairwise=CCMP
+
+[00;32mcat rootfs/etc/wpa_supplicant.conf:[00m
+network={
+	ssid="MYSSID"
+	proto=RSN
+	key_mgmt=WPA-PSK
+	pairwise=CCMP TKIP
+	group=CCMP TKIP
+	psk="myssidpwd"
+}
+
+[00;32mcat rootfs/etc/bootchartd.conf:[00m
+SAMPLE_PERIOD=0.1
+PROCESS_ACCOUNTING="yes"
+
+[00;32mls -al rootfs/proc/:[00m
+total 8
+drwxrwxr-x  2 remnux remnux 4096 Feb 21  2024 .
+drwxrwxr-x 14 remnux remnux 4096 Dec 20 10:51 ..
+
+[00;32mls -al rootfs/root/:[00m
+total 8
+drwxrwxr-x  2 remnux remnux 4096 Feb 21  2024 .
+drwxrwxr-x 14 remnux remnux 4096 Dec 20 10:51 ..
+
+[00;32mls -al rootfs/bin/:[00m
+total 960
+drwxrwxr-x  2 remnux remnux   4096 Feb 21  2024 .
+drwxrwxr-x 14 remnux remnux   4096 Dec 20 10:51 ..
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 ash -> busybox
+-rw-rw-r--  1 remnux remnux 830544 Feb 21  2024 busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 cat -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 catv -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 chattr -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 chgrp -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 chmod -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 chown -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 conspy -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 cp -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 cpio -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 cttyhack -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 date -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 dd -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 df -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 dmesg -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 dnsdomainname -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 dumpkmap -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 echo -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 ed -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 egrep -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 false -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 fatattr -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 fdflush -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 fgrep -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 fsync -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 getopt -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 grep -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 gunzip -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 gzip -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 hostname -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 hush -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 iostat -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 ipcalc -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 kill -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 linux32 -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 linux64 -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 ln -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 login -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 ls -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 lsattr -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 lzop -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 mkdir -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 mknod -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 more -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 mount -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 mpstat -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 mv -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 netstat -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 nice -> busybox
+-rw-rw-r--  1 remnux remnux  17876 Feb 21  2024 nvtrtspd
+-rw-rw-r--  1 remnux remnux  17876 Feb 21  2024 nvtrtspd_2ch
+-rw-rw-r--  1 remnux remnux  17844 Feb 21  2024 nvtrtspd_ipc
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 pidof -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 ping -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 ping6 -> busybox
+-rw-rw-r--  1 remnux remnux  30228 Feb 21  2024 pq_video_rtsp
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 printenv -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 ps -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 pwd -> busybox
+-rw-rw-r--  1 remnux remnux  13636 Feb 21  2024 rc_profile
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 rev -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 rm -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 rmdir -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 scriptreplay -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 sed -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 setarch -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 setserial -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 sh -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 sleep -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 stat -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 stty -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 su -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 sync -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 tar -> busybox
+-rw-rw-r--  1 remnux remnux  31528 Feb 21  2024 test_vos
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 touch -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 true -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 umount -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 uname -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 uncompress -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 usleep -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 vi -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 watch -> busybox
+lrwxrwxrwx  1 remnux remnux      7 Feb 21  2024 zcat -> busybox
+
+[00;32mls -al rootfs/lib/modules/:[00m
+total 20
+drwxrwxr-x 5 remnux remnux 4096 Feb 21  2024 .
+drwxrwxr-x 3 remnux remnux 4096 Feb 21  2024 ..
+drwxrwxr-x 5 remnux remnux 4096 Feb 21  2024 4.19.91
+drwxrwxr-x 2 remnux remnux 4096 Feb 21  2024 usb_ko
+drwxrwxr-x 4 remnux remnux 4096 Feb 21  2024 wifi
+
+[00;33m### PASSWORD FILES #######################################[00m
+rootfs/usr/bin/passwd
+rootfs/etc/passwd
+
+[00;33m### UNIX-MD5 HASHES ######################################[00m
+
+[00;33m### SSL RELATED FILES ####################################[00m
+
+[00;33m### SSH RELATED FILES ####################################[00m
+
+[00;33m### CONFIG RELATED FILES #################################[00m
+rootfs/etc/wifiap_wpa2.conf
+rootfs/etc/inetd.conf
+rootfs/etc/udhcpdw.conf
+rootfs/etc/sysctl.conf
+rootfs/etc/mdev.conf
+rootfs/etc/resolv.conf
+rootfs/etc/udhcpd.conf
+rootfs/etc/wpa_supplicant.conf
+rootfs/etc/bootchartd.conf
+rootfs/usr/night/05a10_night.cfg
+rootfs/usr/isp520_imx415_led_day.cfg
+rootfs/usr/isp520_os12d40_led_day.cfg
+rootfs/usr/isp520_os05a10_night.cfg
+rootfs/usr/isp520_imx415_night.cfg
+rootfs/usr/isp520_sc8238_night.cfg
+rootfs/usr/isp520_sc8238_day.cfg
+rootfs/usr/isp520_os05a10_led_day.cfg
+rootfs/usr/isp520_os05a10_day.cfg
+rootfs/usr/isp520_os12d40_day.cfg
+rootfs/usr/isp520_imx415_day.cfg
+rootfs/usr/isp520_os12d40_night.cfg
+rootfs/lib/modules/4.19.91/hdal/af/mtr_an41908_OS12D40_YT30028FB_8MP.cfg
+rootfs/lib/modules/4.19.91/hdal/af/mtr_an41908_IMX415_YT30028FB_5MP.cfg
+rootfs/lib/modules/4.19.91/hdal/af/mtr_an41908_OS12D40_YT30028FB_5MP.cfg
+rootfs/lib/modules/4.19.91/hdal/af/mtr_an41908_IMX415_YT30028FB_8MP.cfg
+rootfs/lib/modules/4.19.91/hdal/af/mtr_an41908_IMX415_YT3005.cfg
+rootfs/lib/modules/4.19.91/hdal/af/mtr_an41908_OS05A10_YT3005.cfg
+rootfs/lib/modules/4.19.91/hdal/af/mtr_an41908_OS12D40_YT3005.cfg
+rootfs/lib/modules/4.19.91/hdal/af/mtr_an41908_OS05A10_YT30028FB_5MP.cfg
+rootfs/mnt/src/sensor/sen_os12d40.cfg
+rootfs/mnt/src/sensor/sen_imx415.cfg
+rootfs/mnt/src/sensor/sen_sc8238.cfg
+rootfs/mnt/src/sensor/sen_os05a10.cfg
+
+[00;33m### DATABASE RELATED FILES ###############################[00m
+
+[00;33m### SHELL SCRIPTS ########################################[00m
+rootfs/usr/share/wifiscripts/init.sh
+rootfs/usr/share/wifiscripts/ip_config.sh
+rootfs/usr/share/wifiscripts/up.sh
+rootfs/usr/share/wifiscripts/down.sh
+rootfs/etc/mdev-script/autoscsi.sh
+rootfs/etc/mdev-script/automount.sh
+rootfs/etc/mdev-script/autosd.sh
+
+[00;33m### BINARY FILES #########################################[00m
+rootfs/usr/night/05a10_night_dpc.bin
+rootfs/usr/night/05a10_night_lut2d.bin
+rootfs/usr/night/05a10_night_ecs_auto_0.bin
+rootfs/usr/night/05a10_night_ecs_auto_1.bin
+rootfs/usr/night/05a10_night_ecs.bin
+rootfs/usr/night/05a10_night_ecs_auto_2.bin
+rootfs/lib/modules/4.19.91/modules.dep.bin
+rootfs/lib/modules/4.19.91/modules.symbols.bin
+rootfs/lib/modules/4.19.91/modules.alias.bin
+rootfs/lib/modules/4.19.91/modules.builtin.bin
+rootfs/lib/modules/wifi/wifi_1021ko/hw3.0/fw.ram.bin
+rootfs/lib/modules/wifi/wifi_1021ko/hw3.0/utf.bin
+rootfs/lib/modules/wifi/wifi_1021ko/hw3.0/boardData_2_1_UB134_060.bin
+rootfs/lib/modules/wifi/wifi_1021ko/hw3.0/bdata.bin
+rootfs/lib/modules/wifi/wifi_1021ko/hw3.0/boardData_2_1_QCA6234_050_USB.bin
+rootfs/lib/modules/wifi/wifi_1021ko/hw3.0/otp.bin
+rootfs/mnt/src/isp/05a10_ecs_auto_2.bin
+rootfs/mnt/src/isp/05a10_ecs_auto_1.bin
+rootfs/mnt/src/isp/05a10_ecs_auto_0.bin
+rootfs/mnt/src/isp/ecs_test_table.bin
+rootfs/mnt/src/isp/05a10_lut2d.bin
+rootfs/mnt/src/isp/05a10_ecs.bin
+rootfs/mnt/src/isp/05a10_dpc.bin
+rootfs/mnt/src/CNNLib/para/ppvd.bin
+rootfs/mnt/src/CNNLib/para/class.bin
+
+[00;33m### PATTERN IN FILES #####################################[00m
+rootfs/etc/init.d/start_app:upgrade
+rootfs/etc/group:root
+rootfs/etc/inetd.conf:root
+rootfs/etc/mdev.conf:root
+rootfs/etc/passwd:root
+rootfs/etc/udhcpd.conf:root
+rootfs/etc/udhcpdw.conf:root
+rootfs/etc/mdev-script/autoscsi.sh:password
+rootfs/usr/sbin/ddns/ddnsrc:pwd
+rootfs/etc/inetd.conf:telnet
+rootfs/etc/wifiap_wpa2.conf:secret
+rootfs/usr/sbin/ddns/ddns-config:config
+rootfs/usr/sbin/ddns/ddns-start:Config
+rootfs/usr/sbin/ddns/ddnsrun.3322:config
+rootfs/usr/sbin/ddns/ddnsrun.dyndns:config
+rootfs/usr/sbin/ddns/ddnsrun.edit:config
+rootfs/usr/sbin/ddns/ddnsrun.noip:config
+rootfs/usr/sbin/ddns/ddnsrun.perfecteyes.com:config
+rootfs/usr/sbin/ddns/ddnsrun.perfecteyes:config
+rootfs/usr/sbin/ddns/ddnsrun.swann:config
+
+[00;33m### WEB SERVERS ##########################################[00m
+rootfs/usr/sbin/httpd
+
+
+
+[00;33m### COMMAND INJECTION FUNCTIONS ##########################[00m
+rootfs/etc/inetd.conf:system
+rootfs/etc/init.d/S10_SysInit2:System
+rootfs/etc/init.d/S15_NvtAppInit:System
+rootfs/etc/inittab:system
+rootfs/etc/profile:system
+rootfs/etc/sysctl.conf:system
+rootfs/usr/sbin/ddns/ddnsrun.3322:system
+rootfs/usr/sbin/ddns/ddnsrun.edit:system
+rootfs/usr/sbin/ddns/ddnsrun.swann:system
+rootfs/etc/fstab:exec
+rootfs/etc/inetd.conf:exec
+rootfs/etc/mdev-script/autoscsi.sh:exec
+rootfs/init:exec
+rootfs/etc/mdev.conf:cmd
+
+[00;33m### BANNED C FUNCTIONS ###################################[00m
+rootfs/etc/profile_prjcfg:memcpy
+rootfs/etc/inetd.conf:gets
+
+[00;33m### IMPORTANT BINARIES ###################################[00m
+lrwxrwxrwx 1 remnux remnux 17 Feb 21  2024 rootfs/usr/bin/tftp -> ../../bin/busybox
+-rw-rw-r-- 1 remnux remnux 830544 Feb 21  2024 rootfs/bin/busybox
+lrwxrwxrwx 1 remnux remnux 17 Feb 21  2024 rootfs/usr/bin/telnet -> ../../bin/busybox
+lrwxrwxrwx 1 remnux remnux 17 Feb 21  2024 rootfs/usr/sbin/telnetd -> ../../bin/busybox
+lrwxrwxrwx 1 remnux remnux 17 Feb 21  2024 rootfs/usr/bin/ftpget -> ../../bin/busybox
+lrwxrwxrwx 1 remnux remnux 17 Feb 21  2024 rootfs/usr/bin/ftpput -> ../../bin/busybox
+
+rootfs/bin/busybox: ELF 32-bit LSB executable, ARM, EABI5 version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux-armhf.so.3, for GNU/Linux 4.9.0, stripped
+Partial RELRO   No canary found   NX enabled    No PIE          No RPATH   No RUNPATH   rootfs/bin/busybox
+
+BusyBox v1.24.1 (2021-09-08 16:22:22 CST)
+
+[00;33m### WEBFILES #############################################[00m
+rootfs/var/www/test.asp
+rootfs/var/www/test.html
+rootfs/var/www/test.xml
+rootfs/var/www/test.json
+
+[00;33m### IP ADDRESSES #########################################[00m
+0.0.0.0
+1.2.3.4
+10.0.0.0
+10.11.12.0
+10.11.12.1
+10.127.0.1
+127.0.0.1
+129.219.13.81
+192.168.0.1
+192.168.0.2
+192.168.0.20
+192.168.0.22
+192.168.0.254
+192.168.0.3
+192.168.0.44
+192.168.0.54
+192.168.0.6
+192.168.1.1
+192.168.1.2
+192.168.1.20
+192.168.1.22
+192.168.1.254
+192.168.1.44
+192.168.1.54
+192.168.10.10
+192.168.10.2
+255.255.255.0
+4.2.2.2
+8.8.8.8
+
+[00;33m### URLS #################################################[00m
+http://${DNSSERVER}
+http://${USERNAME}:${USERPASSWORD}@${DNSSERVER}
+http://lwn.net
+http://www.freebsd.org
+http://www.iana.org
+
+[00;33m### EMAILS ###############################################[00m
+Tim@Rikers.org
+andersen@codepoet.org
+leitz@sin360.net
+
+[00;33m### SCAN COMPLETE ########################################[00m
