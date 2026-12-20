@@ -64,3 +64,58 @@ grep -sirnow rootfs/ -e "secret" 2>/dev/null | cut -d ':' -f 1,2 | sort -u
 
 ![grep secret](IMAGE-11.png)
 
+```bash
+find rootfs/ -name httpd
+```
+
+![grep httpd](IMAGE-12.png)
+
+```bash
+grep -sirnow rootfs/ -e "system" 2>/dev/null | cut -d ':' -f 1,2 | sort -u
+```
+
+![grep system](IMAGE-13.png)
+
+```bash
+grep -sirnow rootfs/ -e "exec" 2>/dev/null | cut -d ':' -f 1,2 | sort -u
+```
+
+![grep exec](IMAGE-14.png)
+
+```bash
+grep -sirnow rootfs/ -e "cmd" 2>/dev/null | cut -d ':' -f 1,2 | sort -u
+```
+
+![grep cmd](IMAGE-15.png)
+
+```bash
+grep -sirnow rootfs/ -e "memcpy" 2>/dev/null | cut -d ':' -f 1,2 | sort -u
+```
+
+![grep memcpy](IMAGE-16.png)
+
+```bash
+grep -sirnow rootfs/ -e "gets" 2>/dev/null | cut -d ':' -f 1,2 | sort -u
+```
+
+![grep gets](IMAGE-17.png)
+
+```bash
+find rootfs/ -name "tftp"
+```
+
+![find tftp](IMAGE-18.png)
+
+```bash
+find rootfs/ -name "busybox"
+```
+
+![find busybox](IMAGE-19.png)
+
+```bash
+find rootfs/ -name "telnet"
+```
+
+![find telnet](IMAGE-20.png)
+
+
