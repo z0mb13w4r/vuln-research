@@ -1,4 +1,4 @@
-# Vulnerability Research
+# Vulnerability Security Research
 
 We discover vulnerabilities the world hasn’t seen before, helping you eliminate critical flaws before they could pose a risk. Using advanced techniques like white-box audits, reverse engineering, and fuzzing, we focus on finding novel, previously unknown issues that traditional testing cannot reveal.
 
@@ -30,5 +30,5 @@ If you find this project useful and would like to keep it maintained or want to 
 
 ### License ###
 
-vuln-research is published under the MIT license.
+vuln-research is published under the [MIT license](LICENSE).
 
