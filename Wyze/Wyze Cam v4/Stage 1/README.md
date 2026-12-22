@@ -42,4 +42,33 @@
 | Video Encoding: | H.264 |
 | Video FPS: | Daytime 20 FPS / Nighttime 15 FPS |
 
+| Audio |    |
+|------ | -- |
+| Speaker: | 99dB, waterproof |
+| Simultaneous 2-way Talk: | Yes |
+| Built-in Siren: | Yes |
+| Noise & Echo Cancellation: | Yes |
+
+| Connectivity & Compatibility |    |
+| ---------------------------- | -- |
+| Bluetooth®: | 5.2 |
+| Wi-Fi: | 2.4 GHz Wi-Fi, Wi-Fi 6 |
+| Phone Compatibility: | Android 9.0+, iOS 15.0+ |
+| Integrations: | Alexa, Google Assistant, IFTTT |
+
+| Storage |
+| ------- |
+| Local (microSD card required) |
+| MicroSD card up to 256GB |
+| Cloud (with subscription plan) |
+
+| Weather & Temperature |    |
+| --------------------- | -- |
+| IP65 weather resistant |
+| Operating temp: | -4ºF - 122ºF (-20ºC - 50ºC) |
+| Storage temp: | -40°F - 158°F (-40°C - 70°C) |
+
+| Warranty |
+| -------- |
+| 1-Year |
 
