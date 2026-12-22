@@ -13,7 +13,7 @@
 
 | Video & Audio |    |
 | ------------- | -- |
-| Image Sensoer: | 1/2.7" CMOS Sensor |
+| Image Sensor: | 1/2.7" CMOS Sensor |
 | Video Resolution: | 3840x2160 (8.0 Megapixels) at 25 frames/sec |
 | Lens: | f=6.0mm fixed; F=2.0, with IR-cut filter |
 | Videoformat: | H.265 |
