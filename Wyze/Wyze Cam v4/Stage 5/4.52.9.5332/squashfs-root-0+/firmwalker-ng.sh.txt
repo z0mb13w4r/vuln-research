@@ -1,0 +1,335 @@
+firmwalker-ng.sh v1.3
+[00;33m### SYSTEM FILES #########################################[00m
+[00;32mls -al squashfs-root-0/etc/:[00m
+total 24
+drwxr-xr-x 3 remnux remnux 4096 Nov 15  2025 .
+drwxr-xr-x 9 remnux remnux 4096 Dec 14 05:26 ..
+-rw-r--r-- 1 remnux remnux 1171 Nov 15  2025 cloud_profile.ini
+drwxr-xr-x 2 remnux remnux 4096 Nov 15  2025 sensor
+-rw-r--r-- 1 remnux remnux 1294 Nov 15  2025 webrtc_profile.ini
+-rwxr-xr-x 1 remnux remnux   55 Nov 15  2025 wpa_supplicant.conf
+
+[00;32mcat squashfs-root-0/etc/wpa_supplicant.conf:[00m
+ctrl_interface=/var/run/wpa_supplicant
+update_config=1
+
+[00;32mls -al squashfs-root-0/bin/:[00m
+total 7836
+drwxr-xr-x 2 remnux remnux    4096 Nov 15  2025 .
+drwxr-xr-x 9 remnux remnux    4096 Dec 14 05:26 ..
+-rw-r--r-- 1 remnux remnux      49 Nov 15  2025 app.ver
+-rwxr-xr-x 1 remnux remnux   37196 Nov 15  2025 assis
+-rwxr-xr-x 1 remnux remnux    4976 Nov 15  2025 atbm_wext_wifi6
+lrwxrwxrwx 1 remnux remnux       4 Nov 15  2025 dlog -> dmon
+-rwxr-xr-x 1 remnux remnux   50420 Nov 15  2025 dmon
+-rwxr-xr-x 1 remnux remnux  200048 Nov 15  2025 dnsmasq
+lrwxrwxrwx 1 remnux remnux       4 Nov 15  2025 drlog -> dmon
+lrwxrwxrwx 1 remnux remnux       4 Nov 15  2025 dslog -> dmon
+-rwxr-xr-x 1 remnux remnux   33216 Nov 15  2025 dumpload
+-rwxr-xr-x 1 remnux remnux    9928 Nov 15  2025 encryption
+-rwxr-xr-x 1 remnux remnux   47340 Nov 15  2025 exfatfsck
+-rwxr-xr-x 1 remnux remnux   14640 Nov 15  2025 factorycheck
+lrwxrwxrwx 1 remnux remnux       9 Nov 15  2025 fsck.exfat -> exfatfsck
+-rwxr-xr-x 1 remnux remnux   83288 Nov 15  2025 fsck.fat
+-rwxr-xr-x 1 remnux remnux 4693504 Nov 15  2025 iCamera
+-rwxr-xr-x 1 remnux remnux  174764 Nov 15  2025 impdbg
+-rwxr-xr-x 1 remnux remnux   32092 Nov 15  2025 iotclient
+-rwxr-xr-x 1 remnux remnux   23300 Nov 15  2025 logcat
+-rwxr-xr-x 1 remnux remnux   24956 Nov 15  2025 mkexfatfs
+lrwxrwxrwx 1 remnux remnux       9 Nov 15  2025 mkfs.exfat -> mkexfatfs
+-rwxr-xr-x 1 remnux remnux     189 Nov 15  2025 restart_wlan0.sh
+-rwxr-xr-x 1 remnux remnux  166188 Nov 15  2025 sinker
+-rwxr-xr-x 1 remnux remnux    1855 Nov 15  2025 sinker_checkCloud.sh
+-rwxr-xr-x 1 remnux remnux     253 Nov 15  2025 sysMonitor.sh
+-rwxr-xr-x 1 remnux remnux   18096 Nov 15  2025 timesync
+-rwxr-xr-x 1 remnux remnux   36540 Nov 15  2025 ucoredmp
+-rwxr-xr-x 1 remnux remnux    4288 Nov 15  2025 ucoredmp_collector.sh
+-rwxr-xr-x 1 remnux remnux     392 Nov 15  2025 upgradePrompt1.sh
+-rwxr-xr-x 1 remnux remnux     392 Nov 15  2025 upgradePrompt2.sh
+-rwxr-xr-x 1 remnux remnux     193 Nov 15  2025 wpa.conf
+-rwxr-xr-x 1 remnux remnux  115060 Nov 15  2025 wpa_cli
+-rwxr-xr-x 1 remnux remnux 2173108 Nov 15  2025 wpa_supplicant
+
+[00;32mcat squashfs-root-0/bin/wpa.conf:[00m
+ctrl_interface=/var/run/wpa_supplicant
+ap_scan=1
+network={
+	ssid="hualaikeji"
+	key_mgmt=WPA-PSK
+	pairwise=CCMP TKIP
+	group=CCMP TKIP WEP104 WEP40
+	psk="hualaikeji.."
+	scan_ssid=1
+	priority=2
+}
+
+[00;33m### PASSWORD FILES #######################################[00m
+
+[00;33m### UNIX-MD5 HASHES ######################################[00m
+
+[00;33m### SSL RELATED FILES ####################################[00m
+squashfs-root-0/local/cacert.pem
+
+[00;33m### SSH RELATED FILES ####################################[00m
+
+[00;33m### CONFIG RELATED FILES #################################[00m
+squashfs-root-0/usr/share/udhcpd_wpa2.conf
+squashfs-root-0/usr/share/hostapd_wpa2.conf
+squashfs-root-0/bin/wpa.conf
+squashfs-root-0/etc/wpa_supplicant.conf
+squashfs-root-0/etc/cloud_profile.ini
+squashfs-root-0/etc/webrtc_profile.ini
+
+[00;33m### DATABASE RELATED FILES ###############################[00m
+
+[00;33m### SHELL SCRIPTS ########################################[00m
+squashfs-root-0/init/mem_monitor.sh
+squashfs-root-0/init/app_init.sh
+squashfs-root-0/init/wifi2.sh
+squashfs-root-0/bin/sysMonitor.sh
+squashfs-root-0/bin/restart_wlan0.sh
+squashfs-root-0/bin/upgradePrompt1.sh
+squashfs-root-0/bin/upgradePrompt2.sh
+squashfs-root-0/bin/ucoredmp_collector.sh
+squashfs-root-0/bin/sinker_checkCloud.sh
+
+[00;33m### BINARY FILES #########################################[00m
+squashfs-root-0/etc/sensor/gc4653-t41.bin
+squashfs-root-0/etc/sensor/os04d10-t41.bin
+
+[00;33m### PATTERN IN FILES #####################################[00m
+squashfs-root-0/etc/cloud_profile.ini:upgrade
+squashfs-root-0/init/app_init.sh:upgrade
+squashfs-root-0/local/cacert.pem:ROOT
+squashfs-root-0/local/cacert.pem:Root
+squashfs-root-0/local/cacert.pem:root
+squashfs-root-0/usr/share/udhcpd_wpa2.conf:root
+squashfs-root-0/local/cacert.pem:SSL
+squashfs-root-0/bin/sinker_checkCloud.sh:config
+
+[00;33m### WEB SERVERS ##########################################[00m
+
+
+
+[00;33m### COMMAND INJECTION FUNCTIONS ##########################[00m
+squashfs-root-0/bin/ucoredmp_collector.sh:system
+squashfs-root-0/init/app_init.sh:system
+squashfs-root-0/init/mem_monitor.sh:system
+squashfs-root-0/init/wifi2.sh:system
+squashfs-root-0/lib/libcurl.so.4.8.0:execl
+squashfs-root-0/lib/libwyzeUtils.so:execl
+squashfs-root-0/bin/wpa_cli:execv
+squashfs-root-0/bin/wpa_supplicant:execv
+squashfs-root-0/bin/dmon:execvp
+squashfs-root-0/bin/dnsmasq:popen
+squashfs-root-0/bin/factorycheck:popen
+squashfs-root-0/bin/iCamera:popen
+squashfs-root-0/lib/libwyzeUtils.so:popen
+squashfs-root-0/lib/libwyzeUtilsPlatform.so:popen
+squashfs-root-0/bin/iCamera:exec_shell_sync
+squashfs-root-0/lib/libwyzeUtils.so:exec_shell_sync
+squashfs-root-0/lib/libwyzeUtilsPlatform.so:exec_shell_sync
+squashfs-root-0/lib/libwyzeUtilsPlatform.so:net_system_exec_shell
+
+[00;33m### BANNED C FUNCTIONS ###################################[00m
+squashfs-root-0/bin/assis:strcpy
+squashfs-root-0/bin/dmon:strcpy
+squashfs-root-0/bin/dnsmasq:strcpy
+squashfs-root-0/bin/exfatfsck:strcpy
+squashfs-root-0/bin/factorycheck:strcpy
+squashfs-root-0/bin/fsck.fat:strcpy
+squashfs-root-0/bin/iCamera:strcpy
+squashfs-root-0/bin/logcat:strcpy
+squashfs-root-0/bin/timesync:strcpy
+squashfs-root-0/bin/wpa_cli:strcpy
+squashfs-root-0/bin/wpa_supplicant:strcpy
+squashfs-root-0/lib/libaudioProcess.so:strcpy
+squashfs-root-0/lib/libcjson.so.1:strcpy
+squashfs-root-0/lib/libcrypto.so.1.1:strcpy
+squashfs-root-0/lib/libcurl.so.4.8.0:strcpy
+squashfs-root-0/lib/liblogserver.so:strcpy
+squashfs-root-0/lib/libnl-route-3.so.200.26.0:strcpy
+squashfs-root-0/lib/libssl.so.1.1:strcpy
+squashfs-root-0/lib/libwyzeUtils.so:strcpy
+squashfs-root-0/lib/libwyzeUtilsPlatform.so:strcpy
+squashfs-root-0/lib/libwyzefdk.so:strcpy
+squashfs-root-0/bin/dnsmasq:strcat
+squashfs-root-0/bin/iCamera:strcat
+squashfs-root-0/bin/logcat:strcat
+squashfs-root-0/lib/libaudioProcess.so:strcat
+squashfs-root-0/lib/libcrypto.so.1.1:strcat
+squashfs-root-0/lib/liblogserver.so:strcat
+squashfs-root-0/lib/libwyzeUtils.so:strcat
+squashfs-root-0/bin/dnsmasq:strncat
+squashfs-root-0/bin/iCamera:strncat
+squashfs-root-0/bin/impdbg:strncat
+squashfs-root-0/bin/logcat:strncat
+squashfs-root-0/lib/libnl-3.so.200.26.0:strncat
+squashfs-root-0/bin/assis:sprintf
+squashfs-root-0/bin/dnsmasq:sprintf
+squashfs-root-0/bin/dumpload:sprintf
+squashfs-root-0/bin/factorycheck:sprintf
+squashfs-root-0/bin/iCamera:sprintf
+squashfs-root-0/bin/impdbg:sprintf
+squashfs-root-0/bin/ucoredmp:sprintf
+squashfs-root-0/lib/libaudioProcess.so:sprintf
+squashfs-root-0/lib/libcjson.so.1:sprintf
+squashfs-root-0/lib/libcrypto.so.1.1:sprintf
+squashfs-root-0/lib/liblogserver.so:sprintf
+squashfs-root-0/lib/libssl.so.1.1:sprintf
+squashfs-root-0/lib/libwyzeUtils.so:sprintf
+squashfs-root-0/lib/libwyzeUtilsPlatform.so:sprintf
+squashfs-root-0/lib/libwyzefdk.so:sprintf
+squashfs-root-0/lib/libfdk-aac.so.2.0.2:vsprintf
+squashfs-root-0/bin/assis:strlen
+squashfs-root-0/bin/dmon:strlen
+squashfs-root-0/bin/dnsmasq:strlen
+squashfs-root-0/bin/dumpload:strlen
+squashfs-root-0/bin/encryption:strlen
+squashfs-root-0/bin/exfatfsck:strlen
+squashfs-root-0/bin/factorycheck:strlen
+squashfs-root-0/bin/fsck.fat:strlen
+squashfs-root-0/bin/iCamera:strlen
+squashfs-root-0/bin/impdbg:strlen
+squashfs-root-0/bin/iotclient:strlen
+squashfs-root-0/bin/logcat:strlen
+squashfs-root-0/bin/mkexfatfs:strlen
+squashfs-root-0/bin/sinker:strlen
+squashfs-root-0/bin/ucoredmp:strlen
+squashfs-root-0/bin/wpa_cli:strlen
+squashfs-root-0/bin/wpa_supplicant:strlen
+squashfs-root-0/lib/libaudioProcess.so:strlen
+squashfs-root-0/lib/libcjson.so.1:strlen
+squashfs-root-0/lib/libcrypto.so.1.1:strlen
+squashfs-root-0/lib/libcurl.so.4.8.0:strlen
+squashfs-root-0/lib/liblogserver.so:strlen
+squashfs-root-0/lib/libnl-3.so.200.26.0:strlen
+squashfs-root-0/lib/libnl-genl-3.so.200.26.0:strlen
+squashfs-root-0/lib/libnl-route-3.so.200.26.0:strlen
+squashfs-root-0/lib/libssl.so.1.1:strlen
+squashfs-root-0/lib/libwyzeUtils.so:strlen
+squashfs-root-0/lib/libwyzeUtilsPlatform.so:strlen
+squashfs-root-0/lib/libwyzefdk.so:strlen
+squashfs-root-0/bin/assis:memcpy
+squashfs-root-0/bin/atbm_wext_wifi6:memcpy
+squashfs-root-0/bin/dmon:memcpy
+squashfs-root-0/bin/dnsmasq:memcpy
+squashfs-root-0/bin/dumpload:memcpy
+squashfs-root-0/bin/encryption:memcpy
+squashfs-root-0/bin/exfatfsck:memcpy
+squashfs-root-0/bin/factorycheck:memcpy
+squashfs-root-0/bin/fsck.fat:memcpy
+squashfs-root-0/bin/iCamera:memcpy
+squashfs-root-0/bin/impdbg:memcpy
+squashfs-root-0/bin/iotclient:memcpy
+squashfs-root-0/bin/logcat:memcpy
+squashfs-root-0/bin/sinker:memcpy
+squashfs-root-0/bin/ucoredmp:memcpy
+squashfs-root-0/bin/wpa_cli:memcpy
+squashfs-root-0/bin/wpa_supplicant:memcpy
+squashfs-root-0/lib/libaudioProcess.so:memcpy
+squashfs-root-0/lib/libcjson.so.1:memcpy
+squashfs-root-0/lib/libcrypto.so.1.1:memcpy
+squashfs-root-0/lib/libcurl.so.4.8.0:memcpy
+squashfs-root-0/lib/libfdk-aac.so.2.0.2:memcpy
+squashfs-root-0/lib/liblogserver.so:memcpy
+squashfs-root-0/lib/libmove_inf.so:memcpy
+squashfs-root-0/lib/libnl-genl-3.so.200.26.0:memcpy
+squashfs-root-0/lib/libssl.so.1.1:memcpy
+squashfs-root-0/lib/libwyzeUtils.so:memcpy
+squashfs-root-0/lib/libwyzeUtilsPlatform.so:memcpy
+squashfs-root-0/lib/libwyzefdk.so:memcpy
+squashfs-root-0/bin/assis:memcmp
+squashfs-root-0/bin/dnsmasq:memcmp
+squashfs-root-0/bin/exfatfsck:memcmp
+squashfs-root-0/bin/fsck.fat:memcmp
+squashfs-root-0/bin/iCamera:memcmp
+squashfs-root-0/bin/impdbg:memcmp
+squashfs-root-0/bin/iotclient:memcmp
+squashfs-root-0/bin/sinker:memcmp
+squashfs-root-0/bin/wpa_cli:memcmp
+squashfs-root-0/bin/wpa_supplicant:memcmp
+squashfs-root-0/lib/libcurl.so.4.8.0:memcmp
+squashfs-root-0/lib/libfdk-aac.so.2.0.2:memcmp
+squashfs-root-0/lib/libnl-route-3.so.200.26.0:memcmp
+squashfs-root-0/lib/libwyzeUtils.so:memcmp
+squashfs-root-0/bin/assis:memset
+squashfs-root-0/bin/atbm_wext_wifi6:memset
+squashfs-root-0/bin/dmon:memset
+squashfs-root-0/bin/dnsmasq:memset
+squashfs-root-0/bin/dumpload:memset
+squashfs-root-0/bin/encryption:memset
+squashfs-root-0/bin/exfatfsck:memset
+squashfs-root-0/bin/factorycheck:memset
+squashfs-root-0/bin/fsck.fat:memset
+squashfs-root-0/bin/impdbg:memset
+squashfs-root-0/bin/iotclient:memset
+squashfs-root-0/bin/mkexfatfs:memset
+squashfs-root-0/bin/sinker:memset
+squashfs-root-0/bin/timesync:memset
+squashfs-root-0/bin/ucoredmp:memset
+squashfs-root-0/bin/wpa_cli:memset
+squashfs-root-0/bin/wpa_supplicant:memset
+squashfs-root-0/lib/libaudioProcess.so:memset
+squashfs-root-0/lib/libcjson.so.1:memset
+squashfs-root-0/lib/libcrypto.so.1.1:memset
+squashfs-root-0/lib/libcurl.so.4.8.0:memset
+squashfs-root-0/lib/libfdk-aac.so.2.0.2:memset
+squashfs-root-0/lib/liblogserver.so:memset
+squashfs-root-0/lib/libnl-3.so.200.26.0:memset
+squashfs-root-0/lib/libnl-route-3.so.200.26.0:memset
+squashfs-root-0/lib/libssl.so.1.1:memset
+squashfs-root-0/lib/libwyzeUtils.so:memset
+squashfs-root-0/lib/libwyzeUtilsPlatform.so:memset
+squashfs-root-0/lib/libwyzefdk.so:memset
+squashfs-root-0/bin/assis:fopen
+squashfs-root-0/bin/dmon:fopen
+squashfs-root-0/bin/dumpload:fopen
+squashfs-root-0/bin/encryption:fopen
+squashfs-root-0/bin/factorycheck:fopen
+squashfs-root-0/bin/fsck.fat:fopen
+squashfs-root-0/bin/iCamera:fopen
+squashfs-root-0/bin/timesync:fopen
+squashfs-root-0/bin/ucoredmp:fopen
+squashfs-root-0/bin/wpa_cli:fopen
+squashfs-root-0/bin/wpa_supplicant:fopen
+squashfs-root-0/lib/libaudioProcess.so:fopen
+squashfs-root-0/lib/libcrypto.so.1.1:fopen
+squashfs-root-0/lib/liblogserver.so:fopen
+squashfs-root-0/lib/libnl-3.so.200.26.0:fopen
+squashfs-root-0/lib/libnl-route-3.so.200.26.0:fopen
+squashfs-root-0/lib/libwyzeUtils.so:fopen
+squashfs-root-0/lib/libwyzeUtilsPlatform.so:fopen
+squashfs-root-0/lib/libwyzefdk.so:fopen
+squashfs-root-0/bin/wpa_supplicant:gets
+squashfs-root-0/lib/libcrypto.so.1.1:gets
+
+[00;33m### IMPORTANT BINARIES ###################################[00m
+-rwxr-xr-x 1 remnux remnux 2173108 Nov 15  2025 squashfs-root-0/bin/wpa_supplicant
+
+squashfs-root-0/bin/wpa_supplicant: ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), dynamically linked, interpreter /lib/ld-uClibc-mipsn8.so.0, stripped
+No RELRO        No canary found   NX disabled   No PIE          No RPATH   No RUNPATH   squashfs-root-0/bin/wpa_supplicant
+
+
+[00;33m### WEBFILES #############################################[00m
+
+[00;33m### IP ADDRESSES #########################################[00m
+0.0.0.0
+1.2.3.4
+10.42.0.1
+10.42.0.100
+10.42.0.251
+129.219.13.81
+192.168.0.22
+192.168.0.44
+192.168.0.54
+255.255.255.0
+4.52.9.533
+
+[00;33m### URLS #################################################[00m
+https://hg.mozilla.org
+
+[00;33m### EMAILS ###############################################[00m
+Tim@Rikers.org
+
+[00;33m### SCAN COMPLETE ########################################[00m
