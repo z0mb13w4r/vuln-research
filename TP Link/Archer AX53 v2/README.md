@@ -2,5 +2,5 @@
 
 ## AX3000 Dual Band Gigabit Wi-Fi 6 Router
 
-![Archer AX53 v2](IMAGE-01.png)
+![Archer AX53 v2](IMAGE-01.jpg)
 
