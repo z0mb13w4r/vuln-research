@@ -30,5 +30,5 @@ If you find this project useful and would like to keep it maintained or want to 
 
 ### License ###
 
-vuln-research is published under the [MIT license](LICENSE).
+vuln-research is published under the MIT license.
 

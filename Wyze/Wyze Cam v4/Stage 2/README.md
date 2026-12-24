@@ -3,15 +3,15 @@
 ## Download Wyze Cam v4
 
 ```bash
-./wcv4_4.52.4.9887.sh
+wcv4_4.52.4.9887.sh
 ```
 
 ```bash
-./wcv4_4.52.9.5332.sh
+wcv4_4.52.9.5332.sh
 ```
 
 ```bash
-./wcv4_4.52.17.26.sh
+wcv4_4.52.17.26.sh
 ```
 
 ## Download Centre

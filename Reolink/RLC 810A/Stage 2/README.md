@@ -3,7 +3,7 @@
 ## Download RLC 810A
 
 ```bash
-./RLC_810A_24022103.sh
+RLC_810A_24022103.sh
 ```
 
 ## Download Centre
