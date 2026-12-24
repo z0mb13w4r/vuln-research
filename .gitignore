@@ -1,0 +1,10 @@
+# Temporary Files
+*.ctb~*
+*.swp
+
+# Compressed Files
+*.7z
+*.zip
+*.tar.gz
+*.tar.xz
+
