@@ -99,3 +99,34 @@
 | Management Features | Tether App |
 | | Webpage |
 
+| Network Services Enabled by Default Web Server | |
+| ------------------ | -- |
+| Web Server | Port: 80/443 |
+| | Protocol: TCP |
+| DNS | Port: 53 |
+| | Protocol: TCP & UDP |
+| DHCP Server | Port: 67 |
+| | Protocol: UDP |
+| App Management | Port: 20001 Protocol: TCP |
+| | Port: 30001 Protocol: TCP |
+| | Port: 20002 Protocol: UDP |
+
+| System Requirements |
+| ------------------ |
+| Internet Explorer 11+, Firefox 12.0+, Chrome 20.0+, Safari 4.0+, or other JavaScript-enabled browser |
+| Cable or DSL Modem (if needed) |
+| Subscription with an internet service provider (for internet access) |
+
+| Certifications |
+| ------------------ |
+| FCC |
+| CE |
+| RoHS |
+
+| Environment |  |
+| ------------------ | -- |
+| Operating Temperature: | 0℃~40℃ (32℉ ~104℉) |
+| Storage Temperature: | -40℃~70℃ (-40℉ ~158℉) |
+| Operating Humidity: | 10%~90% non-condensing |
+| Storage Humidity: | 5%~90% non-condensing |
+
