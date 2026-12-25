@@ -130,3 +130,43 @@
 | Operating Humidity: | 10%~90% non-condensing |
 | Storage Humidity: | 5%~90% non-condensing |
 
+| WiFi Transmission |  |
+| ------------------ | -- |
+| Power	CE: | <20dBm (2.4GHz); <23dBm (5.15GHz~5.35GHz); <30dBm (5.47GHz~5.725GHz) |
+| FCC: | <30dBm (2.4GHz &5.15GHz~5.25GHz&5.725GHz~5.825GHz) |
+
+| WiFi Reception Sensitivity | |
+| ------------------ | -- |
+| 2.4GHz: | 11ac VHT20_MCS0:-96dBm |
+| | 11ac VHT20_MCS8:-74dB |
+| | 11ac VHT40_MCS0:-94dBm |
+| | 11ac VHT40_MCS9:-70dB |
+| | 11ax HE20_MCS0:-96dBm |
+| | 11ax HE20_MCS11:-66dBm |
+| | 11ax HE40_MCS0:-93dBm |
+| | 11ax HE40_MCS11:-63dBm |
+| 5GHz: | 11ac VHT20_MCS0:-97dBm |
+| | 11ac VHT20_MCS8:-75dBm |
+| | 11ac VHT40_MCS0:-94dBm |
+| | 11ac VHT40_MCS9:-70dBm |
+| | 11ac VHT80_MCS0:-91dBm |
+| | 11ac VHT80_MCS9:-67dBm |
+| | 11ac VHT160_MCS0:-88dBm |
+| | 11ac VHT160_MCS9:-63dBm |
+| | 11ax HE20_MCS0:-97dBm |
+| | 11ax HE20_MCS11:-66dBm |
+| | 11ax HE40_MCS0:-94dBm |
+| | 11ax HE40_MCS11:-63dBm |
+| | 11ax HE80_MCS0:-91dBm |
+| | 11ax HE80_MCS11:-61dBm |
+| | 11ax HE160_MCS0:-87dBm |
+| | 11ax HE160_MCS11:-58dBm |
+
+| Physical | |
+| ------------------ | -- |
+| Dimensions (W×D×H): | 10.2 × 5.3 × 1.6 in (260.2 × 135 × 41.6 mm) |
+| Package Content: | Wireless Router Archer AX53 |
+| | Power Adapter |
+| | RJ45 Ethernet Cable |
+| | Quick Installation Guide |
+
