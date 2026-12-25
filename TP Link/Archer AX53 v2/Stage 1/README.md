@@ -24,3 +24,78 @@
 | Working Modes | Router Mode |
 | | Access Point Mode |
 
+| Security | |
+| ------------------ | -- |
+| Network Security | SPI Firewall |
+| | Access Control |
+| | IP & MAC Binding |
+| | Application Layer Gateway |
+| | HomeShield Security |
+| | Real-Time IoT Protection |
+| | Malicious Site Blocker |
+| | Intrusion Prevention System |
+| | DDoS Attack Prevention |
+| | Home Network Scanner |
+| Guest Network | 1× 5 GHz Guest Network |
+| | 1× 2.4 GHz Guest Network |
+| VPN Server | OpenVPN |
+| | PPTP VPN |
+| WiFi Encryption WPA | WPA2 |
+| | WPA3 |
+| | WPA/WPA2-Enterprise |
+
+| Hardware | |
+| ------------------ | -- |
+| Processor | Dual-Core CPU |
+| Ethernet Ports | 1× Gigabit WAN Port |
+| | 4× Gigabit LAN Ports |
+| Buttons | Wi-Fi/WPS Button |
+| | Power On/Off Button |
+| | LED On/Off Button |
+| | Reset Button |
+| Power | 12 V ⎓ 2 A |
+
+| Software | |
+| ------------------ | -- |
+| Protocols | IPv4 |
+| | IPv6 |
+| Service Kits | HomeShield |
+| OneMesh™ | OneMesh™ Supported |
+| | Without replacing your existing devices or buying a whole new WiFi ecosystem, OneMesh™ helps you create a more flexible network that covers your entire home with TP-Link OneMesh™ products. |
+| EasyMesh | Mesh networking creates smooth, fast, stable roaming. Archer AX53 can flexibly build an EasyMesh network with EasyMesh-Compatible devices, which eliminates Wi-Fi dead zones, expand your network, and fill your entire home with high-speed Wi-Fi. Seamless Wi-Fi connections with one network name, one-click setting and flexible scalability. |
+| Parental Controls | Custom Profiles |
+| | Professional Content Filter Library |
+| | Family Time |
+| | Bedtime |
+| | Off Time |
+| | Time Rewards |
+| | Family Online Time Ranking |
+| | Pause the Internet |
+| | Weekly and Monthly Reports |
+| WAN Types | Dynamic IP |
+| | Static IP |
+| | PPPoE |
+| | PPTP |
+| | L2TP |
+| Quality of Service | QoS by Device |
+| Cloud Service | Auto Firmware Upgrade |
+| | OTA Firmware Upgrade |
+| | TP-Link ID |
+| | DDNS |
+| NAT Forwarding | Port Forwarding |
+| | Port Triggering |
+| | DMZ |
+| | UPnP |
+| IPTV | IGMP Proxy |
+| | IGMP Snooping |
+| | Bridge |
+| | Tag VLAN |
+| DHCP | Address Reservation |
+| | DHCP Client List |
+| | Server |
+| DDNS | TP-Link |
+| | NO-IP |
+| | DynDNS |
+| Management Features | Tether App |
+| | Webpage |
+
