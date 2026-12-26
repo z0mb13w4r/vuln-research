@@ -1,0 +1,3936 @@
+firmwalker-ng.sh v1.3
+[00;33m### SYSTEM FILES #########################################[00m
+[00;32mls -al squashfs-root/etc/:[00m
+total 1352
+drwxr-xr-x 18 remnux remnux  4096 Oct  4  2025 .
+drwxrwxrwx 28 remnux remnux  4096 Oct  4  2025 ..
+-rw-rw-r--  1 remnux remnux 14218 Oct  4  2025 AX11000
+-rwxr-xr-x  1 remnux remnux    28 Oct  4  2025 BRCM_IP_TAG.txt
+-rw-rw-r--  1 remnux remnux 73825 Oct  4  2025 Eng_string_table
+-rw-rw-r--  1 remnux remnux 81166 Oct  4  2025 FR_string_table
+-rw-rw-r--  1 remnux remnux 81911 Oct  4  2025 GR_string_table
+-rw-rw-r--  1 remnux remnux    94 Oct  3  2025 HND_BUILD_ID
+-rw-rw-r--  1 remnux remnux 76381 Oct  4  2025 IT_string_table
+-rw-rw-r--  1 remnux remnux    69 Oct  3  2025 JENKINS_CHANGELIST
+-rw-rw-r--  1 remnux remnux 70745 Oct  4  2025 JP_string_table
+-rw-rw-r--  1 remnux remnux 71832 Oct  4  2025 KO_string_table
+-rw-rw-r--  1 remnux remnux 79050 Oct  4  2025 NL_string_table
+-rw-rw-r--  1 remnux remnux 74271 Oct  4  2025 PR_string_table
+-rw-rw-r--  1 remnux remnux 80235 Oct  4  2025 PT_string_table
+-rw-rw-r--  1 remnux remnux 81037 Oct  4  2025 RU_string_table
+-rw-rw-r--  1 remnux remnux 77811 Oct  4  2025 SP_string_table
+-rw-rw-r--  1 remnux remnux 78295 Oct  4  2025 SV_string_table
+lrwxrwxrwx  1 remnux remnux     7 Oct 26 11:08 TZ -> /var/TZ
+drwxrwxr-x  2 remnux remnux  4096 Oct  4  2025 adsl
+-r-xr-xr-x  1 remnux remnux   315 Oct  4  2025 airiq.cfg
+-rw-rw-r--  1 remnux remnux   499 Oct  3  2025 arl
+drwxrwxr-x  3 remnux remnux  4096 Oct  4  2025 arno-iptables-firewall
+-rwxrwxr-x  1 remnux remnux  5259 Oct  4  2025 bdupd_start.sh
+-rwxrwxr-x  1 remnux remnux   206 Oct  4  2025 bdupd_start_schedule.sh
+-rw-rw-r--  1 remnux remnux 46546 Oct  4  2025 boardparms
+drwxrwxr-x  2 remnux remnux  4096 Oct  4  2025 cms_entity_info.d
+drwxr-xr-x  2 remnux remnux  4096 Oct  4  2025 d2
+drwxrwxr-x  2 remnux remnux  4096 Oct  4  2025 dhcp
+-rw-rw-r--  1 remnux remnux   185 Oct  3  2025 dhcp6c.conf.sample
+-rw-rw-r--  1 remnux remnux   256 Oct  3  2025 dhcp6s.conf.sample
+drwxr-xr-x  2 remnux remnux  4096 Oct  4  2025 dil
+lrwxrwxrwx  1 remnux remnux    13 Oct 26 11:08 dms.conf -> /var/dms.conf
+-rwxrwxr-x  1 remnux remnux   489 Oct  3  2025 dyndscp.sh
+-rw-r--r--  1 remnux remnux  1317 Oct  3  2025 ethertypes
+-rw-rw-r--  1 remnux remnux    15 Oct  3  2025 filesystems
+-r-xr-xr-x  1 remnux remnux   219 Oct  4  2025 fstab
+lrwxrwxrwx  1 remnux remnux    20 Oct 26 11:08 gateway.conf -> /var/fyi/sys/gateway
+-rwxr-xr-x  1 remnux remnux    41 Oct  4  2025 group
+-rwxrwxr-x  1 remnux remnux    20 Oct  4  2025 hosts
+-rwxrwxr-x  1 remnux remnux   291 Oct  3  2025 hp_wrapper.sh
+-rwxr-xr-x  1 remnux remnux 23558 Oct  4  2025 icon.ico
+-rw-rw-r--  1 remnux remnux    26 Oct  4  2025 image_version
+drwxr-xr-x  2 remnux remnux  4096 Oct  4  2025 init.d
+-rwxr-xr-x  1 remnux remnux   612 Oct  4  2025 inittab
+drwxr-xr-x  2 remnux remnux  4096 Oct  4  2025 iproute2
+-rw-rw-r--  1 remnux remnux   586 Oct  3  2025 ipv6_start.sample
+-rwxr-xr-x  1 remnux remnux 23558 Oct  4  2025 large.ico
+-rwxr-xr-x  1 remnux remnux    52 Oct  4  2025 lld2d.conf
+lrwxrwxrwx  1 remnux remnux    14 Oct 26 11:08 localtime -> /var/localtime
+-rwxrwxr-x  1 remnux remnux   139 Oct  3  2025 make_mmc_links.sh
+-rwxrwxr-x  1 remnux remnux  2269 Oct  3  2025 make_static_devnodes.sh
+-rw-rw-r--  1 remnux remnux   970 Oct  3  2025 mdev.conf
+-rwxrwxr-x  1 remnux remnux    20 Oct  3  2025 mdk
+-rwxrwxr-x  1 remnux remnux  3770 Oct  3  2025 mptcp.sh
+lrwxrwxrwx  1 remnux remnux     9 Oct 26 11:08 mtab -> /var/mtab
+lrwxrwxrwx  1 remnux remnux    15 Oct 26 11:08 ndppd.conf -> /tmp/ndppd.conf
+drwxrwxr-x  2 remnux remnux  4096 Oct  4  2025 openssl
+-rw-rw-r--  1 remnux remnux  5354 Oct  3  2025 openssl.cnf
+lrwxrwxrwx  1 remnux remnux    27 Oct 26 11:08 passwd -> ../tmp/samba/private/passwd
+drwxrwxr-x  7 remnux remnux  4096 Oct  3  2025 ppp
+lrwxrwxrwx  1 remnux remnux    15 Oct 26 11:08 pppmsg -> /var/ppp/pppmsg
+-rwxrwxr-x  1 remnux remnux   279 Oct  3  2025 profile
+-rw-rw-r--  1 remnux remnux  1871 Oct  3  2025 radvd.conf.sample
+drwxrwxr-x  2 remnux remnux  4096 Oct  4  2025 rc3.d
+-rwxr-xr-x  1 remnux remnux   303 Oct  4  2025 rdpa_init.sh
+-rwxrwxr-x  1 remnux remnux  1369 Oct  3  2025 redsocks.sh
+lrwxrwxrwx  1 remnux remnux    16 Oct 26 11:08 resolv.conf -> /tmp/resolv.conf
+lrwxrwxrwx  1 remnux remnux    10 Oct 26 11:08 samba -> /var/samba
+-rwxrwxr-x  1 remnux remnux  5685 Oct  3  2025 services
+lrwxrwxrwx  1 remnux remnux    18 Oct 26 11:08 shadow -> /tmp/config/shadow
+-rwxr-xr-x  1 remnux remnux 23558 Oct  4  2025 small.ico
+drwxrwxr-x  2 remnux remnux  4096 Oct  3  2025 snmp
+-rw-rw-r--  1 remnux remnux   555 Oct  3  2025 soft_bridge
+drwxrwxr-x  2 remnux remnux  4096 Oct  3  2025 ssl
+-rwxr-xr-x  1 remnux remnux  1866 Oct  4  2025 start_crond.sh
+lrwxrwxrwx  1 remnux remnux    11 Oct 26 11:08 sysmsg -> /var/sysmsg
+-rw-rw-r--  1 remnux remnux 63025 Oct  3  2025 test_sig.trf
+lrwxrwxrwx  1 remnux remnux    13 Oct 26 11:08 timezone -> /var/timezone
+drwxr-xr-x  2 remnux remnux  4096 Oct  4  2025 udev
+lrwxrwxrwx  1 remnux remnux    23 Oct 26 11:08 udhcpd.conf -> /var/udhcpd/udhcpd.conf
+lrwxrwxrwx  1 remnux remnux    25 Oct 26 11:08 udhcpd.leases -> /var/udhcpd/udhcpd.leases
+-rw-rw-r--  1 remnux remnux    31 Oct  3  2025 version.txt
+-rw-rw-r--  1 remnux remnux   273 Oct  3  2025 vlan
+drwxrwxr-x  3 remnux remnux  4096 Oct  4  2025 wlan
+drwxrwxr-x  7 remnux remnux  4096 Oct  4  2025 xagent
+
+[00;32mcat squashfs-root/etc/hosts:[00m
+127.0.0.1 localhost
+
+[00;32mcat squashfs-root/etc/fstab:[00m
+# fstab file - used to mount file systems
+proc		/proc	proc	defaults			0	0
+tmpfs		/var	tmpfs	size=420k
+tmpfs		/mnt	tmpfs	size=16k,mode=0755
+sysfs		/sys	sysfs	defaults			0	0
+
+debugfs	/sys/kernel/debug	debugfs	nofail	0	0
+
+[00;32mcat squashfs-root/etc/group:[00m
+root::0:0:
+nobody::0:
+admin::0:
+guest::0:
+
+[00;32mcat squashfs-root/etc/inittab:[00m
+# See examples/inittab for full description of fields.
+# This file contains customizations for the Broadcom CPE Router SDK
+
+# "bcm_boot_launcher start" will execute all scripts in /etc/rc3.d starting
+# with letter S in lexicographical order 
+::sysinit:/bin/sh -l -c "bcm_boot_launcher start"
+
+# The serial console application that is launched depends on whether CMS is included in the system.
+# If CMS, then launch consoled (-/bin/sh -l -c consoled)
+# If no CMS, then launch /bin/sh (-/bin/sh)
+::respawn:-/bin/sh
+
+# Currently, there are no scripts for shutdown
+::shutdown:/bin/sh -l -c "bcm_boot_launcher stop"
+
+[00;32mcat squashfs-root/etc/mdev.conf:[00m
+# Provide user, group, and mode information for devices.  If a regex matches
+# the device name provided by sysfs, use the appropriate user:group and mode
+# instead of the default 0:0 660.
+#
+# Syntax:
+# [-]devicename_regex user:group mode [=path]|[>path]|[!] [@|$|*cmd args...]
+# [-]$ENVVAR=regex    user:group mode [=path]|[>path]|[!] [@|$|*cmd args...]
+# [-]@maj,min[-min2]  user:group mode [=path]|[>path]|[!] [@|$|*cmd args...]
+#
+# [-]: do not stop on this match, continue reading mdev.conf
+# =: move, >: move and create a symlink
+# !: do not create device node
+# @|$|*: run@cmd if $ACTION=add,  $cmd if $ACTION=remove, *cmd in all cases
+
+null        0:0 666
+zero        0:0 666
+urandom     0:0 444
+
+kmem        0:9 000
+mem	        0:9 640
+port        0:9 640
+
+console 	0:5 600
+ptmx        0:5 660
+tty[0-9]*   0:5 660
+
+ttyS[0-9]*  0:20 640
+
+sd[a-z]*    0:6 660
+dect.*      0:0 666 !
+
+mmcblk([0-9]+)p([0-9]+)   0:6   660   @/etc/make_mmc_links.sh "$MDEV" "$SUBSYSTEM"
+
+[00;32mcat squashfs-root/etc/profile:[00m
+# /etc/profile: system-wide .profile file for the Bourne shells
+
+export PATH=/home/bin:/home/scripts:/opt/bin:/bin:/sbin:/usr/bin:/usr/local/jamvm/bin:/opt/scripts:/usr/sbin:/opt/bin:/opt/sbin:/opt/usr/bin:/opt/usr/sbin
+export LD_LIBRARY_PATH=/lib:/lib/gpl:/lib64/gpl:/lib64
+
+[00;32mcat squashfs-root/etc/services:[00m
+tcpmux		1/tcp				# TCP port service multiplexer
+echo		7/tcp
+echo		7/udp
+discard		9/tcp		sink null
+discard		9/udp		sink null
+systat		11/tcp		users
+daytime		13/tcp
+daytime		13/udp
+netstat		15/tcp
+qotd		17/tcp		quote
+msp		18/tcp				# message send protocol
+msp		18/udp				# message send protocol
+chargen		19/tcp		ttytst source
+chargen		19/udp		ttytst source
+ftp-data	20/tcp
+ftp		21/tcp
+fsp		21/udp		fspd
+ssh		22/tcp				# SSH Remote Login Protocol
+ssh		22/udp				# SSH Remote Login Protocol
+telnet		23/tcp
+smtp		25/tcp		mail
+time		37/tcp		timserver
+time		37/udp		timserver
+rlp		39/udp		resource	# resource location
+nameserver	42/tcp		name		# IEN 116
+whois		43/tcp		nicname
+re-mail-ck	50/tcp				# Remote Mail Checking Protocol
+re-mail-ck	50/udp				# Remote Mail Checking Protocol
+domain		53/tcp		nameserver	# name-domain server
+domain		53/udp		nameserver
+mtp		57/tcp				# deprecated
+bootps		67/tcp				# BOOTP server
+bootps		67/udp
+bootpc		68/tcp				# BOOTP client
+bootpc		68/udp
+tftp		69/udp
+gopher		70/tcp				# Internet Gopher
+gopher		70/udp
+rje		77/tcp		netrjs
+finger		79/tcp
+www		80/tcp		http		# WorldWideWeb HTTP
+www		80/udp				# HyperText Transfer Protocol
+link		87/tcp		ttylink
+kerberos	88/tcp		kerberos5 krb5	# Kerberos v5
+kerberos	88/udp		kerberos5 krb5	# Kerberos v5
+supdup		95/tcp
+hostnames	101/tcp		hostname	# usually from sri-nic
+iso-tsap	102/tcp		tsap		# part of ISODE.
+csnet-ns	105/tcp		cso-ns		# also used by CSO name server
+csnet-ns	105/udp		cso-ns
+sunrpc		111/tcp		portmapper	# RPC 4.0 portmapper TCP
+sunrpc		111/udp		portmapper	# RPC 4.0 portmapper UDP
+auth		113/tcp		authentication tap ident
+sftp		115/tcp
+uucp-path	117/tcp
+nntp		119/tcp		readnews untp	# USENET News Transfer Protocol
+ntp		123/tcp
+ntp		123/udp				# Network Time Protocol
+netbios-ns	137/tcp				# NETBIOS Name Service
+netbios-ns	137/udp
+netbios-dgm	138/tcp				# NETBIOS Datagram Service
+netbios-dgm	138/udp
+netbios-ssn	139/tcp				# NETBIOS session service
+netbios-ssn	139/udp
+snmp		161/udp				# Simple Net Mgmt Proto
+snmp-trap	162/udp		snmptrap	# Traps for SNMP
+bgp		179/tcp				# Border Gateway Proto.
+bgp		179/udp
+smux		199/tcp				# SNMP Unix Multiplexer
+smux		199/udp
+rpc2portmap	369/tcp
+rpc2portmap	369/udp				# Coda portmapper
+codaauth2	370/tcp
+codaauth2	370/udp				# Coda authentication server
+ulistserv	372/tcp				# UNIX Listserv
+ulistserv	372/udp
+https		443/tcp				# MCom
+https		443/udp				# MCom
+exec		512/tcp
+biff		512/udp		comsat
+login		513/tcp
+who		513/udp		whod
+shell		514/tcp		cmd		# no passwords used
+syslog		514/udp
+printer		515/tcp		spooler		# line printer spooler
+talk		517/udp
+ntalk		518/udp
+route		520/udp		router routed	# RIP
+timed		525/udp		timeserver
+tempo		526/tcp		newdate
+courier		530/tcp		rpc
+conference	531/tcp		chat
+netnews		532/tcp		readnews
+netwall		533/udp				# -for emergency broadcasts
+uucp		540/tcp		uucpd		# uucp daemon
+afpovertcp	548/tcp				# AFP over TCP
+afpovertcp	548/udp				# AFP over TCP
+remotefs	556/tcp		rfs_server rfs	# Brunhoff remote filesystem
+klogin		543/tcp				# Kerberized `rlogin' (v5)
+kshell		544/tcp		krcmd		# Kerberized `rsh' (v5)
+kerberos-adm	749/tcp				# Kerberos `kadmin' (v5)
+webster		765/tcp				# Network dictionary
+webster		765/udp
+ingreslock	1524/tcp
+ingreslock	1524/udp
+prospero-np	1525/tcp			# Prospero non-privileged
+prospero-np	1525/udp
+datametrics	1645/tcp	old-radius	# datametrics / old radius entry
+datametrics	1645/udp	old-radius	# datametrics / old radius entry
+sa-msg-port	1646/tcp	old-radacct	# sa-msg-port / old radacct entry
+sa-msg-port	1646/udp	old-radacct	# sa-msg-port / old radacct entry
+l2tp		1701/tcp	l2f
+l2tp		1701/udp	l2f
+radius		1812/tcp			# Radius
+radius		1812/udp			# Radius
+radacct		1813/tcp			# Radius Accounting
+radacct		1813/udp			# Radius Accounting
+cvspserver	2401/tcp			# CVS client/server operations
+cvspserver	2401/udp			# CVS client/server operations
+venus		2430/tcp			# codacon port
+venus		2430/udp			# Venus callback/wbc interface
+venus-se	2431/tcp			# tcp side effects
+venus-se	2431/udp			# udp sftp side effect
+codasrv		2432/tcp			# not used
+codasrv		2432/udp			# server port
+codasrv-se	2433/tcp			# tcp side effects
+codasrv-se	2433/udp			# udp sftp side effect
+mysql		3306/tcp			# MySQL
+mysql		3306/udp			# MySQL
+rfe		5002/tcp			# Radio Free Ethernet
+rfe		5002/udp			# Actually uses UDP only
+cfengine	5308/tcp			# CFengine
+cfengine	5308/udp			# CFengine
+bbs		7000/tcp			# BBS service
+kerberos4	750/udp		kerberos-iv kdc	# Kerberos (server) udp
+kerberos4	750/tcp		kerberos-iv kdc	# Kerberos (server) tcp
+kerberos_master	751/udp				# Kerberos authentication
+kerberos_master	751/tcp				# Kerberos authentication
+passwd_server	752/udp				# Kerberos passwd server
+krb_prop	754/tcp				# Kerberos slave propagation
+krbupdate	760/tcp		kreg		# Kerberos registration
+kpasswd		761/tcp		kpwd		# Kerberos "passwd"
+kpop		1109/tcp			# Pop with Kerberos
+knetd		2053/tcp			# Kerberos de-multiplexor
+zephyr-srv	2102/udp			# Zephyr server
+zephyr-clt	2103/udp			# Zephyr serv-hm connection
+zephyr-hm	2104/udp			# Zephyr hostmanager
+eklogin		2105/tcp			# Kerberos encrypted rlogin
+snews		563/tcp				# NNTP over SSL
+ssl-ldap	636/tcp				# LDAP over SSL
+rsync		873/tcp				# rsync
+rsync		873/udp				# rsync
+socks		1080/tcp			# socks proxy server
+socks		1080/udp			# socks proxy server
+icp		3130/tcp			# Internet Cache Protocol (Squid)
+icp		3130/udp			# Internet Cache Protocol (Squid)
+noclog		5354/tcp			# noclogd with TCP (nocol)
+noclog		5354/udp			# noclogd with UDP (nocol)
+hostmon		5355/tcp			# hostmon uses TCP (nocol)
+hostmon		5355/udp			# hostmon uses TCP (nocol)
+webcache	8080/tcp			# WWW caching service
+webcache	8080/udp			# WWW caching service
+tproxy		8081/tcp			# Transparent Proxy
+tproxy		8081/udp			# Transparent Proxy
+
+[00;32mls -al squashfs-root/proc/:[00m
+total 8
+drwxrwxr-x  2 remnux remnux 4096 Oct  4  2025 .
+drwxrwxrwx 28 remnux remnux 4096 Oct  4  2025 ..
+
+[00;32mls -al squashfs-root/home/:[00m
+total 12
+drwxrwxr-x  3 remnux remnux 4096 Oct  4  2025 .
+drwxrwxrwx 28 remnux remnux 4096 Oct  4  2025 ..
+drwxrwxr-x  3 remnux remnux 4096 Oct  4  2025 paul
+
+[00;32mls -al squashfs-root/bin/:[00m
+total 7068
+drwxr-xr-x  2 remnux remnux    4096 Oct  4  2025 .
+drwxrwxrwx 28 remnux remnux    4096 Oct  4  2025 ..
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 ash -> busybox
+-rwxr-xr-x  1 remnux remnux    9728 Oct  4  2025 bcm_boot_launcher
+-rwxr-xr-x  1 remnux remnux    9668 Oct  4  2025 bcm_bootstate
+-rwxr-xr-x  1 remnux remnux    5608 Oct  4  2025 bcm_flasher
+-rwxr-xr-x  1 remnux remnux   10084 Oct  4  2025 bcmmcastctl
+-rwxr-xr-x  1 remnux remnux    9756 Oct  4  2025 bcmmserver
+-rwxr-xr-x  1 remnux remnux   13904 Oct  4  2025 bdmf_shell
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 blog -> blogctl
+-rwxr-xr-x  1 remnux remnux   10032 Oct  4  2025 blogctl
+lrwxrwxrwx  1 remnux remnux      11 Oct 26 11:08 bmc -> bcmmcastctl
+lrwxrwxrwx  1 remnux remnux       6 Oct 26 11:08 bpm -> bpmctl
+-rwxr-xr-x  1 remnux remnux   10116 Oct  4  2025 bpmctl
+-rwxr-xr-x  1 remnux remnux   26172 Oct  4  2025 brctl
+-rwxr-xr-x  1 remnux remnux      56 Oct  4  2025 bs
+-rwxr-xr-x  1 remnux remnux      53 Oct  4  2025 bsi
+-rwxr-xr-x  1 remnux remnux  379604 Oct  4  2025 busybox
+-rwxr-xr-x  1 remnux remnux    5258 Oct  4  2025 c_rehash
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 cat -> busybox
+-rwxr-xr-x  1 remnux remnux   13896 Oct  4  2025 ceventc
+-rwxr-xr-x  1 remnux remnux   39468 Oct  4  2025 ceventd
+-rwxrwxr-x  1 remnux remnux    3245 Oct  4  2025 change_cloud_server.sh
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 chmod -> busybox
+-rwxrwxr-x  1 remnux remnux   51100 Oct  4  2025 circled
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 cp -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 date -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 dd -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 df -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 dmesg -> busybox
+-rwxr-xr-x  1 remnux remnux    5584 Oct  4  2025 dnsspoof
+-rwxrwxr-x  1 remnux remnux    5544 Oct  4  2025 doc_loadbios
+-rwxr-xr-x  1 remnux remnux   17888 Oct  4  2025 dry
+-rwxrwxr-x  1 remnux remnux   50996 Oct  4  2025 eapd
+-rwxr-xr-x  1 remnux remnux   10136 Oct  3  2025 ebtables
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 echo -> busybox
+-rwxr-xr-x  1 remnux remnux   22016 Oct  4  2025 ethctl
+-rwxr-xr-x  1 remnux remnux   76652 Oct  4  2025 ethswctl
+-rwxr-xr-x  1 remnux remnux  264608 Oct  4  2025 ethtool
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 false -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 fatattr -> busybox
+lrwxrwxrwx  1 remnux remnux       5 Oct 26 11:08 fc -> fcctl
+-rwxr-xr-x  1 remnux remnux   22820 Oct  4  2025 fcctl
+-rwxrwxr-x  1 remnux remnux   26140 Oct  4  2025 flash_erase
+-rwxrwxr-x  1 remnux remnux    5516 Oct  4  2025 flash_otp_dump
+-rwxrwxr-x  1 remnux remnux    5508 Oct  4  2025 flash_otp_info
+-rwxrwxr-x  1 remnux remnux    9692 Oct  4  2025 flashcp
+-rwxrwxr-x  1 remnux remnux    9660 Oct  4  2025 ftl_format
+-rwxrwxr-x  1 remnux remnux   99464 Oct  4  2025 gbsd
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 grep -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 gunzip -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 gzip -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 hostname -> busybox
+-rwxr-xr-x  1 remnux remnux 1117136 Oct  4  2025 hspotap
+-rwxr-xr-x  1 remnux remnux   42792 Oct  4  2025 iostat
+-rwxr-xr-x  1 remnux remnux  334816 Oct  3  2025 ip
+lrwxrwxrwx  1 remnux remnux      13 Oct 26 11:08 ip6tables -> xtables-multi
+lrwxrwxrwx  1 remnux remnux      13 Oct 26 11:08 ip6tables-restore -> xtables-multi
+lrwxrwxrwx  1 remnux remnux      13 Oct 26 11:08 ip6tables-save -> xtables-multi
+-rwxrwxr-x  1 remnux remnux  136404 Oct  4  2025 ipset
+lrwxrwxrwx  1 remnux remnux      13 Oct 26 11:08 iptables -> xtables-multi
+lrwxrwxrwx  1 remnux remnux      13 Oct 26 11:08 iptables-restore -> xtables-multi
+lrwxrwxrwx  1 remnux remnux      13 Oct 26 11:08 iptables-save -> xtables-multi
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 kill -> busybox
+-rwxr-xr-x  1 remnux remnux   17944 Oct  4  2025 libnetlink_app
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 linux32 -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 linux64 -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 ln -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 login -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 ls -> busybox
+lrwxrwxrwx  1 remnux remnux       6 Oct 26 11:08 mcp -> mcpctl
+-rwxr-xr-x  1 remnux remnux    9832 Oct  4  2025 mcpctl
+-rwxr-xr-x  1 remnux remnux   84320 Oct  4  2025 mcpd
+-rwxr-xr-x  1 remnux remnux    9736 Oct  4  2025 mdkshell
+-rwxr-xr-x  1 remnux remnux    5640 Oct  4  2025 memaccess
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 mkdir -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 mknod -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 more -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 mount -> busybox
+-rwxr-xr-x  1 remnux remnux   42792 Oct  4  2025 mpstat
+-rwxrwxr-x  1 remnux remnux    9652 Oct  4  2025 mtd_debug
+-rwxrwxr-x  1 remnux remnux   30172 Oct  4  2025 mtdinfo
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 mv -> busybox
+-rwxrwxr-x  1 remnux remnux   26148 Oct  4  2025 nanddump
+-rwxrwxr-x  1 remnux remnux    9648 Oct  4  2025 nandtest
+-rwxrwxr-x  1 remnux remnux   30240 Oct  4  2025 nandwrite
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 netstat -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 nice -> busybox
+-rwxr-xr-x  1 remnux remnux   14244 Oct  4  2025 nvram
+-rwxr-xr-x  1 remnux remnux  531408 Oct  4  2025 openssl
+-rwxr-xr-x  1 remnux remnux    2441 Oct  4  2025 pcre-config
+-rwxr-xr-x  1 remnux remnux   27352 Oct  4  2025 pcregrep
+-rwxr-xr-x  1 remnux remnux   50824 Oct  4  2025 pcretest
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 pidof -> busybox
+-rwxr-xr-x  1 remnux remnux   46932 Oct  4  2025 pidstat
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 ping -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 ping6 -> busybox
+-rwxr-xr-x  1 remnux remnux    1012 Oct  4  2025 pinmux
+-rwxr-xr-x  1 remnux remnux  213080 Oct  4  2025 pppd_245
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 printenv -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 ps -> busybox
+-rwxr-xr-x  1 remnux remnux    9752 Oct  4  2025 psictl
+lrwxrwxrwx  1 remnux remnux      13 Oct 26 11:08 pspctl -> scratchpadctl
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 pwd -> busybox
+lrwxrwxrwx  1 remnux remnux       6 Oct 26 11:08 pwr -> pwrctl
+-rwxr-xr-x  1 remnux remnux   11544 Oct  4  2025 pwrctl
+-rwxr-xr-x  1 remnux remnux    7092 Oct  4  2025 rawSocketTest
+-rwxr-xr-x  1 remnux remnux   14244 Oct  4  2025 readycloud_nvram
+-rwxr-xr-x  1 remnux remnux  104512 Oct  4  2025 ripd
+-rwxr-xr-x  1 remnux remnux   82680 Oct  4  2025 ripngd
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 rm -> busybox
+-rwxr-xr-x  1 remnux remnux     585 Oct  4  2025 runner
+-rwxr-xr-x  1 remnux remnux    9672 Oct  4  2025 scratchpadctl
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 sed -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 sh -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 sleep -> busybox
+-rwxr-xr-x  1 remnux remnux     460 Oct  3  2025 spu_blog_enable
+-rwxr-xr-x  1 remnux remnux  694268 Oct  4  2025 sqlite3
+-rwxrwxr-x  1 remnux remnux    3618 Oct  4  2025 startcircle
+-rwxr-xr-x  1 remnux remnux   18320 Oct  4  2025 stress
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 stty -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 su -> busybox
+-rwxr-xr-x  1 remnux remnux  126512 Oct  4  2025 swmdk
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 sync -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 tar -> busybox
+-rwxr-xr-x  1 remnux remnux  296008 Oct  3  2025 tc
+-rwxr-xr-x  1 remnux remnux   36452 Oct  4  2025 tmctl
+-rwxr-xr-x  1 remnux remnux   57032 Oct  4  2025 tmsctl
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 true -> busybox
+-rwxrwxr-x  1 remnux remnux   22036 Oct  4  2025 ubiattach
+-rwxrwxr-x  1 remnux remnux    9624 Oct  4  2025 ubicrc32
+-rwxrwxr-x  1 remnux remnux   13828 Oct  4  2025 ubidetach
+-rwxrwxr-x  1 remnux remnux   54912 Oct  4  2025 ubiformat
+-rwxrwxr-x  1 remnux remnux   22072 Oct  4  2025 ubimkvol
+-rwxrwxr-x  1 remnux remnux   26132 Oct  4  2025 ubinfo
+-rwxrwxr-x  1 remnux remnux   17852 Oct  4  2025 ubirename
+-rwxrwxr-x  1 remnux remnux   17932 Oct  4  2025 ubirmvol
+-rwxrwxr-x  1 remnux remnux   17960 Oct  4  2025 ubirsvol
+-rwxrwxr-x  1 remnux remnux   17876 Oct  4  2025 ubiupdatevol
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 umount -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 uname -> busybox
+-rwxr-xr-x  1 remnux remnux   22068 Oct  4  2025 urlfilterd
+lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 vi -> busybox
+-rwxr-xr-x  1 remnux remnux   30420 Oct  4  2025 vlanctl
+-rwxr-xr-x  1 remnux remnux    9756 Oct  4  2025 vpmstats
+-rwxr-xr-x  1 remnux remnux    9748 Oct  4  2025 wdtctl
+-rwxr-xr-x  1 remnux remnux  388332 Oct  4  2025 wget
+lrwxrwxrwx  1 remnux remnux       9 Oct 26 11:08 wget-device -> /bin/wget
+-rwxr-xr-x  1 remnux remnux  215880 Oct  4  2025 wps_monitor
+-rwxr-xr-x  1 remnux remnux  342948 Oct  4  2025 xtables-multi
+-rwxr-xr-x  1 remnux remnux  293148 Oct  4  2025 zebra
+
+[00;32mls -al squashfs-root/lib/modules/:[00m
+total 24
+drwxrwxr-x 4 remnux remnux  4096 Oct  4  2025 .
+drwxrwxr-x 7 remnux remnux 12288 Oct  4  2025 ..
+drwxrwxr-x 3 remnux remnux  4096 Oct  4  2025 4.1.49
+drwxrwxr-x 4 remnux remnux  4096 Oct  3  2025 4.1.51
+
+[00;33m### PASSWORD FILES #######################################[00m
+squashfs-root/usr/bin/passwd
+squashfs-root/etc/passwd
+squashfs-root/etc/shadow
+
+[00;33m### UNIX-MD5 HASHES ######################################[00m
+
+[00;33m### SSL RELATED FILES ####################################[00m
+[00;32mls -al squashfs-root/etc/ssl:[00m
+total 20
+drwxrwxr-x  2 remnux remnux  4096 Oct  3  2025 .
+drwxr-xr-x 18 remnux remnux  4096 Oct  4  2025 ..
+-rwxr-xr-x  1 remnux remnux 10771 Oct  3  2025 openssl.cnf
+
+squashfs-root/opt/xagent/certs/server.crt
+squashfs-root/opt/xagent/certs/auto_ca.crt
+squashfs-root/opt/xagent/certs/CA-leo.crt
+squashfs-root/opt/xagent/certs/manual_CA.crt
+squashfs-root/opt/xagent/certs/fc_server.crt
+squashfs-root/opt/xagent/certs/server_10years.crt
+squashfs-root/opt/xagent/certs/ca-bundle-mega.crt
+squashfs-root/opt/xagent/certs/server2.crt
+
+[00;33m### SSH RELATED FILES ####################################[00m
+
+[00;33m### CONFIG RELATED FILES #################################[00m
+squashfs-root/usr/local/samba/lib/smb.conf
+squashfs-root/usr/minidlna.conf
+squashfs-root/usr/etc/bftpd.conf
+squashfs-root/usr/sbin/qos.conf
+squashfs-root/opt/etc/usi.conf
+squashfs-root/etc/ndppd.conf
+squashfs-root/etc/gateway.conf
+squashfs-root/etc/udev/udev.conf
+squashfs-root/etc/mdev.conf
+squashfs-root/etc/arno-iptables-firewall/firewall.conf
+squashfs-root/etc/lld2d.conf
+squashfs-root/etc/resolv.conf
+squashfs-root/etc/dms.conf
+squashfs-root/etc/udhcpd.conf
+squashfs-root/usr/sbin/airiq_service.cfg
+squashfs-root/etc/airiq.cfg
+
+[00;33m### DATABASE RELATED FILES ###############################[00m
+
+[00;33m### SHELL SCRIPTS ########################################[00m
+squashfs-root/usr/local/share/arno-iptables-firewall/cenvironment.sh
+squashfs-root/usr/bin/feature_switch.sh
+squashfs-root/usr/bin/setlogLevelForDAL.sh
+squashfs-root/usr/sbin/upgrade.sh
+squashfs-root/usr/sbin/clean-cache.sh
+squashfs-root/usr/sbin/agApi_fwSetTriggerConfByNvram.sh
+squashfs-root/usr/sbin/moni.sh
+squashfs-root/usr/sbin/WlGetDriverStats.sh
+squashfs-root/usr/sbin/agApi_fwSetPortForwardByNvram.sh
+squashfs-root/usr/sbin/setup.sh
+squashfs-root/usr/sbin/WlGetDriverCfg.sh
+squashfs-root/usr/sbin/carno-iptables-firewall.sh
+squashfs-root/usr/sbin/agApi_fwSetRemoteService.sh
+squashfs-root/usr/sbin/tcd_monitor.sh
+squashfs-root/usr/sbin/iqos-setup.sh
+squashfs-root/opt/scripts/dumpsysinfo.sh
+squashfs-root/opt/scripts/stress-fs.sh
+squashfs-root/opt/scripts/stress-proc.sh
+squashfs-root/opt/scripts/stress-xdslupdown.sh
+squashfs-root/opt/xagent/run-xagent.sh
+squashfs-root/opt/rcagent/scripts/comm.sh
+squashfs-root/opt/rcagent/scripts/alias.sh
+squashfs-root/opt/rcagent/scripts/env_nvram.sh
+squashfs-root/opt/rcagent/scripts/unregister.sh
+squashfs-root/opt/rcagent/scripts/register.sh
+squashfs-root/opt/rcagent/scripts/env.sh
+squashfs-root/opt/rcagent/run_server.sh
+squashfs-root/bin/change_cloud_server.sh
+squashfs-root/etc/init.d/ssl.sh
+squashfs-root/etc/init.d/xserdes_init.sh
+squashfs-root/etc/init.d/system-config.sh
+squashfs-root/etc/init.d/gre-tunnel-drivers.sh
+squashfs-root/etc/init.d/hndmfg.sh
+squashfs-root/etc/init.d/x2serdes_init.sh
+squashfs-root/etc/init.d/disk.sh
+squashfs-root/etc/init.d/foxconn_config.sh
+squashfs-root/etc/init.d/hndnvram.sh
+squashfs-root/etc/init.d/wifi.sh
+squashfs-root/etc/init.d/bcm-base-drivers.sh
+squashfs-root/etc/init.d/pm.sh
+squashfs-root/etc/init.d/switch.sh
+squashfs-root/etc/init.d/save-dmesg.sh
+squashfs-root/etc/init.d/d2_countryname.sh
+squashfs-root/etc/init.d/swmdk.sh
+squashfs-root/etc/init.d/mount-fs.sh
+squashfs-root/etc/xagent/upagent/switch.sh
+squashfs-root/etc/xagent/csh/switch.sh
+squashfs-root/etc/xagent/bst/switch.sh
+squashfs-root/etc/xagent/xagent/switch.sh
+squashfs-root/etc/xagent/remGenie/switch.sh
+squashfs-root/etc/xagent/xcenvsw.sh
+squashfs-root/etc/start_crond.sh
+squashfs-root/etc/dyndscp.sh
+squashfs-root/etc/redsocks.sh
+squashfs-root/etc/make_mmc_links.sh
+squashfs-root/etc/make_static_devnodes.sh
+squashfs-root/etc/bdupd_start_schedule.sh
+squashfs-root/etc/rdpa_init.sh
+squashfs-root/etc/mptcp.sh
+squashfs-root/etc/bdupd_start.sh
+squashfs-root/etc/hp_wrapper.sh
+squashfs-root/misc/CA.sh
+
+[00;33m### BINARY FILES #########################################[00m
+squashfs-root/usr/sbin/sample.bin
+squashfs-root/opt/circle/firmware.bin
+squashfs-root/opt/circle/database.bin
+squashfs-root/etc/wlan/dhd/4363c0/rtecdc.bin
+squashfs-root/etc/wlan/dhd/43602a3/rtecdc.bin
+squashfs-root/etc/wlan/dhd/4366c0/rtecdc.bin
+squashfs-root/etc/wlan/dhd/43684b0/rtecdc.bin
+squashfs-root/etc/wlan/dhd/43684b0/rtecdc_wltest.bin
+
+[00;33m### PATTERN IN FILES #####################################[00m
+squashfs-root/usr/include/fw_check.h:upgrade
+squashfs-root/usr/local/share/doc/lzo/NEWS:Upgrade
+squashfs-root/usr/local/share/man/man8/openvpn.8:upgrade
+squashfs-root/usr/share/man/man1/tcpdump.1:upgrade
+squashfs-root/www/ADVANCED_home2.htm:Upgrade
+squashfs-root/www/ADVANCED_home2_tri_band.htm:Upgrade
+squashfs-root/www/Netgear_TNC_Italian.htm:upgrade
+squashfs-root/www/UPG_fw_check.htm:upgrade
+squashfs-root/www/UPG_upgrade.htm:Upgrade
+squashfs-root/www/genie_strtab_Arabic:upgrade
+squashfs-root/www/genie_strtab_Bulgarian:upgrade
+squashfs-root/www/genie_strtab_Croatian:upgrade
+squashfs-root/www/genie_strtab_Dutch:upgrade
+squashfs-root/www/genie_strtab_English:upgrade
+squashfs-root/www/genie_strtab_German:Upgrade
+squashfs-root/www/genie_strtab_Italian:upgrade
+squashfs-root/www/genie_strtab_Korean:upgrade
+squashfs-root/www/genie_strtab_Romanian:upgrade
+squashfs-root/www/genie_strtab_Russian:Upgrade
+squashfs-root/www/genie_strtab_Russian:upgrade
+squashfs-root/www/genie_strtab_TChinese:Upgrade
+squashfs-root/www/genie_strtab_TChinese:upgrade
+squashfs-root/www/string_table_ax11000:Upgrade
+squashfs-root/www/string_table_ax11000:upgrade
+squashfs-root/etc/group:admin
+squashfs-root/usr/local/share/man/man8/openvpn.8:admin
+squashfs-root/usr/minidlna.conf:admin
+squashfs-root/www/MNU_accessUnauthorized_resetPassword.htm:admin
+squashfs-root/www/USB_adv.htm:admin
+squashfs-root/www/USB_adv_add.htm:admin
+squashfs-root/www/USB_adv_edit.htm:admin
+squashfs-root/www/USB_adv_tab.htm:admin
+squashfs-root/www/genie_admin_account.htm:admin
+squashfs-root/www/genie_admin_account2.htm:admin
+squashfs-root/www/genie_secure_password.htm:admin
+squashfs-root/www/genie_strtab_Arabic:admin
+squashfs-root/www/genie_strtab_Bulgarian:admin
+squashfs-root/www/genie_strtab_Chinese:admin
+squashfs-root/www/genie_strtab_Croatian:admin
+squashfs-root/www/genie_strtab_Czech:admin
+squashfs-root/www/genie_strtab_Danish:Admin
+squashfs-root/www/genie_strtab_Danish:admin
+squashfs-root/www/genie_strtab_Dutch:admin
+squashfs-root/www/genie_strtab_English:Admin
+squashfs-root/www/genie_strtab_English:admin
+squashfs-root/www/genie_strtab_Finnish:admin
+squashfs-root/www/genie_strtab_French:admin
+squashfs-root/www/genie_strtab_German:admin
+squashfs-root/www/genie_strtab_Greek:admin
+squashfs-root/www/genie_strtab_Hungarian:admin
+squashfs-root/www/genie_strtab_Italian:admin
+squashfs-root/www/genie_strtab_Japanese:admin
+squashfs-root/www/genie_strtab_Norwegian:Admin
+squashfs-root/www/genie_strtab_Norwegian:admin
+squashfs-root/www/genie_strtab_Polish:admin
+squashfs-root/www/genie_strtab_Portuguese:admin
+squashfs-root/www/genie_strtab_Romanian:admin
+squashfs-root/www/genie_strtab_Russian:admin
+squashfs-root/www/genie_strtab_Slovak:admin
+squashfs-root/www/genie_strtab_Slovenian:admin
+squashfs-root/www/genie_strtab_Spanish:admin
+squashfs-root/www/genie_strtab_Swedish:admin
+squashfs-root/www/genie_strtab_TChinese:admin
+squashfs-root/www/string_table_ax11000:Admin
+squashfs-root/www/string_table_ax11000:admin
+squashfs-root/etc/group:root
+squashfs-root/etc/init.d/hndmfg.sh:root
+squashfs-root/etc/init.d/hndnvram.sh:root
+squashfs-root/etc/init.d/mount-fs.sh:root
+squashfs-root/etc/openssl.cnf:root
+squashfs-root/etc/ssl/openssl.cnf:root
+squashfs-root/include/openssl/obj_mac.h:Root
+squashfs-root/include/openssl/obj_mac.h:root
+squashfs-root/include/openssl/ssl.h:root
+squashfs-root/openssl.cnf:root
+squashfs-root/opt/rcagent/scripts/comm.sh:root
+squashfs-root/opt/xagent/certs/ca-bundle-mega.crt:ROOT
+squashfs-root/opt/xagent/certs/ca-bundle-mega.crt:Root
+squashfs-root/opt/xagent/certs/ca-bundle-mega.crt:root
+squashfs-root/share/Vender_MAC_Match_Table-V0.0.0.txt:ROOT
+squashfs-root/share/Vender_MAC_Match_Table-V0.0.0.txt:Root
+squashfs-root/share/doc/pcre/html/NON-AUTOTOOLS-BUILD.txt:root
+squashfs-root/share/doc/pcre/html/index.html:root
+squashfs-root/share/macaddress_oui.json:Root
+squashfs-root/share/man/man8/radvd.8:root
+squashfs-root/share/oui.csv:ROOT
+squashfs-root/share/oui36.csv:Root
+squashfs-root/usr/etc/bftpd.conf:Root
+squashfs-root/usr/etc/bftpd.conf:root
+squashfs-root/usr/local/include/openvpn-plugin.h:root
+squashfs-root/usr/local/lib/openvpn/plugins/openvpn-plugin-down-root.la:root
+squashfs-root/usr/local/share/doc/openvpn/README.down-root:root
+squashfs-root/usr/local/share/man/man8/openvpn.8:root
+squashfs-root/usr/minidlna.conf:root
+squashfs-root/usr/sbin/arno-iptables-firewall:Root
+squashfs-root/usr/sbin/arno-iptables-firewall:root
+squashfs-root/usr/sbin/carno-iptables-firewall.sh:Root
+squashfs-root/usr/sbin/carno-iptables-firewall.sh:root
+squashfs-root/usr/share/man/man1/iperf.1:root
+squashfs-root/usr/share/man/man1/tcpdump.1:root
+squashfs-root/webs/jquery.js:root
+squashfs-root/www/Nighthawk_App_files/all.css:root
+squashfs-root/www/Nighthawk_App_files/bootstrap.min.css:root
+squashfs-root/www/Nighthawk_App_files/jquery-1.12.4.js.download:root
+squashfs-root/www/Public_UPNP_gatedesc.xml:root
+squashfs-root/www/css/qos_tabs.css:root
+squashfs-root/www/css/tabs.css:root
+squashfs-root/www/dtree.js:root
+squashfs-root/www/jquery-1.11.2.js:root
+squashfs-root/www/string_table_ax11000:root
+squashfs-root/etc/openssl.cnf:password
+squashfs-root/etc/ppp/peers/pptp_dial:password
+squashfs-root/etc/ssl/openssl.cnf:password
+squashfs-root/include/openssl/engine.h:password
+squashfs-root/include/openssl/evp.h:Password
+squashfs-root/include/openssl/evp.h:password
+squashfs-root/include/openssl/obj_mac.h:password
+squashfs-root/include/openssl/pkcs12.h:password
+squashfs-root/include/openssl/ssl.h:password
+squashfs-root/include/openssl/ui.h:password
+squashfs-root/include/openssl/x509.h:Password
+squashfs-root/openssl.cnf:password
+squashfs-root/opt/rcagent/scripts/comm.sh:Password
+squashfs-root/opt/rcagent/scripts/comm.sh:password
+squashfs-root/usr/etc/bftpd.conf:password
+squashfs-root/usr/local/share/doc/openvpn/Changes.rst:Password
+squashfs-root/usr/local/share/doc/openvpn/Changes.rst:password
+squashfs-root/usr/local/share/doc/openvpn/gui-notes.txt:PASSWORD
+squashfs-root/usr/local/share/doc/openvpn/gui-notes.txt:password
+squashfs-root/usr/local/share/doc/openvpn/management-notes.txt:PASSWORD
+squashfs-root/usr/local/share/doc/openvpn/management-notes.txt:password
+squashfs-root/usr/local/share/man/man8/openvpn.8:password
+squashfs-root/webs/jquery.js:password
+squashfs-root/www/BAS_l2tp.htm:password
+squashfs-root/www/BAS_l2tp_jp.htm:password
+squashfs-root/www/BAS_pppoe.htm:password
+squashfs-root/www/BAS_pppoe_flet.htm:password
+squashfs-root/www/BAS_pppoe_flet2.htm:password
+squashfs-root/www/BAS_pppoe_jp.htm:password
+squashfs-root/www/BAS_pppoe_other.htm:password
+squashfs-root/www/BAS_pptp.htm:password
+squashfs-root/www/BAS_pptp_jp.htm:password
+squashfs-root/www/CongratulationsFULL.htm:Password
+squashfs-root/www/DNS_ddns.htm:password
+squashfs-root/www/FW_email.htm:password
+squashfs-root/www/IPV6_pppoe.htm:password
+squashfs-root/www/IPV6_pppoe_jp.htm:password
+squashfs-root/www/LAN_lan.htm:password
+squashfs-root/www/MNU_accessUnauthorized_resetPassword.htm:password
+squashfs-root/www/MNU_access_login_frame.htm:password
+squashfs-root/www/Netgear_TNC_English.htm:password
+squashfs-root/www/Netgear_TNC_Italian.htm:password
+squashfs-root/www/Nighthawk_App_files/jquery-1.12.4.js.download:password
+squashfs-root/www/PWD_password.htm:password
+squashfs-root/www/USB_adv.htm:password
+squashfs-root/www/USB_adv_add.htm:password
+squashfs-root/www/USB_adv_edit.htm:password
+squashfs-root/www/USB_adv_tab.htm:password
+squashfs-root/www/WIZ_pppoe.htm:password
+squashfs-root/www/WIZ_pppoe_fleteast.htm:password
+squashfs-root/www/WIZ_pppoe_fletother.htm:password
+squashfs-root/www/WIZ_pppoe_fletwest.htm:password
+squashfs-root/www/WIZ_pptp.htm:password
+squashfs-root/www/WLG_2g_wireless1_2.htm:password
+squashfs-root/www/WLG_2g_wireless2_2.htm:password
+squashfs-root/www/WLG_5g_wireless2_2.htm:password
+squashfs-root/www/WLG_5g_wireless2_3.htm:password
+squashfs-root/www/WLG_wireless_dual_band_r10.htm:password
+squashfs-root/www/WLG_wireless_tri_band.htm:password
+squashfs-root/www/css/custom.css:password
+squashfs-root/www/css/modalBoxControl.css:password
+squashfs-root/www/genie_admin_account.htm:password
+squashfs-root/www/genie_admin_account2.htm:password
+squashfs-root/www/genie_pppoe.htm:password
+squashfs-root/www/genie_pppoe2.htm:password
+squashfs-root/www/genie_pptp.htm:password
+squashfs-root/www/genie_pptp2.htm:password
+squashfs-root/www/genie_secure_password.htm:password
+squashfs-root/www/genie_strtab_Arabic:Password
+squashfs-root/www/genie_strtab_Arabic:password
+squashfs-root/www/genie_strtab_Bulgarian:Password
+squashfs-root/www/genie_strtab_Bulgarian:password
+squashfs-root/www/genie_strtab_Chinese:password
+squashfs-root/www/genie_strtab_Croatian:Password
+squashfs-root/www/genie_strtab_Croatian:password
+squashfs-root/www/genie_strtab_Czech:password
+squashfs-root/www/genie_strtab_Danish:password
+squashfs-root/www/genie_strtab_Dutch:password
+squashfs-root/www/genie_strtab_English:Password
+squashfs-root/www/genie_strtab_English:password
+squashfs-root/www/genie_strtab_Finnish:password
+squashfs-root/www/genie_strtab_French:password
+squashfs-root/www/genie_strtab_German:password
+squashfs-root/www/genie_strtab_Greek:password
+squashfs-root/www/genie_strtab_Hungarian:password
+squashfs-root/www/genie_strtab_Italian:Password
+squashfs-root/www/genie_strtab_Italian:password
+squashfs-root/www/genie_strtab_Japanese:password
+squashfs-root/www/genie_strtab_Korean:password
+squashfs-root/www/genie_strtab_Norwegian:password
+squashfs-root/www/genie_strtab_Polish:password
+squashfs-root/www/genie_strtab_Portuguese:password
+squashfs-root/www/genie_strtab_Romanian:password
+squashfs-root/www/genie_strtab_Russian:Password
+squashfs-root/www/genie_strtab_Russian:password
+squashfs-root/www/genie_strtab_Slovak:password
+squashfs-root/www/genie_strtab_Slovenian:password
+squashfs-root/www/genie_strtab_Spanish:password
+squashfs-root/www/genie_strtab_Swedish:password
+squashfs-root/www/genie_strtab_TChinese:Password
+squashfs-root/www/genie_strtab_TChinese:password
+squashfs-root/www/genie_wifi_change.htm:password
+squashfs-root/www/jquery-1.11.2.js:password
+squashfs-root/www/jquery-1.8.js:password
+squashfs-root/www/jquery.js:password
+squashfs-root/www/script/jquery.min.js:password
+squashfs-root/www/script/script.js:password
+squashfs-root/www/string_table_ax11000:Password
+squashfs-root/www/string_table_ax11000:password
+squashfs-root/etc/services:passwd
+squashfs-root/etc/start_crond.sh:passwd
+squashfs-root/include/openssl/ssl.h:passwd
+squashfs-root/include/openssl/ssl2.h:passwd
+squashfs-root/usr/etc/bftpd.conf:PASSWD
+squashfs-root/usr/etc/bftpd.conf:passwd
+squashfs-root/www/MNU_accessUnauthorized_resetPassword.htm:passwd
+squashfs-root/www/PWD_password.htm:passwd
+squashfs-root/www/genie_admin_account.htm:passwd
+squashfs-root/www/genie_admin_account2.htm:passwd
+squashfs-root/www/genie_secure_password.htm:passwd
+squashfs-root/bin/c_rehash:pwd
+squashfs-root/usr/sbin/iqos-setup.sh:pwd
+squashfs-root/usr/sbin/setup.sh:pwd
+squashfs-root/www/DNS_ddns.htm:pwd
+squashfs-root/etc/init.d/ssl.sh:dropbear
+squashfs-root/etc/services:SSL
+squashfs-root/etc/services:ssl
+squashfs-root/etc/ssl/openssl.cnf:SSL
+squashfs-root/include/openssl/asn1.h:SSL
+squashfs-root/include/openssl/asn1_mac.h:SSL
+squashfs-root/include/openssl/bio.h:SSL
+squashfs-root/include/openssl/bio.h:ssl
+squashfs-root/include/openssl/blowfish.h:SSL
+squashfs-root/include/openssl/bn.h:SSL
+squashfs-root/include/openssl/buffer.h:SSL
+squashfs-root/include/openssl/cast.h:SSL
+squashfs-root/include/openssl/conf.h:SSL
+squashfs-root/include/openssl/conf_api.h:SSL
+squashfs-root/include/openssl/crypto.h:SSL
+squashfs-root/include/openssl/des.h:SSL
+squashfs-root/include/openssl/dh.h:SSL
+squashfs-root/include/openssl/dsa.h:SSL
+squashfs-root/include/openssl/dtls1.h:ssl
+squashfs-root/include/openssl/engine.h:SSL
+squashfs-root/include/openssl/engine.h:ssl
+squashfs-root/include/openssl/err.h:SSL
+squashfs-root/include/openssl/evp.h:SSL
+squashfs-root/include/openssl/hmac.h:SSL
+squashfs-root/include/openssl/idea.h:SSL
+squashfs-root/include/openssl/kssl.h:SSL
+squashfs-root/include/openssl/kssl.h:ssl
+squashfs-root/include/openssl/lhash.h:SSL
+squashfs-root/include/openssl/md4.h:SSL
+squashfs-root/include/openssl/md5.h:SSL
+squashfs-root/include/openssl/mdc2.h:SSL
+squashfs-root/include/openssl/obj_mac.h:SSL
+squashfs-root/include/openssl/objects.h:SSL
+squashfs-root/include/openssl/ossl_typ.h:SSL
+squashfs-root/include/openssl/pem.h:SSL
+squashfs-root/include/openssl/pkcs7.h:SSL
+squashfs-root/include/openssl/rand.h:SSL
+squashfs-root/include/openssl/rc2.h:SSL
+squashfs-root/include/openssl/rc4.h:SSL
+squashfs-root/include/openssl/ripemd.h:SSL
+squashfs-root/include/openssl/rsa.h:SSL
+squashfs-root/include/openssl/sha.h:SSL
+squashfs-root/include/openssl/srtp.h:SSL
+squashfs-root/include/openssl/srtp.h:ssl
+squashfs-root/include/openssl/ssl.h:SSL
+squashfs-root/include/openssl/ssl.h:ssl
+squashfs-root/include/openssl/ssl2.h:SSL
+squashfs-root/include/openssl/ssl2.h:ssl
+squashfs-root/include/openssl/ssl23.h:SSL
+squashfs-root/include/openssl/ssl23.h:ssl
+squashfs-root/include/openssl/ssl3.h:SSL
+squashfs-root/include/openssl/ssl3.h:ssl
+squashfs-root/include/openssl/stack.h:SSL
+squashfs-root/include/openssl/symhacks.h:SSL
+squashfs-root/include/openssl/tls1.h:SSL
+squashfs-root/include/openssl/tls1.h:ssl
+squashfs-root/include/openssl/txt_db.h:SSL
+squashfs-root/include/openssl/x509.h:SSL
+squashfs-root/include/openssl/x509_vfy.h:SSL
+squashfs-root/misc/tsget:SSL
+squashfs-root/openssl.cnf:SSL
+squashfs-root/opt/xagent/certs/ca-bundle-mega.crt:SSL
+squashfs-root/share/Vender_MAC_Match_Table-V0.0.0.txt:SSL
+squashfs-root/share/macaddress_oui.json:SSL
+squashfs-root/share/macaddress_oui.json:Ssl
+squashfs-root/share/oui36.csv:SSL
+squashfs-root/usr/local/include/openvpn-msg.h:SSL
+squashfs-root/usr/local/include/openvpn-plugin.h:SSL
+squashfs-root/usr/local/share/doc/openvpn/COPYING:SSL
+squashfs-root/usr/local/share/doc/openvpn/Changes.rst:SSL
+squashfs-root/usr/local/share/doc/openvpn/README:ssl
+squashfs-root/usr/local/share/doc/openvpn/management-notes.txt:SSL
+squashfs-root/usr/local/share/man/man8/openvpn.8:SSL
+squashfs-root/usr/local/share/man/man8/openvpn.8:ssl
+squashfs-root/www/OpenSourceLicense.html:SSL
+squashfs-root/etc/openssl.cnf:private key
+squashfs-root/etc/ssl/openssl.cnf:private key
+squashfs-root/include/openssl/dsa.h:private key
+squashfs-root/include/openssl/ec.h:private key
+squashfs-root/include/openssl/ecdsa.h:private key
+squashfs-root/include/openssl/obj_mac.h:Private Key
+squashfs-root/include/openssl/objects.h:Private Key
+squashfs-root/include/openssl/pem.h:PRIVATE KEY
+squashfs-root/include/openssl/pkcs7.h:private key
+squashfs-root/include/openssl/rsa.h:private key
+squashfs-root/include/openssl/x509.h:private key
+squashfs-root/misc/CA.pl:private key
+squashfs-root/misc/CA.sh:private key
+squashfs-root/openssl.cnf:private key
+squashfs-root/usr/local/share/doc/openvpn/Changes.rst:private key
+squashfs-root/usr/local/share/doc/openvpn/management-notes.txt:Private Key
+squashfs-root/usr/local/share/doc/openvpn/management-notes.txt:private key
+squashfs-root/usr/local/share/man/man8/openvpn.8:private key
+squashfs-root/etc/services:telnet
+squashfs-root/share/Vender_MAC_Match_Table-V0.0.0.txt:TELNET
+squashfs-root/share/macaddress_oui.json:Telnet
+squashfs-root/share/oui.csv:TELNET
+squashfs-root/usr/local/share/doc/openvpn/management-notes.txt:telnet
+squashfs-root/usr/local/share/man/man5/openvpn-examples.5:telnet
+squashfs-root/usr/local/share/man/man8/openvpn.8:telnet
+squashfs-root/usr/share/man/man1/tcpdump.1:Telnet
+squashfs-root/usr/share/man/man1/tcpdump.1:telnet
+squashfs-root/www/string_table_ax11000:Telnet
+squashfs-root/etc/ssl/openssl.cnf:secret
+squashfs-root/include/openssl/dh.h:secret
+squashfs-root/include/openssl/dsa.h:secret
+squashfs-root/include/openssl/pkcs12.h:Secret
+squashfs-root/include/openssl/pkcs12.h:secret
+squashfs-root/include/openssl/rsa.h:secret
+squashfs-root/include/openssl/ssl.h:secret
+squashfs-root/include/openssl/tls1.h:secret
+squashfs-root/openssl.cnf:secret
+squashfs-root/share/Vender_MAC_Match_Table-V0.0.0.txt:Secret
+squashfs-root/share/macaddress_oui.json:Secret
+squashfs-root/share/oui.csv:Secret
+squashfs-root/usr/etc/bftpd.conf:secret
+squashfs-root/usr/local/share/doc/openvpn/Changes.rst:secret
+squashfs-root/usr/local/share/man/man5/openvpn-examples.5:secret
+squashfs-root/usr/local/share/man/man8/openvpn.8:Secret
+squashfs-root/usr/local/share/man/man8/openvpn.8:secret
+squashfs-root/usr/share/man/man1/tcpdump.1:secret
+squashfs-root/www/Netgear_TNC_English.htm:secret
+squashfs-root/www/Netgear_TNC_French.htm:secret
+squashfs-root/www/Nighthawk_App_files/all.css:secret
+squashfs-root/www/genie_strtab_Arabic:secret
+squashfs-root/www/genie_strtab_Bulgarian:secret
+squashfs-root/www/genie_strtab_Chinese:secret
+squashfs-root/www/genie_strtab_Croatian:secret
+squashfs-root/www/genie_strtab_Czech:secret
+squashfs-root/www/genie_strtab_Danish:secret
+squashfs-root/www/genie_strtab_English:secret
+squashfs-root/www/genie_strtab_Finnish:secret
+squashfs-root/www/genie_strtab_French:secret
+squashfs-root/www/genie_strtab_German:secret
+squashfs-root/www/genie_strtab_Greek:secret
+squashfs-root/www/genie_strtab_Hungarian:secret
+squashfs-root/www/genie_strtab_Italian:secret
+squashfs-root/www/genie_strtab_Japanese:secret
+squashfs-root/www/genie_strtab_Korean:secret
+squashfs-root/www/genie_strtab_Norwegian:secret
+squashfs-root/www/genie_strtab_Polish:secret
+squashfs-root/www/genie_strtab_Portuguese:secret
+squashfs-root/www/genie_strtab_Romanian:secret
+squashfs-root/www/genie_strtab_Russian:secret
+squashfs-root/www/genie_strtab_Slovak:secret
+squashfs-root/www/genie_strtab_Slovenian:secret
+squashfs-root/www/genie_strtab_Spanish:secret
+squashfs-root/www/genie_strtab_Swedish:secret
+squashfs-root/www/genie_strtab_TChinese:secret
+squashfs-root/www/string_table_ax11000:Secret
+squashfs-root/bin/startcircle:token
+squashfs-root/include/openssl/obj_mac.h:Token
+squashfs-root/include/openssl/obj_mac.h:token
+squashfs-root/include/openssl/ts.h:token
+squashfs-root/share/macaddress_oui.json:Token
+squashfs-root/usr/local/share/doc/openvpn/Changes.rst:token
+squashfs-root/usr/local/share/doc/openvpn/management-notes.txt:Token
+squashfs-root/usr/local/share/doc/openvpn/management-notes.txt:token
+squashfs-root/usr/local/share/man/man8/openvpn.8:Token
+squashfs-root/usr/local/share/man/man8/openvpn.8:token
+squashfs-root/usr/share/man/man1/tcpdump.1:Token
+squashfs-root/www/jquery-1.11.2.js:token
+squashfs-root/usr/sbin/WlGetDriverStats.sh:cmd=
+squashfs-root/usr/sbin/iqos-setup.sh:cmd=
+squashfs-root/usr/sbin/setup.sh:cmd=
+squashfs-root/usr/sbin/tcd_monitor.sh:cmd=
+squashfs-root/usr/etc/bftpd.conf:ADMIN_PASS
+squashfs-root/etc/init.d/bst:amazonaws
+squashfs-root/etc/xagent/bst/bst.dev.env:amazonaws
+squashfs-root/etc/xagent/bst/bst.qa.env:amazonaws
+squashfs-root/usr/local/share/doc/openvpn/Changes.rst:auth_token
+squashfs-root/bin/change_cloud_server.sh:config
+squashfs-root/bin/pcre-config:config
+squashfs-root/bin/runner:config
+squashfs-root/etc/arno-iptables-firewall/firewall.conf:config
+squashfs-root/etc/init.d/d2:config
+squashfs-root/etc/init.d/pm.sh:config
+squashfs-root/etc/mptcp.sh:config
+squashfs-root/etc/redsocks.sh:config
+squashfs-root/etc/ssl/openssl.cnf:config
+squashfs-root/etc/xagent/xcenvsw.sh:config
+squashfs-root/include/openssl/engine.h:config
+squashfs-root/include/openssl/kssl.h:Config
+squashfs-root/include/openssl/opensslconf.h:config
+squashfs-root/lib/pkgconfig/libpcre.pc:config
+squashfs-root/lib/pkgconfig/libpcrecpp.pc:config
+squashfs-root/lib/pkgconfig/libpcreposix.pc:config
+squashfs-root/openssl.cnf:config
+squashfs-root/opt/scripts/dumpsysinfo.sh:config
+squashfs-root/share/device-info:config
+squashfs-root/share/doc/pcre/ChangeLog:config
+squashfs-root/share/doc/pcre/NEWS:config
+squashfs-root/share/doc/pcre/README:config
+squashfs-root/share/doc/pcre/html/NON-AUTOTOOLS-BUILD.txt:config
+squashfs-root/share/doc/pcre/html/README.txt:config
+squashfs-root/share/doc/pcre/html/index.html:config
+squashfs-root/share/doc/pcre/html/pcre-config.html:config
+squashfs-root/share/doc/pcre/html/pcre.html:config
+squashfs-root/share/doc/pcre/html/pcrebuild.html:config
+squashfs-root/share/doc/pcre/html/pcredemo.html:config
+squashfs-root/share/doc/pcre/pcre-config.txt:CONFIG
+squashfs-root/share/doc/pcre/pcre-config.txt:config
+squashfs-root/share/doc/pcre/pcre.txt:config
+squashfs-root/share/man/man1/pcre-config.1:CONFIG
+squashfs-root/share/man/man1/pcre-config.1:config
+squashfs-root/share/man/man3/pcre.3:config
+squashfs-root/share/man/man3/pcredemo.3:config
+squashfs-root/share/man/man8/radvd.8:config
+squashfs-root/usr/local/include/lzo/lzoconf.h:config
+squashfs-root/usr/local/include/openvpn-plugin.h:config
+squashfs-root/usr/local/share/arno-iptables-firewall/cenvironment.sh:config
+squashfs-root/usr/local/share/arno-iptables-firewall/environment:config
+squashfs-root/usr/local/share/doc/lzo/LZO.FAQ:config
+squashfs-root/usr/local/share/doc/openvpn/Changes.rst:Config
+squashfs-root/usr/local/share/doc/openvpn/Changes.rst:config
+squashfs-root/usr/local/share/doc/openvpn/README.IPv6:config
+squashfs-root/usr/local/share/doc/openvpn/README.down-root:config
+squashfs-root/usr/local/share/doc/openvpn/README:config
+squashfs-root/usr/local/share/doc/openvpn/management-notes.txt:config
+squashfs-root/usr/local/share/man/man8/openvpn.8:config
+squashfs-root/usr/sbin/WlGetDriverCfg.sh:config
+squashfs-root/usr/sbin/arno-iptables-firewall:config
+squashfs-root/usr/sbin/carno-iptables-firewall.sh:config
+squashfs-root/usr/sbin/setup.sh:config
+squashfs-root/webs/gauge.min.js:config
+squashfs-root/webs/jquery.jqplot.js:config
+squashfs-root/webs/plugins/jqplot.canvasOverlay.js:config
+squashfs-root/webs/plugins/jqplot.cursor.js:config
+squashfs-root/webs/plugins/jqplot.dragable.js:config
+squashfs-root/webs/plugins/jqplot.highlighter.js:config
+squashfs-root/webs/plugins/jqplot.pointLabels.js:config
+squashfs-root/webs/plugins/jqplot.trendline.js:config
+squashfs-root/webs/tablesorter/jquery.tablesorter.min.js:config
+squashfs-root/www/IPV6_6rd.htm:Config
+squashfs-root/www/IPV6_auto.htm:Config
+squashfs-root/www/IPV6_basic.htm:Config
+squashfs-root/www/IPV6_basictop.htm:Config
+squashfs-root/www/IPV6_dhcp.htm:Config
+squashfs-root/www/IPV6_disable.htm:Config
+squashfs-root/www/IPV6_dslite.htm:Config
+squashfs-root/www/IPV6_dslite_jp.htm:Config
+squashfs-root/www/IPV6_fixed.htm:Config
+squashfs-root/www/IPV6_passthrough.htm:Config
+squashfs-root/www/IPV6_plus.htm:Config
+squashfs-root/www/IPV6_pppoe.htm:Config
+squashfs-root/www/IPV6_tunnel.htm:Config
+squashfs-root/www/Nighthawk_App_files/bootstrap.min.js.download:config
+squashfs-root/www/Nighthawk_App_files/wow.js.download:config
+squashfs-root/www/script/highcharts.js:config
+squashfs-root/www/start.htm:config
+squashfs-root/www/string_table_ax11000:Config
+squashfs-root/www/string_table_ax11000:config
+squashfs-root/opt/rcagent/scripts/comm.sh:credentials
+squashfs-root/usr/local/share/doc/openvpn/management-notes.txt:credentials
+squashfs-root/usr/local/share/man/man8/openvpn.8:credentials
+
+[00;33m### WEB SERVERS ##########################################[00m
+squashfs-root/usr/sbin/httpd
+
+squashfs-root/usr/sbin/httpd: ELF 32-bit LSB pie executable, ARM, EABI5 version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux.so.3, for GNU/Linux 4.1.0, stripped
+V1.0.11.148
+
+[00;33m### COMMAND INJECTION FUNCTIONS ##########################[00m
+squashfs-root/bin/c_rehash:system
+squashfs-root/etc/AX11000:system
+squashfs-root/etc/init.d/hndmfg.sh:System
+squashfs-root/etc/init.d/hndmfg.sh:system
+squashfs-root/etc/init.d/hndnvram.sh:system
+squashfs-root/etc/init.d/pm.sh:system
+squashfs-root/etc/init.d/system-config.sh:system
+squashfs-root/etc/inittab:system
+squashfs-root/etc/ppp/options.pptp:system
+squashfs-root/etc/profile:system
+squashfs-root/include/openssl/bn.h:system
+squashfs-root/include/openssl/dso.h:system
+squashfs-root/include/openssl/engine.h:system
+squashfs-root/include/openssl/obj_mac.h:System
+squashfs-root/include/openssl/objects.h:System
+squashfs-root/include/openssl/ts.h:system
+squashfs-root/misc/CA.pl:system
+squashfs-root/opt/rcagent/scripts/comm.sh:system
+squashfs-root/opt/scripts/dumpsysinfo.sh:System
+squashfs-root/opt/scripts/dumpsysinfo.sh:system
+squashfs-root/opt/scripts/stress-proc.sh:system
+squashfs-root/opt/scripts/stress-xdslupdown.sh:system
+squashfs-root/opt/xagent/run-xagent.sh:system
+squashfs-root/share/Vender_MAC_Match_Table-V0.0.0.txt:SYSTEM
+squashfs-root/share/Vender_MAC_Match_Table-V0.0.0.txt:System
+squashfs-root/share/Vender_MAC_Match_Table-V0.0.0.txt:system
+squashfs-root/share/doc/pcre/ChangeLog:system
+squashfs-root/share/doc/pcre/NEWS:system
+squashfs-root/share/doc/pcre/README:system
+squashfs-root/share/doc/pcre/html/NON-AUTOTOOLS-BUILD.txt:System
+squashfs-root/share/doc/pcre/html/NON-AUTOTOOLS-BUILD.txt:system
+squashfs-root/share/doc/pcre/html/README.txt:system
+squashfs-root/share/doc/pcre/html/pcre-config.html:system
+squashfs-root/share/doc/pcre/html/pcreapi.html:system
+squashfs-root/share/doc/pcre/html/pcrebuild.html:system
+squashfs-root/share/doc/pcre/html/pcredemo.html:system
+squashfs-root/share/doc/pcre/html/pcregrep.html:system
+squashfs-root/share/doc/pcre/html/pcrelimits.html:system
+squashfs-root/share/doc/pcre/html/pcrepattern.html:system
+squashfs-root/share/doc/pcre/html/pcresample.html:system
+squashfs-root/share/doc/pcre/html/pcrestack.html:system
+squashfs-root/share/doc/pcre/pcre-config.txt:system
+squashfs-root/share/doc/pcre/pcre.txt:system
+squashfs-root/share/doc/pcre/pcregrep.txt:system
+squashfs-root/share/macaddress_oui.json:SYSTEM
+squashfs-root/share/macaddress_oui.json:System
+squashfs-root/share/macaddress_oui.json:system
+squashfs-root/share/mam.csv:SYSTEM
+squashfs-root/share/mam.csv:System
+squashfs-root/share/man/man1/hd-idle.1:system
+squashfs-root/share/man/man1/pcre-config.1:system
+squashfs-root/share/man/man1/pcregrep.1:system
+squashfs-root/share/man/man3/pcreapi.3:system
+squashfs-root/share/man/man3/pcrebuild.3:system
+squashfs-root/share/man/man3/pcredemo.3:system
+squashfs-root/share/man/man3/pcrelimits.3:system
+squashfs-root/share/man/man3/pcrepattern.3:system
+squashfs-root/share/man/man3/pcresample.3:system
+squashfs-root/share/man/man3/pcrestack.3:system
+squashfs-root/share/oui.csv:SYSTEM
+squashfs-root/share/oui.csv:System
+squashfs-root/share/oui.csv:system
+squashfs-root/share/oui36.csv:SYSTEM
+squashfs-root/share/oui36.csv:System
+squashfs-root/share/oui36.csv:system
+squashfs-root/usr/etc/bftpd.conf:system
+squashfs-root/usr/local/share/doc/lzo/COPYING:system
+squashfs-root/usr/local/share/doc/lzo/NEWS:system
+squashfs-root/usr/local/share/doc/openvpn/COPYRIGHT.GPL:system
+squashfs-root/usr/local/share/doc/openvpn/Changes.rst:SYSTEM
+squashfs-root/usr/local/share/doc/openvpn/Changes.rst:system
+squashfs-root/usr/local/share/doc/openvpn/management-notes.txt:system
+squashfs-root/usr/local/share/man/man5/openvpn-examples.5:system
+squashfs-root/usr/local/share/man/man8/openvpn.8:System
+squashfs-root/usr/local/share/man/man8/openvpn.8:system
+squashfs-root/usr/sbin/TmToNtgr_dev_mapping:system
+squashfs-root/usr/sbin/WlGetDriverStats.sh:System
+squashfs-root/usr/sbin/flash_policy.xml:SYSTEM
+squashfs-root/usr/sbin/upgrade.sh:System
+squashfs-root/usr/sbin/upgrade.sh:system
+squashfs-root/usr/share/man/man1/iperf.1:system
+squashfs-root/usr/share/man/man1/tcpdump.1:System
+squashfs-root/usr/share/man/man1/tcpdump.1:system
+squashfs-root/www/GPL_rev1.htm:system
+squashfs-root/www/Netgear_TNC_English.htm:SYSTEM
+squashfs-root/www/Netgear_TNC_English.htm:system
+squashfs-root/www/Netgear_TNC_German.htm:SYSTEM
+squashfs-root/www/Netgear_TNC_German.htm:System
+squashfs-root/www/Netgear_TNC_Polish.htm:system
+squashfs-root/www/Netgear_TNC_Swedish.htm:SYSTEM
+squashfs-root/www/Netgear_TNC_Swedish.htm:system
+squashfs-root/www/Nighthawk_App_files/bootstrap.min.css:system
+squashfs-root/www/OpenSourceLicense.html:System
+squashfs-root/www/OpenSourceLicense.html:system
+squashfs-root/www/WLG_2g_wireless1_2.htm:System
+squashfs-root/www/WLG_5g_wireless1_2.htm:System
+squashfs-root/www/WLG_5g_wireless1_3.htm:System
+squashfs-root/www/css/standalone.css:system
+squashfs-root/www/debug.htm:System
+squashfs-root/www/genie_strtab_Arabic:SYSTEM
+squashfs-root/www/genie_strtab_Arabic:system
+squashfs-root/www/genie_strtab_Bulgarian:SYSTEM
+squashfs-root/www/genie_strtab_Bulgarian:system
+squashfs-root/www/genie_strtab_Chinese:SYSTEM
+squashfs-root/www/genie_strtab_Chinese:system
+squashfs-root/www/genie_strtab_Croatian:SYSTEM
+squashfs-root/www/genie_strtab_Croatian:system
+squashfs-root/www/genie_strtab_Czech:SYSTEM
+squashfs-root/www/genie_strtab_Czech:system
+squashfs-root/www/genie_strtab_Danish:SYSTEM
+squashfs-root/www/genie_strtab_Danish:system
+squashfs-root/www/genie_strtab_English:SYSTEM
+squashfs-root/www/genie_strtab_English:system
+squashfs-root/www/genie_strtab_Finnish:SYSTEM
+squashfs-root/www/genie_strtab_Finnish:system
+squashfs-root/www/genie_strtab_French:SYSTEM
+squashfs-root/www/genie_strtab_French:system
+squashfs-root/www/genie_strtab_German:SYSTEM
+squashfs-root/www/genie_strtab_German:System
+squashfs-root/www/genie_strtab_German:system
+squashfs-root/www/genie_strtab_Greek:SYSTEM
+squashfs-root/www/genie_strtab_Greek:system
+squashfs-root/www/genie_strtab_Hungarian:SYSTEM
+squashfs-root/www/genie_strtab_Hungarian:system
+squashfs-root/www/genie_strtab_Italian:SYSTEM
+squashfs-root/www/genie_strtab_Italian:system
+squashfs-root/www/genie_strtab_Japanese:SYSTEM
+squashfs-root/www/genie_strtab_Japanese:system
+squashfs-root/www/genie_strtab_Korean:SYSTEM
+squashfs-root/www/genie_strtab_Korean:system
+squashfs-root/www/genie_strtab_Norwegian:SYSTEM
+squashfs-root/www/genie_strtab_Norwegian:system
+squashfs-root/www/genie_strtab_Polish:SYSTEM
+squashfs-root/www/genie_strtab_Polish:system
+squashfs-root/www/genie_strtab_Portuguese:SYSTEM
+squashfs-root/www/genie_strtab_Portuguese:system
+squashfs-root/www/genie_strtab_Romanian:SYSTEM
+squashfs-root/www/genie_strtab_Romanian:system
+squashfs-root/www/genie_strtab_Russian:SYSTEM
+squashfs-root/www/genie_strtab_Russian:System
+squashfs-root/www/genie_strtab_Russian:system
+squashfs-root/www/genie_strtab_Slovak:SYSTEM
+squashfs-root/www/genie_strtab_Slovak:system
+squashfs-root/www/genie_strtab_Slovenian:SYSTEM
+squashfs-root/www/genie_strtab_Slovenian:system
+squashfs-root/www/genie_strtab_Spanish:SYSTEM
+squashfs-root/www/genie_strtab_Spanish:system
+squashfs-root/www/genie_strtab_Swedish:SYSTEM
+squashfs-root/www/genie_strtab_Swedish:system
+squashfs-root/www/genie_strtab_TChinese:SYSTEM
+squashfs-root/www/genie_strtab_TChinese:System
+squashfs-root/www/genie_strtab_TChinese:system
+squashfs-root/www/script/script.js:system
+squashfs-root/www/start.htm:system
+squashfs-root/www/string_table_ax11000:System
+squashfs-root/www/string_table_ax11000:system
+squashfs-root/bin/pcre-config:exec
+squashfs-root/etc/services:exec
+squashfs-root/include/pcre.h:Exec
+squashfs-root/include/pcre.h:exec
+squashfs-root/misc/CA.sh:exec
+squashfs-root/opt/rcagent/scripts/comm.sh:exec
+squashfs-root/share/doc/pcre/ChangeLog:exec
+squashfs-root/share/doc/pcre/NEWS:exec
+squashfs-root/share/doc/pcre/html/pcre-config.html:exec
+squashfs-root/share/doc/pcre/pcre-config.txt:exec
+squashfs-root/share/man/man1/pcre-config.1:exec
+squashfs-root/usr/sbin/zipgrep:exec
+squashfs-root/webs/jquery-ui/jquery-ui.min.js:exec
+squashfs-root/webs/jquery-ui/jquery.effects.core.min.js:exec
+squashfs-root/webs/jquery.jqplot.js:exec
+squashfs-root/webs/jquery.js:exec
+squashfs-root/webs/plugins/jqplot.ciParser.js:exec
+squashfs-root/www/Nighthawk_App_files/jquery-1.12.4.js.download:exec
+squashfs-root/www/jquery-1.11.2.js:exec
+squashfs-root/www/jquery-1.8.js:exec
+squashfs-root/www/jquery-ui-1.11.2.js:exec
+squashfs-root/www/jquery-ui.js:exec
+squashfs-root/www/jquery.js:exec
+squashfs-root/www/script/highcharts.js:exec
+squashfs-root/www/script/jquery.min.js:exec
+squashfs-root/bin/c_rehash:eval
+squashfs-root/etc/init.d/pm.sh:eval
+squashfs-root/opt/rcagent/scripts/comm.sh:eval
+squashfs-root/opt/scripts/stress-fs.sh:eval
+squashfs-root/webs/gauge.min.js:eval
+squashfs-root/webs/jquery-ui/jquery-ui.min.js:eval
+squashfs-root/webs/jquery.js:eval
+squashfs-root/webs/plugins/jqplot.json2.js:eval
+squashfs-root/webs/tablesorter/jquery.tablesorter.min.js:eval
+squashfs-root/www/NTP_settings.htm:eval
+squashfs-root/www/Nighthawk_App_files/jquery-1.12.4.js.download:Eval
+squashfs-root/www/USB_folderBrowse.htm:eval
+squashfs-root/www/WLG_2g_wireless1_2.htm:eval
+squashfs-root/www/WLG_5g_wireless1_2.htm:eval
+squashfs-root/www/WLG_5g_wireless1_3.htm:eval
+squashfs-root/www/WLG_bridge_wireless_settings.htm:eval
+squashfs-root/www/WLG_wds.htm:eval
+squashfs-root/www/WLG_wds_dual_band.htm:eval
+squashfs-root/www/WLG_wireless1.htm:eval
+squashfs-root/www/WLG_wireless_dual_band.htm:eval
+squashfs-root/www/WLG_wireless_dual_band_r10.htm:eval
+squashfs-root/www/WLG_wireless_tri_band.htm:eval
+squashfs-root/www/dtree.js:eval
+squashfs-root/www/jquery-1.11.2.js:eval
+squashfs-root/www/jquery-1.8.js:eval
+squashfs-root/www/jquery-ui.js:eval
+squashfs-root/bin/bs:cmd
+squashfs-root/etc/mdev.conf:cmd
+squashfs-root/etc/rdpa_init.sh:cmd
+squashfs-root/etc/services:cmd
+squashfs-root/include/openssl/bio.h:cmd
+squashfs-root/include/openssl/dso.h:cmd
+squashfs-root/include/openssl/engine.h:CMD
+squashfs-root/include/openssl/engine.h:cmd
+squashfs-root/include/openssl/evp.h:cmd
+squashfs-root/include/openssl/pkcs7.h:cmd
+squashfs-root/include/openssl/ssl.h:cmd
+squashfs-root/include/openssl/ui.h:cmd
+squashfs-root/include/openssl/x509_vfy.h:cmd
+squashfs-root/misc/CA.pl:cmd
+squashfs-root/misc/CA.sh:cmd
+squashfs-root/share/Vender_MAC_Match_Table-V0.0.0.txt:CMD
+squashfs-root/share/macaddress_oui.json:Cmd
+squashfs-root/share/oui.csv:CMD
+squashfs-root/usr/local/share/arno-iptables-firewall/cenvironment.sh:cmd
+squashfs-root/usr/local/share/arno-iptables-firewall/environment:cmd
+squashfs-root/usr/local/share/man/man8/openvpn.8:cmd
+squashfs-root/usr/sbin/WlGetDriverStats.sh:cmd
+squashfs-root/usr/sbin/iqos-setup.sh:cmd
+squashfs-root/usr/sbin/setup.sh:cmd
+squashfs-root/usr/sbin/tcd_monitor.sh:cmd
+squashfs-root/bin/busybox:execl
+squashfs-root/bin/pppd_245:execl
+squashfs-root/lib/libc.so.6:execl
+squashfs-root/lib/libsmbconf.so.0:execl
+squashfs-root/lib64/libc.so.6:execl
+squashfs-root/opt/remote/run_remote:execl
+squashfs-root/opt/usi/usi:execl
+squashfs-root/sbin/c_arno-iptables-firewall:execl
+squashfs-root/sbin/curl:execl
+squashfs-root/sbin/pppd:execl
+squashfs-root/usr/lib/libcurl.a:execl
+squashfs-root/usr/lib/libcurl.so.4.5.0:execl
+squashfs-root/usr/lib/libcurl.so.4:execl
+squashfs-root/usr/lib/libcurl.so:execl
+squashfs-root/usr/lib/libusi.so:execl
+squashfs-root/usr/sbin/wl_server_socket:execl
+squashfs-root/lib/libc.so.6:execle
+squashfs-root/lib/libsmbd-base-samba4.so:execle
+squashfs-root/lib64/libc.so.6:execle
+squashfs-root/usr/sbin/udhcpd:execle
+squashfs-root/bin/busybox:execlp
+squashfs-root/lib/libc.so.6:execlp
+squashfs-root/lib64/libc.so.6:execlp
+squashfs-root/opt/xagent/xagent:execlp
+squashfs-root/opt/xagent/xagent_control:execlp
+squashfs-root/usr/bin/tcpdump.4.99.1:execlp
+squashfs-root/usr/bin/tcpdump:execlp
+squashfs-root/bin/busybox:execv
+squashfs-root/bin/xtables-multi:execv
+squashfs-root/lib/libc.so.6:execv
+squashfs-root/lib/libsmbconf.so.0:execv
+squashfs-root/lib64/gpl/libebtc.so:execv
+squashfs-root/lib64/libc.so.6:execv
+squashfs-root/sbin/acos_service:execv
+squashfs-root/usr/lib/libwpa_client.so:execv
+squashfs-root/usr/sbin/bftpd:execv
+squashfs-root/usr/sbin/hostapd:execv
+squashfs-root/usr/sbin/hostapd_cli:execv
+squashfs-root/usr/sbin/utelnetd:execv
+squashfs-root/usr/sbin/wpa_cli:execv
+squashfs-root/usr/sbin/wpa_supplicant:execv
+squashfs-root/bin/busybox:execve
+squashfs-root/bin/pppd_245:execve
+squashfs-root/lib64/libc.so.6:execve
+squashfs-root/opt/rcagent/cgi_processor:execve
+squashfs-root/sbin/pppd:execve
+squashfs-root/sbin/rc:execve
+squashfs-root/usr/local/lib/openvpn/plugins/openvpn-plugin-down-root.so:execve
+squashfs-root/usr/local/sbin/openvpn:execve
+squashfs-root/bin/busybox:execvp
+squashfs-root/bin/ip:execvp
+squashfs-root/bin/pidstat:execvp
+squashfs-root/lib/libc.so.6:execvp
+squashfs-root/lib/libpopt-samba4.so:execvp
+squashfs-root/lib64/libc.so.6:execvp
+squashfs-root/usr/bin/taskset:execvp
+squashfs-root/usr/lib/libacos_shared.so:execvp
+squashfs-root/usr/lib/libshared.so:execvp
+squashfs-root/lib/libc.so.6:execvpe
+squashfs-root/lib64/libc.so.6:execvpe
+squashfs-root/bin/busybox:popen
+squashfs-root/bin/circled:popen
+squashfs-root/bin/sqlite3:popen
+squashfs-root/opt/leafp2p/leafp2p:popen
+squashfs-root/opt/rcagent/nas_service:popen
+squashfs-root/opt/remote/remote:popen
+squashfs-root/opt/remote/run_remote:popen
+squashfs-root/opt/xagent/xagent:popen
+squashfs-root/opt/xagent/xagent_control:popen
+squashfs-root/sbin/acos_service:popen
+squashfs-root/sbin/c_arno-iptables-firewall:popen
+squashfs-root/sbin/wdhcp6c:popen
+squashfs-root/sbin/wdhcp6s:popen
+squashfs-root/usr/bin/dal_ra:popen
+squashfs-root/usr/lib/libacos_dal.so:popen
+squashfs-root/usr/lib/libacos_shared.so:popen
+squashfs-root/usr/lib/libieee1905.so:popen
+squashfs-root/usr/lib/libshared.so:popen
+squashfs-root/usr/sbin/check_db:popen
+squashfs-root/usr/sbin/device_detect:popen
+squashfs-root/usr/sbin/fanCtl:popen
+squashfs-root/usr/sbin/httpd:popen
+squashfs-root/usr/sbin/ieee1905:popen
+squashfs-root/usr/sbin/iqos_cli:popen
+squashfs-root/usr/sbin/ookla:popen
+squashfs-root/usr/sbin/pptp:popen
+squashfs-root/usr/sbin/sample.bin:popen
+squashfs-root/usr/sbin/shn_ctrl:popen
+squashfs-root/usr/sbin/soapd:popen
+squashfs-root/usr/sbin/speedtest:popen
+squashfs-root/usr/sbin/tcd:popen
+squashfs-root/usr/sbin/tfmeter:popen
+squashfs-root/usr/sbin/update_device_info:popen
+squashfs-root/usr/sbin/upnpd:popen
+squashfs-root/usr/sbin/wlBrIfSel:popen
+squashfs-root/usr/sbin/wl_server_socket:popen
+squashfs-root/www/cgi-bin/genie.cgi:popen
+
+[00;33m### BANNED C FUNCTIONS ###################################[00m
+squashfs-root/webs/jquery.jqplot.js:sprintf
+squashfs-root/webs/plugins/jqplot.canvasOverlay.js:sprintf
+squashfs-root/webs/plugins/jqplot.cursor.js:sprintf
+squashfs-root/webs/plugins/jqplot.donutRenderer.js:sprintf
+squashfs-root/webs/plugins/jqplot.funnelRenderer.js:sprintf
+squashfs-root/webs/plugins/jqplot.highlighter.js:sprintf
+squashfs-root/webs/plugins/jqplot.pieRenderer.js:sprintf
+squashfs-root/include/pcre_stringpiece.h:strlen
+squashfs-root/share/doc/pcre/html/pcredemo.html:strlen
+squashfs-root/share/man/man3/pcredemo.3:strlen
+squashfs-root/include/openssl/bn.h:memcpy
+squashfs-root/include/openssl/engine.h:memcpy
+squashfs-root/usr/local/share/doc/lzo/LZO.TXT:memcpy
+squashfs-root/include/openssl/crypto.h:memcmp
+squashfs-root/include/pcre_stringpiece.h:memcmp
+squashfs-root/include/openssl/bn.h:memset
+squashfs-root/share/doc/pcre/ChangeLog:memset
+squashfs-root/share/doc/pcre/ChangeLog:fopen
+squashfs-root/etc/dhcp6c.conf.sample:gets
+squashfs-root/include/openssl/des.h:gets
+squashfs-root/include/openssl/dso.h:gets
+squashfs-root/include/openssl/ec.h:Gets
+squashfs-root/include/openssl/engine.h:gets
+squashfs-root/include/openssl/rsa.h:gets
+squashfs-root/include/openssl/ssl.h:gets
+squashfs-root/share/doc/pcre/ChangeLog:gets
+squashfs-root/share/doc/pcre/NEWS:gets
+squashfs-root/share/doc/pcre/html/pcreapi.html:gets
+squashfs-root/share/doc/pcre/html/pcreperform.html:gets
+squashfs-root/share/doc/pcre/pcre.txt:gets
+squashfs-root/share/macaddress_oui.json:Gets
+squashfs-root/share/man/man3/pcreapi.3:gets
+squashfs-root/share/man/man3/pcreperform.3:gets
+squashfs-root/share/man/man5/radvd.conf.5:gets
+squashfs-root/usr/etc/bftpd.conf:gets
+squashfs-root/usr/local/share/doc/lzo/LZO.FAQ:gets
+squashfs-root/usr/local/share/doc/openvpn/Changes.rst:gets
+squashfs-root/usr/local/share/man/man8/openvpn.8:gets
+squashfs-root/usr/sbin/WlGetDriverCfg.sh:gets
+squashfs-root/usr/sbin/arno-iptables-firewall:gets
+squashfs-root/usr/sbin/carno-iptables-firewall.sh:gets
+squashfs-root/www/jquery-1.11.2.js:Gets
+squashfs-root/www/jquery-1.11.2.js:gets
+squashfs-root/www/jquery-ui-1.11.2.js:gets
+squashfs-root/www/jquery-ui.js:gets
+squashfs-root/www/script/jScrollPane.js:Gets
+squashfs-root/www/script/sorttable.js:gets
+squashfs-root/bin/bcm_boot_launcher:strcpy
+squashfs-root/bin/bcmmserver:strcpy
+squashfs-root/bin/blogctl:strcpy
+squashfs-root/bin/bpmctl:strcpy
+squashfs-root/bin/busybox:strcpy
+squashfs-root/bin/eapd:strcpy
+squashfs-root/bin/ethctl:strcpy
+squashfs-root/bin/ethtool:strcpy
+squashfs-root/bin/fcctl:strcpy
+squashfs-root/bin/flash_erase:strcpy
+squashfs-root/bin/gbsd:strcpy
+squashfs-root/bin/hspotap:strcpy
+squashfs-root/bin/iostat:strcpy
+squashfs-root/bin/ip:strcpy
+squashfs-root/bin/ipset:strcpy
+squashfs-root/bin/libnetlink_app:strcpy
+squashfs-root/bin/mcpd:strcpy
+squashfs-root/bin/mdkshell:strcpy
+squashfs-root/bin/mpstat:strcpy
+squashfs-root/bin/mtdinfo:strcpy
+squashfs-root/bin/nanddump:strcpy
+squashfs-root/bin/nandwrite:strcpy
+squashfs-root/bin/nvram:strcpy
+squashfs-root/bin/pcregrep:strcpy
+squashfs-root/bin/pcretest:strcpy
+squashfs-root/bin/pidstat:strcpy
+squashfs-root/bin/pppd_245:strcpy
+squashfs-root/bin/pwrctl:strcpy
+squashfs-root/bin/readycloud_nvram:strcpy
+squashfs-root/bin/ripd:strcpy
+squashfs-root/bin/ripngd:strcpy
+squashfs-root/bin/swmdk:strcpy
+squashfs-root/bin/tc:strcpy
+squashfs-root/bin/tmsctl:strcpy
+squashfs-root/bin/ubiformat:strcpy
+squashfs-root/bin/ubirename:strcpy
+squashfs-root/bin/urlfilterd:strcpy
+squashfs-root/bin/wdtctl:strcpy
+squashfs-root/bin/wget:strcpy
+squashfs-root/bin/wps_monitor:strcpy
+squashfs-root/bin/xtables-multi:strcpy
+squashfs-root/bin/zebra:strcpy
+squashfs-root/lib/libacos_wps.so:strcpy
+squashfs-root/lib/libairiq.so.2.6:strcpy
+squashfs-root/lib/libairiq_sirp.so.2.6:strcpy
+squashfs-root/lib/libavformat.so.57:strcpy
+squashfs-root/lib/libavutil.so.55:strcpy
+squashfs-root/lib/libbcm_boardctl.so:strcpy
+squashfs-root/lib/libbcm_flashutil.so:strcpy
+squashfs-root/lib/libbcmfox.so:strcpy
+squashfs-root/lib/libbdlna-dms-aal.so:strcpy
+squashfs-root/lib/libbdlna-dms.so:strcpy
+squashfs-root/lib/libbdlna.so:strcpy
+squashfs-root/lib/libbr_device_detect.so:strcpy
+squashfs-root/lib/libbridgeutil.so:strcpy
+squashfs-root/lib/libc.so.6:strcpy
+squashfs-root/lib/libcrypto.so.1.0.0:strcpy
+squashfs-root/lib/libcrypto.so.1.1:strcpy
+squashfs-root/lib/libdl.so.2:strcpy
+squashfs-root/lib/libethswctl.so:strcpy
+squashfs-root/lib/libexif.so.12:strcpy
+squashfs-root/lib/libid3tag.so.0:strcpy
+squashfs-root/lib/libipset.so.3.6.0:strcpy
+squashfs-root/lib/libnsl.so.1:strcpy
+squashfs-root/lib/libnss_files.so.2:strcpy
+squashfs-root/lib/libpopt-samba4.so:strcpy
+squashfs-root/lib/libpwrctl.so:strcpy
+squashfs-root/lib/libresolv.so.2:strcpy
+squashfs-root/lib/libstdc++.so.6:strcpy
+squashfs-root/lib/libvlanctl.so:strcpy
+squashfs-root/lib/libvolume_id.so.0.78.0:strcpy
+squashfs-root/lib/libvorbis.so.0:strcpy
+squashfs-root/lib/libwebsockets.so:strcpy
+squashfs-root/lib/libwlcsm.so:strcpy
+squashfs-root/lib/libz-samba4.so:strcpy
+squashfs-root/lib/libzebra.so.1:strcpy
+squashfs-root/lib/modules/4.1.49/extra/tdts_udbfw.ko:strcpy
+squashfs-root/lib/modules/4.1.51/extra/tdts_udbfw.ko:strcpy
+squashfs-root/lib/pptp.so.0.0.0:strcpy
+squashfs-root/lib64/gpl/libebtc.so:strcpy
+squashfs-root/lib64/libc.so.6:strcpy
+squashfs-root/lib64/libdl.so.2:strcpy
+squashfs-root/lib64/libnss_files.so.2:strcpy
+squashfs-root/opt/leafp2p/leafp2p:strcpy
+squashfs-root/opt/rcagent/cgi_processor:strcpy
+squashfs-root/opt/remote/remote:strcpy
+squashfs-root/opt/usi/usi:strcpy
+squashfs-root/opt/xagent/genie_handler:strcpy
+squashfs-root/opt/xagent/xagent:strcpy
+squashfs-root/opt/xagent/xagent_control:strcpy
+squashfs-root/sbin/acos_service:strcpy
+squashfs-root/sbin/bd:strcpy
+squashfs-root/sbin/c_arno-iptables-firewall:strcpy
+squashfs-root/sbin/curl:strcpy
+squashfs-root/sbin/dhcp6c:strcpy
+squashfs-root/sbin/dhcp6r:strcpy
+squashfs-root/sbin/dhcp6s:strcpy
+squashfs-root/sbin/hdparm:strcpy
+squashfs-root/sbin/pppd:strcpy
+squashfs-root/sbin/radvd:strcpy
+squashfs-root/sbin/radvdump:strcpy
+squashfs-root/sbin/rc:strcpy
+squashfs-root/sbin/udevtrigger:strcpy
+squashfs-root/sbin/wdhcp6c:strcpy
+squashfs-root/sbin/wdhcp6s:strcpy
+squashfs-root/usr/bin/dal_ra:strcpy
+squashfs-root/usr/bin/dalh:strcpy
+squashfs-root/usr/bin/diltest:strcpy
+squashfs-root/usr/bin/iperf:strcpy
+squashfs-root/usr/bin/mpstat:strcpy
+squashfs-root/usr/bin/tcpdump.4.99.1:strcpy
+squashfs-root/usr/bin/tcpdump:strcpy
+squashfs-root/usr/bin/upagent:strcpy
+squashfs-root/usr/lib/libacos_dal.so:strcpy
+squashfs-root/usr/lib/libacos_shared.so:strcpy
+squashfs-root/usr/lib/libcjson.so.1:strcpy
+squashfs-root/usr/lib/libcurl.a:strcpy
+squashfs-root/usr/lib/libcurl.so.4.5.0:strcpy
+squashfs-root/usr/lib/libcurl.so.4:strcpy
+squashfs-root/usr/lib/libcurl.so:strcpy
+squashfs-root/usr/lib/libd2dil.a:strcpy
+squashfs-root/usr/lib/libdalcjson.a:strcpy
+squashfs-root/usr/lib/libdillib.so:strcpy
+squashfs-root/usr/lib/libfwcheck.a:strcpy
+squashfs-root/usr/lib/libfwcheck.so:strcpy
+squashfs-root/usr/lib/libieee1905.so:strcpy
+squashfs-root/usr/lib/libnat.so:strcpy
+squashfs-root/usr/lib/libnetconf.so:strcpy
+squashfs-root/usr/lib/libshared.so:strcpy
+squashfs-root/usr/lib/libupnp.so:strcpy
+squashfs-root/usr/lib/libusi.so:strcpy
+squashfs-root/usr/lib/libwbdshared.so:strcpy
+squashfs-root/usr/lib/libxml2.so.2.9.0:strcpy
+squashfs-root/usr/local/sbin/openvpn:strcpy
+squashfs-root/usr/sbin/IPv6-relay:strcpy
+squashfs-root/usr/sbin/acos_wpsd:strcpy
+squashfs-root/usr/sbin/airiq_service:strcpy
+squashfs-root/usr/sbin/arno_nat_cli:strcpy
+squashfs-root/usr/sbin/arp_check:strcpy
+squashfs-root/usr/sbin/aspmd:strcpy
+squashfs-root/usr/sbin/autoipd:strcpy
+squashfs-root/usr/sbin/bftpd:strcpy
+squashfs-root/usr/sbin/bsd:strcpy
+squashfs-root/usr/sbin/bzip2:strcpy
+squashfs-root/usr/sbin/check_fw:strcpy
+squashfs-root/usr/sbin/check_ra:strcpy
+squashfs-root/usr/sbin/curl:strcpy
+squashfs-root/usr/sbin/ddnsd:strcpy
+squashfs-root/usr/sbin/device_detect:strcpy
+squashfs-root/usr/sbin/device_detect_netbios:strcpy
+squashfs-root/usr/sbin/dhd:strcpy
+squashfs-root/usr/sbin/dlnad:strcpy
+squashfs-root/usr/sbin/dnsmasq:strcpy
+squashfs-root/usr/sbin/email:strcpy
+squashfs-root/usr/sbin/heartbeat:strcpy
+squashfs-root/usr/sbin/httpd:strcpy
+squashfs-root/usr/sbin/ieee1905:strcpy
+squashfs-root/usr/sbin/igd:strcpy
+squashfs-root/usr/sbin/ip:strcpy
+squashfs-root/usr/sbin/iqos_cli:strcpy
+squashfs-root/usr/sbin/l2tpd:strcpy
+squashfs-root/usr/sbin/lld2d:strcpy
+squashfs-root/usr/sbin/lld2test:strcpy
+squashfs-root/usr/sbin/lld_xbox:strcpy
+squashfs-root/usr/sbin/log_cli:strcpy
+squashfs-root/usr/sbin/map_d:strcpy
+squashfs-root/usr/sbin/minidlna.exe:strcpy
+squashfs-root/usr/sbin/mld:strcpy
+squashfs-root/usr/sbin/ookla:strcpy
+squashfs-root/usr/sbin/pot:strcpy
+squashfs-root/usr/sbin/pppoecd:strcpy
+squashfs-root/usr/sbin/pptp:strcpy
+squashfs-root/usr/sbin/rtsol:strcpy
+squashfs-root/usr/sbin/sample.bin:strcpy
+squashfs-root/usr/sbin/scheact:strcpy
+squashfs-root/usr/sbin/shn_ctrl:strcpy
+squashfs-root/usr/sbin/soapd:strcpy
+squashfs-root/usr/sbin/speedtest:strcpy
+squashfs-root/usr/sbin/speedtest_cli:strcpy
+squashfs-root/usr/sbin/ssd:strcpy
+squashfs-root/usr/sbin/swresetd:strcpy
+squashfs-root/usr/sbin/tc:strcpy
+squashfs-root/usr/sbin/tfmeter:strcpy
+squashfs-root/usr/sbin/udhcpd:strcpy
+squashfs-root/usr/sbin/unzip:strcpy
+squashfs-root/usr/sbin/unzipsfx:strcpy
+squashfs-root/usr/sbin/update_device_info:strcpy
+squashfs-root/usr/sbin/upnpd:strcpy
+squashfs-root/usr/sbin/utelnetd:strcpy
+squashfs-root/usr/sbin/vis-datacollector:strcpy
+squashfs-root/usr/sbin/vis-dcon:strcpy
+squashfs-root/usr/sbin/wandetect:strcpy
+squashfs-root/usr/sbin/wl:strcpy
+squashfs-root/usr/sbin/wl_server_socket:strcpy
+squashfs-root/usr/sbin/wlconf:strcpy
+squashfs-root/usr/sbin/zip:strcpy
+squashfs-root/usr/sbin/zipcloak:strcpy
+squashfs-root/usr/sbin/zipinfo:strcpy
+squashfs-root/usr/sbin/zipnote:strcpy
+squashfs-root/usr/sbin/zipsplit:strcpy
+squashfs-root/www/cgi-bin/genie.cgi:strcpy
+squashfs-root/bin/bdmf_shell:strcat
+squashfs-root/bin/busybox:strcat
+squashfs-root/bin/ip:strcat
+squashfs-root/bin/nvram:strcat
+squashfs-root/bin/readycloud_nvram:strcat
+squashfs-root/bin/ripngd:strcat
+squashfs-root/bin/tc:strcat
+squashfs-root/bin/wget:strcat
+squashfs-root/bin/wps_monitor:strcat
+squashfs-root/bin/xtables-multi:strcat
+squashfs-root/lib/libairiq.so.2.6:strcat
+squashfs-root/lib/libairiq_sirp.so.2.6:strcat
+squashfs-root/lib/libbcm_flashutil.so:strcat
+squashfs-root/lib/libbdlna-dms-aal.so:strcat
+squashfs-root/lib/libbdlna-dms.so:strcat
+squashfs-root/lib/libbdlna.so:strcat
+squashfs-root/lib/libbr_device_detect.so:strcat
+squashfs-root/lib/libc.so.6:strcat
+squashfs-root/lib/libcrypto.so.1.0.0:strcat
+squashfs-root/lib/libcrypto.so.1.1:strcat
+squashfs-root/lib/libnvram.so:strcat
+squashfs-root/lib/libpopt-samba4.so:strcat
+squashfs-root/lib/libz-samba4.so:strcat
+squashfs-root/lib/libzebra.so.1:strcat
+squashfs-root/lib64/libc.so.6:strcat
+squashfs-root/opt/leafp2p/leafp2p:strcat
+squashfs-root/opt/remote/remote:strcat
+squashfs-root/opt/usi/usi:strcat
+squashfs-root/opt/xagent/xagent:strcat
+squashfs-root/sbin/acos_service:strcat
+squashfs-root/sbin/c_arno-iptables-firewall:strcat
+squashfs-root/sbin/dhcp6c:strcat
+squashfs-root/sbin/dhcp6s:strcat
+squashfs-root/sbin/wdhcp6c:strcat
+squashfs-root/usr/bin/dal_ra:strcat
+squashfs-root/usr/bin/iperf:strcat
+squashfs-root/usr/lib/libacos_shared.so:strcat
+squashfs-root/usr/lib/libd2dil.a:strcat
+squashfs-root/usr/lib/libieee1905.so:strcat
+squashfs-root/usr/lib/libnat.so:strcat
+squashfs-root/usr/lib/libupnp.so:strcat
+squashfs-root/usr/lib/libusi.so:strcat
+squashfs-root/usr/lib/libxml2.so.2.9.0:strcat
+squashfs-root/usr/local/sbin/openvpn:strcat
+squashfs-root/usr/sbin/arno_nat_cli:strcat
+squashfs-root/usr/sbin/bftpd:strcat
+squashfs-root/usr/sbin/bzip2:strcat
+squashfs-root/usr/sbin/check_db:strcat
+squashfs-root/usr/sbin/check_fw:strcat
+squashfs-root/usr/sbin/ddnsd:strcat
+squashfs-root/usr/sbin/device_detect:strcat
+squashfs-root/usr/sbin/device_detect_netbios:strcat
+squashfs-root/usr/sbin/dhd:strcat
+squashfs-root/usr/sbin/dnsmasq:strcat
+squashfs-root/usr/sbin/email:strcat
+squashfs-root/usr/sbin/httpd:strcat
+squashfs-root/usr/sbin/ieee1905:strcat
+squashfs-root/usr/sbin/ip:strcat
+squashfs-root/usr/sbin/minidlna.exe:strcat
+squashfs-root/usr/sbin/ookla:strcat
+squashfs-root/usr/sbin/pot:strcat
+squashfs-root/usr/sbin/soapd:strcat
+squashfs-root/usr/sbin/speedtest_cli:strcat
+squashfs-root/usr/sbin/tc:strcat
+squashfs-root/usr/sbin/telnetenabled:strcat
+squashfs-root/usr/sbin/udhcpd:strcat
+squashfs-root/usr/sbin/unzip:strcat
+squashfs-root/usr/sbin/unzipsfx:strcat
+squashfs-root/usr/sbin/update_device_info:strcat
+squashfs-root/usr/sbin/upnpd:strcat
+squashfs-root/usr/sbin/vis-datacollector:strcat
+squashfs-root/usr/sbin/vis-dcon:strcat
+squashfs-root/usr/sbin/wandetect:strcat
+squashfs-root/usr/sbin/wl:strcat
+squashfs-root/usr/sbin/wpa_supplicant:strcat
+squashfs-root/usr/sbin/zip:strcat
+squashfs-root/usr/sbin/zipcloak:strcat
+squashfs-root/usr/sbin/zipinfo:strcat
+squashfs-root/usr/sbin/zipnote:strcat
+squashfs-root/usr/sbin/zipsplit:strcat
+squashfs-root/bin/bdmf_shell:strncat
+squashfs-root/bin/ip:strncat
+squashfs-root/bin/ipset:strncat
+squashfs-root/bin/openssl:strncat
+squashfs-root/bin/pppd_245:strncat
+squashfs-root/bin/wget:strncat
+squashfs-root/bin/wps_monitor:strncat
+squashfs-root/lib/libb_playback_ip.so:strncat
+squashfs-root/lib/libbdlna-dms-aal.so:strncat
+squashfs-root/lib/libbdlna-dms.so:strncat
+squashfs-root/lib/libbdlna.so:strncat
+squashfs-root/lib/libc.so.6:strncat
+squashfs-root/lib/libexif.so.12:strncat
+squashfs-root/lib/libipset.so.3.6.0:strncat
+squashfs-root/lib/libnl-3.so.200.20.0:strncat
+squashfs-root/lib/libnvram.so:strncat
+squashfs-root/lib/libsmbd-base-samba4.so:strncat
+squashfs-root/lib64/libc.so.6:strncat
+squashfs-root/opt/leafp2p/leafp2p:strncat
+squashfs-root/opt/remote/remote:strncat
+squashfs-root/opt/xagent/xagent:strncat
+squashfs-root/opt/xagent/xagent_control:strncat
+squashfs-root/sbin/acos_service:strncat
+squashfs-root/sbin/c_arno-iptables-firewall:strncat
+squashfs-root/sbin/pppd:strncat
+squashfs-root/usr/lib/libacos_shared.so:strncat
+squashfs-root/usr/lib/libieee1905.so:strncat
+squashfs-root/usr/lib/libupnp.so:strncat
+squashfs-root/usr/lib/libwbdshared.so:strncat
+squashfs-root/usr/sbin/dhd:strncat
+squashfs-root/usr/sbin/dnsmasq:strncat
+squashfs-root/usr/sbin/httpd:strncat
+squashfs-root/usr/sbin/i5ctl:strncat
+squashfs-root/usr/sbin/ieee1905:strncat
+squashfs-root/usr/sbin/ip:strncat
+squashfs-root/usr/sbin/iqos_cli:strncat
+squashfs-root/usr/sbin/soapd:strncat
+squashfs-root/usr/sbin/toad:strncat
+squashfs-root/usr/sbin/toast:strncat
+squashfs-root/usr/sbin/upnpd:strncat
+squashfs-root/usr/sbin/vis-dcon:strncat
+squashfs-root/usr/sbin/wl:strncat
+squashfs-root/usr/sbin/zip:strncat
+squashfs-root/usr/sbin/zipcloak:strncat
+squashfs-root/usr/sbin/zipnote:strncat
+squashfs-root/usr/sbin/zipsplit:strncat
+squashfs-root/bin/busybox:sprintf
+squashfs-root/bin/ceventc:sprintf
+squashfs-root/bin/ceventd:sprintf
+squashfs-root/bin/circled:sprintf
+squashfs-root/bin/dry:sprintf
+squashfs-root/bin/eapd:sprintf
+squashfs-root/bin/ethctl:sprintf
+squashfs-root/bin/ethswctl:sprintf
+squashfs-root/bin/ethtool:sprintf
+squashfs-root/bin/flash_erase:sprintf
+squashfs-root/bin/gbsd:sprintf
+squashfs-root/bin/hspotap:sprintf
+squashfs-root/bin/iostat:sprintf
+squashfs-root/bin/ip:sprintf
+squashfs-root/bin/ipset:sprintf
+squashfs-root/bin/mcpd:sprintf
+squashfs-root/bin/mdkshell:sprintf
+squashfs-root/bin/mtdinfo:sprintf
+squashfs-root/bin/nanddump:sprintf
+squashfs-root/bin/nandwrite:sprintf
+squashfs-root/bin/nvram:sprintf
+squashfs-root/bin/pcregrep:sprintf
+squashfs-root/bin/pidstat:sprintf
+squashfs-root/bin/pppd_245:sprintf
+squashfs-root/bin/readycloud_nvram:sprintf
+squashfs-root/bin/ripd:sprintf
+squashfs-root/bin/stress:sprintf
+squashfs-root/bin/swmdk:sprintf
+squashfs-root/bin/tc:sprintf
+squashfs-root/bin/ubiattach:sprintf
+squashfs-root/bin/ubidetach:sprintf
+squashfs-root/bin/ubiformat:sprintf
+squashfs-root/bin/ubimkvol:sprintf
+squashfs-root/bin/ubinfo:sprintf
+squashfs-root/bin/ubirename:sprintf
+squashfs-root/bin/ubirmvol:sprintf
+squashfs-root/bin/ubirsvol:sprintf
+squashfs-root/bin/ubiupdatevol:sprintf
+squashfs-root/bin/wps_monitor:sprintf
+squashfs-root/bin/xtables-multi:sprintf
+squashfs-root/bin/zebra:sprintf
+squashfs-root/etc/init.d/dilboot:sprintf
+squashfs-root/lib/engines/libcswift.so:sprintf
+squashfs-root/lib/libacos_wps.so:sprintf
+squashfs-root/lib/libairiq.so.2.6:sprintf
+squashfs-root/lib/libairiq_sirp.so.2.6:sprintf
+squashfs-root/lib/libbcm_flashutil.so:sprintf
+squashfs-root/lib/libbcmfox.so:sprintf
+squashfs-root/lib/libbdlna-dms.so:sprintf
+squashfs-root/lib/libbr_device_detect.so:sprintf
+squashfs-root/lib/libcrypto.so.1.0.0:sprintf
+squashfs-root/lib/libcrypto.so.1.1:sprintf
+squashfs-root/lib/libexif.so.12:sprintf
+squashfs-root/lib/libipset.so.3.6.0:sprintf
+squashfs-root/lib/libjpeg.so.7:sprintf
+squashfs-root/lib/libjpeg.so.9:sprintf
+squashfs-root/lib/libnss_dns.so.2:sprintf
+squashfs-root/lib/libnvram.so:sprintf
+squashfs-root/lib/libpcreposix.so.0.0.3:sprintf
+squashfs-root/lib/libpopt-samba4.so:sprintf
+squashfs-root/lib/libpthread.so.0:sprintf
+squashfs-root/lib/libresolv.so.2:sprintf
+squashfs-root/lib/libstdc++.so.6:sprintf
+squashfs-root/lib/libtmctl.so:sprintf
+squashfs-root/lib/libvolume_id.so.0.78.0:sprintf
+squashfs-root/lib/libwebsockets.so:sprintf
+squashfs-root/lib/libwlcsm.so:sprintf
+squashfs-root/lib/libz-samba4.so:sprintf
+squashfs-root/lib/libzebra.so.1:sprintf
+squashfs-root/lib/modules/4.1.49/extra/tdts_udbfw.ko:sprintf
+squashfs-root/lib/modules/4.1.51/extra/tdts_udbfw.ko:sprintf
+squashfs-root/lib/modules/4.1.51/extra/ufsd.ko:sprintf
+squashfs-root/lib/pptp.so.0.0.0:sprintf
+squashfs-root/lib/udev/vol_id:sprintf
+squashfs-root/lib64/gpl/libebtc.so:sprintf
+squashfs-root/lib64/libnss_dns.so.2:sprintf
+squashfs-root/opt/leafp2p/leafp2p:sprintf
+squashfs-root/opt/remote/remote:sprintf
+squashfs-root/opt/xagent/genie_handler:sprintf
+squashfs-root/opt/xagent/xagent:sprintf
+squashfs-root/opt/xagent/xagent_control:sprintf
+squashfs-root/sbin/acos_service:sprintf
+squashfs-root/sbin/bd:sprintf
+squashfs-root/sbin/c_arno-iptables-firewall:sprintf
+squashfs-root/sbin/curl:sprintf
+squashfs-root/sbin/dhcp6c:sprintf
+squashfs-root/sbin/dhcp6r:sprintf
+squashfs-root/sbin/dhcp6s:sprintf
+squashfs-root/sbin/hd-idle:sprintf
+squashfs-root/sbin/hdparm:sprintf
+squashfs-root/sbin/htmlget:sprintf
+squashfs-root/sbin/ndppd:sprintf
+squashfs-root/sbin/pppd:sprintf
+squashfs-root/sbin/rc:sprintf
+squashfs-root/sbin/wdhcp6c:sprintf
+squashfs-root/sbin/wdhcp6s:sprintf
+squashfs-root/usr/bin/bst_daemon:sprintf
+squashfs-root/usr/bin/dal_ash:sprintf
+squashfs-root/usr/bin/dal_ra:sprintf
+squashfs-root/usr/bin/dalh:sprintf
+squashfs-root/usr/bin/fing_dil:sprintf
+squashfs-root/usr/bin/iperf:sprintf
+squashfs-root/usr/bin/mpstat:sprintf
+squashfs-root/usr/bin/taskset:sprintf
+squashfs-root/usr/bin/upagent:sprintf
+squashfs-root/usr/lib/libacos_dal.so:sprintf
+squashfs-root/usr/lib/libacos_shared.so:sprintf
+squashfs-root/usr/lib/libbcm.so:sprintf
+squashfs-root/usr/lib/libcjson.so.1:sprintf
+squashfs-root/usr/lib/libcurl.so.4.5.0:sprintf
+squashfs-root/usr/lib/libcurl.so.4:sprintf
+squashfs-root/usr/lib/libcurl.so:sprintf
+squashfs-root/usr/lib/libd2bst.a:sprintf
+squashfs-root/usr/lib/libd2bst.so:sprintf
+squashfs-root/usr/lib/libd2dil.a:sprintf
+squashfs-root/usr/lib/libdalcjson.a:sprintf
+squashfs-root/usr/lib/libdillib.so:sprintf
+squashfs-root/usr/lib/libfwcheck.a:sprintf
+squashfs-root/usr/lib/libieee1905.so:sprintf
+squashfs-root/usr/lib/libnat.so:sprintf
+squashfs-root/usr/lib/libshared.so:sprintf
+squashfs-root/usr/lib/libwbdshared.so:sprintf
+squashfs-root/usr/local/sbin/openvpn:sprintf
+squashfs-root/usr/sbin/IPv6-relay:sprintf
+squashfs-root/usr/sbin/acs_cli2:sprintf
+squashfs-root/usr/sbin/acs_cli:sprintf
+squashfs-root/usr/sbin/acsd2:sprintf
+squashfs-root/usr/sbin/acsd:sprintf
+squashfs-root/usr/sbin/airiq_service:sprintf
+squashfs-root/usr/sbin/arno_nat_cli:sprintf
+squashfs-root/usr/sbin/arp_check:sprintf
+squashfs-root/usr/sbin/aspmd:sprintf
+squashfs-root/usr/sbin/bftpd:sprintf
+squashfs-root/usr/sbin/bsd:sprintf
+squashfs-root/usr/sbin/check_fw:sprintf
+squashfs-root/usr/sbin/curl:sprintf
+squashfs-root/usr/sbin/ddnsd:sprintf
+squashfs-root/usr/sbin/debug_logd:sprintf
+squashfs-root/usr/sbin/device_detect:sprintf
+squashfs-root/usr/sbin/device_detect_d:sprintf
+squashfs-root/usr/sbin/device_detect_netbios:sprintf
+squashfs-root/usr/sbin/dhd:sprintf
+squashfs-root/usr/sbin/dnsmasq:sprintf
+squashfs-root/usr/sbin/email:sprintf
+squashfs-root/usr/sbin/epi_ttcp:sprintf
+squashfs-root/usr/sbin/fanCtl:sprintf
+squashfs-root/usr/sbin/ftpc:sprintf
+squashfs-root/usr/sbin/funzip:sprintf
+squashfs-root/usr/sbin/heartbeat:sprintf
+squashfs-root/usr/sbin/hostapd:sprintf
+squashfs-root/usr/sbin/httpd:sprintf
+squashfs-root/usr/sbin/ieee1905:sprintf
+squashfs-root/usr/sbin/igd:sprintf
+squashfs-root/usr/sbin/ip:sprintf
+squashfs-root/usr/sbin/iw:sprintf
+squashfs-root/usr/sbin/l2tpd:sprintf
+squashfs-root/usr/sbin/log_cli:sprintf
+squashfs-root/usr/sbin/mevent:sprintf
+squashfs-root/usr/sbin/mld:sprintf
+squashfs-root/usr/sbin/ookla:sprintf
+squashfs-root/usr/sbin/pot:sprintf
+squashfs-root/usr/sbin/pppoecd:sprintf
+squashfs-root/usr/sbin/pptp:sprintf
+squashfs-root/usr/sbin/rtsol:sprintf
+squashfs-root/usr/sbin/scheact:sprintf
+squashfs-root/usr/sbin/soapd:sprintf
+squashfs-root/usr/sbin/speedtest:sprintf
+squashfs-root/usr/sbin/speedtest_cli:sprintf
+squashfs-root/usr/sbin/ssd:sprintf
+squashfs-root/usr/sbin/tc:sprintf
+squashfs-root/usr/sbin/telnetenabled:sprintf
+squashfs-root/usr/sbin/tfmeter:sprintf
+squashfs-root/usr/sbin/timesync:sprintf
+squashfs-root/usr/sbin/udhcpd:sprintf
+squashfs-root/usr/sbin/unzip:sprintf
+squashfs-root/usr/sbin/unzipsfx:sprintf
+squashfs-root/usr/sbin/update_device_info:sprintf
+squashfs-root/usr/sbin/upnpd:sprintf
+squashfs-root/usr/sbin/usb_disk_port:sprintf
+squashfs-root/usr/sbin/vis-datacollector:sprintf
+squashfs-root/usr/sbin/wandetect:sprintf
+squashfs-root/usr/sbin/wbd_master:sprintf
+squashfs-root/usr/sbin/wl:sprintf
+squashfs-root/usr/sbin/wlBrIfSel:sprintf
+squashfs-root/usr/sbin/wl_server_socket:sprintf
+squashfs-root/usr/sbin/wlconf:sprintf
+squashfs-root/usr/sbin/wpa_supplicant:sprintf
+squashfs-root/usr/sbin/wpsd:sprintf
+squashfs-root/usr/sbin/xml_create:sprintf
+squashfs-root/usr/sbin/zip:sprintf
+squashfs-root/usr/sbin/zipcloak:sprintf
+squashfs-root/usr/sbin/zipinfo:sprintf
+squashfs-root/usr/sbin/zipnote:sprintf
+squashfs-root/usr/sbin/zipsplit:sprintf
+squashfs-root/bin/busybox:vsprintf
+squashfs-root/opt/usi/usi:vsprintf
+squashfs-root/opt/xagent/xagent:vsprintf
+squashfs-root/opt/xagent/xagent_control:vsprintf
+squashfs-root/usr/bin/dal_cfu:vsprintf
+squashfs-root/usr/lib/libusi.so:vsprintf
+squashfs-root/bin/bcm_boot_launcher:strlen
+squashfs-root/bin/bcm_bootstate:strlen
+squashfs-root/bin/bcmmserver:strlen
+squashfs-root/bin/bdmf_shell:strlen
+squashfs-root/bin/blogctl:strlen
+squashfs-root/bin/bpmctl:strlen
+squashfs-root/bin/busybox:strlen
+squashfs-root/bin/circled:strlen
+squashfs-root/bin/eapd:strlen
+squashfs-root/bin/ethtool:strlen
+squashfs-root/bin/fcctl:strlen
+squashfs-root/bin/flash_erase:strlen
+squashfs-root/bin/gbsd:strlen
+squashfs-root/bin/hspotap:strlen
+squashfs-root/bin/iostat:strlen
+squashfs-root/bin/ip:strlen
+squashfs-root/bin/ipset:strlen
+squashfs-root/bin/mcpd:strlen
+squashfs-root/bin/mdkshell:strlen
+squashfs-root/bin/mpstat:strlen
+squashfs-root/bin/mtdinfo:strlen
+squashfs-root/bin/nanddump:strlen
+squashfs-root/bin/nandwrite:strlen
+squashfs-root/bin/nvram:strlen
+squashfs-root/bin/openssl:strlen
+squashfs-root/bin/pcregrep:strlen
+squashfs-root/bin/pcretest:strlen
+squashfs-root/bin/pidstat:strlen
+squashfs-root/bin/pppd_245:strlen
+squashfs-root/bin/readycloud_nvram:strlen
+squashfs-root/bin/ripd:strlen
+squashfs-root/bin/ripngd:strlen
+squashfs-root/bin/scratchpadctl:strlen
+squashfs-root/bin/sqlite3:strlen
+squashfs-root/bin/swmdk:strlen
+squashfs-root/bin/tc:strlen
+squashfs-root/bin/tmsctl:strlen
+squashfs-root/bin/ubiattach:strlen
+squashfs-root/bin/ubidetach:strlen
+squashfs-root/bin/ubiformat:strlen
+squashfs-root/bin/ubimkvol:strlen
+squashfs-root/bin/ubinfo:strlen
+squashfs-root/bin/ubirename:strlen
+squashfs-root/bin/ubirmvol:strlen
+squashfs-root/bin/ubirsvol:strlen
+squashfs-root/bin/ubiupdatevol:strlen
+squashfs-root/bin/vlanctl:strlen
+squashfs-root/bin/wdtctl:strlen
+squashfs-root/bin/wget:strlen
+squashfs-root/bin/wps_monitor:strlen
+squashfs-root/bin/xtables-multi:strlen
+squashfs-root/bin/zebra:strlen
+squashfs-root/lib/engines/lib4758cca.so:strlen
+squashfs-root/lib/engines/libchil.so:strlen
+squashfs-root/lib/engines/libgost.so:strlen
+squashfs-root/lib/engines/libsureware.so:strlen
+squashfs-root/lib/ld-linux-aarch64.so.1:strlen
+squashfs-root/lib/libCHARSET3-samba4.so:strlen
+squashfs-root/lib/libFLAC.so.8:strlen
+squashfs-root/lib/libaddns-samba4.so:strlen
+squashfs-root/lib/libads-samba4.so:strlen
+squashfs-root/lib/libairiq.so.2.6:strlen
+squashfs-root/lib/libairiq_sirp.so.2.6:strlen
+squashfs-root/lib/libasn1-samba4.so.8:strlen
+squashfs-root/lib/libasn1util-samba4.so:strlen
+squashfs-root/lib/libauth-samba4.so:strlen
+squashfs-root/lib/libavcodec.so.57:strlen
+squashfs-root/lib/libavfilter.so.6:strlen
+squashfs-root/lib/libavformat.so.57:strlen
+squashfs-root/lib/libavutil.so.55:strlen
+squashfs-root/lib/libb_playback_ip.so:strlen
+squashfs-root/lib/libbcm_boardctl.so:strlen
+squashfs-root/lib/libbcm_flashutil.so:strlen
+squashfs-root/lib/libbdbroker.so:strlen
+squashfs-root/lib/libbdlna-dms-aal.so:strlen
+squashfs-root/lib/libbdlna-dms.so:strlen
+squashfs-root/lib/libbdlna.so:strlen
+squashfs-root/lib/libbr_device_detect.so:strlen
+squashfs-root/lib/libc.so.6:strlen
+squashfs-root/lib/libcli-ldap-common-samba4.so:strlen
+squashfs-root/lib/libcli-smb-common-samba4.so:strlen
+squashfs-root/lib/libcli-spoolss-samba4.so:strlen
+squashfs-root/lib/libcliauth-samba4.so:strlen
+squashfs-root/lib/libcrypt.so.1:strlen
+squashfs-root/lib/libcrypto.so.1.0.0:strlen
+squashfs-root/lib/libcrypto.so.1.1:strlen
+squashfs-root/lib/libdcerpc-binding.so.0:strlen
+squashfs-root/lib/libethswctl.so:strlen
+squashfs-root/lib/libexif.so.12:strlen
+squashfs-root/lib/libgensec-samba4.so:strlen
+squashfs-root/lib/libgse-samba4.so:strlen
+squashfs-root/lib/libgssapi-samba4.so.2:strlen
+squashfs-root/lib/libhcrypto-samba4.so.5:strlen
+squashfs-root/lib/libheimbase-samba4.so.1:strlen
+squashfs-root/lib/libhx509-samba4.so.5:strlen
+squashfs-root/lib/libid3tag.so.0:strlen
+squashfs-root/lib/libinterfaces-samba4.so:strlen
+squashfs-root/lib/libipset.so.3.6.0:strlen
+squashfs-root/lib/libjson-c.so.3.0.1:strlen
+squashfs-root/lib/libkrb5-samba4.so.26:strlen
+squashfs-root/lib/libkrb5samba-samba4.so:strlen
+squashfs-root/lib/libldb.so.1:strlen
+squashfs-root/lib/libldbsamba-samba4.so:strlen
+squashfs-root/lib/liblibsmb-samba4.so:strlen
+squashfs-root/lib/libmessages-dgm-samba4.so:strlen
+squashfs-root/lib/libmnl.so.0.2.0:strlen
+squashfs-root/lib/libmsrpc3-samba4.so:strlen
+squashfs-root/lib/libndr-nbt.so.0:strlen
+squashfs-root/lib/libndr-samba-samba4.so:strlen
+squashfs-root/lib/libndr-samba4.so:strlen
+squashfs-root/lib/libndr-standard.so.0:strlen
+squashfs-root/lib/libndr.so.0:strlen
+squashfs-root/lib/libnetapi.so.0:strlen
+squashfs-root/lib/libnl-3.so.200.20.0:strlen
+squashfs-root/lib/libnl-cli-3.so.200.20.0:strlen
+squashfs-root/lib/libnl-nf-3.so.200.20.0:strlen
+squashfs-root/lib/libnl-route-3.so.200.20.0:strlen
+squashfs-root/lib/libnsl.so.1:strlen
+squashfs-root/lib/libnss_dns.so.2:strlen
+squashfs-root/lib/libnss_files.so.2:strlen
+squashfs-root/lib/libnvram.so:strlen
+squashfs-root/lib/libpcre.so.1.2.5:strlen
+squashfs-root/lib/libpcrecpp.so.0.0.1:strlen
+squashfs-root/lib/libpcreposix.so.0.0.3:strlen
+squashfs-root/lib/libpopt-samba3-samba4.so:strlen
+squashfs-root/lib/libpopt-samba4.so:strlen
+squashfs-root/lib/libprinting-migrate-samba4.so:strlen
+squashfs-root/lib/libpthread.so.0:strlen
+squashfs-root/lib/libreplace-samba4.so:strlen
+squashfs-root/lib/libresolv.so.2:strlen
+squashfs-root/lib/libroken-samba4.so.19:strlen
+squashfs-root/lib/librt.so.1:strlen
+squashfs-root/lib/libsamba-credentials.so.0:strlen
+squashfs-root/lib/libsamba-debug-samba4.so:strlen
+squashfs-root/lib/libsamba-hostconfig.so.0:strlen
+squashfs-root/lib/libsamba-passdb.so.0:strlen
+squashfs-root/lib/libsamba-security-samba4.so:strlen
+squashfs-root/lib/libsamba-sockets-samba4.so:strlen
+squashfs-root/lib/libsamba-util.so.0:strlen
+squashfs-root/lib/libsamba3-util-samba4.so:strlen
+squashfs-root/lib/libsamdb-common-samba4.so:strlen
+squashfs-root/lib/libsecrets3-samba4.so:strlen
+squashfs-root/lib/libserver-id-db-samba4.so:strlen
+squashfs-root/lib/libsmbconf.so.0:strlen
+squashfs-root/lib/libsmbd-base-samba4.so:strlen
+squashfs-root/lib/libsmbregistry-samba4.so:strlen
+squashfs-root/lib/libsqlite3.so.0.8.6:strlen
+squashfs-root/lib/libsqlite3.so.0:strlen
+squashfs-root/lib/libssl.so.1.0.0:strlen
+squashfs-root/lib/libssl.so.1.1:strlen
+squashfs-root/lib/libstdc++.so.6:strlen
+squashfs-root/lib/libtalloc.so.2:strlen
+squashfs-root/lib/libtdb-wrap-samba4.so:strlen
+squashfs-root/lib/libutil-tdb-samba4.so:strlen
+squashfs-root/lib/libvlanctl.so:strlen
+squashfs-root/lib/libvolume_id.so.0.78.0:strlen
+squashfs-root/lib/libvorbis.so.0:strlen
+squashfs-root/lib/libwbclient.so.0:strlen
+squashfs-root/lib/libwebsockets.so:strlen
+squashfs-root/lib/libwlcsm.so:strlen
+squashfs-root/lib/libz-samba4.so:strlen
+squashfs-root/lib/libz.so.1:strlen
+squashfs-root/lib/libzebra.so.1:strlen
+squashfs-root/lib/modules/4.1.49/extra/tdts_udbfw.ko:strlen
+squashfs-root/lib/modules/4.1.51/extra/tdts_udbfw.ko:strlen
+squashfs-root/lib/modules/4.1.51/extra/ufsd.ko:strlen
+squashfs-root/lib/pptp.so.0.0.0:strlen
+squashfs-root/lib/udev/vol_id:strlen
+squashfs-root/lib64/gpl/libebt_ip6.so:strlen
+squashfs-root/lib64/gpl/libebt_time.so:strlen
+squashfs-root/lib64/gpl/libebtc.so:strlen
+squashfs-root/lib64/libc.so.6:strlen
+squashfs-root/lib64/libnss_dns.so.2:strlen
+squashfs-root/lib64/libnss_files.so.2:strlen
+squashfs-root/opt/leafp2p/leafp2p:strlen
+squashfs-root/opt/rcagent/cgi/rccommand.cgi:strlen
+squashfs-root/opt/rcagent/cgi_processor:strlen
+squashfs-root/opt/rcagent/downloader:strlen
+squashfs-root/opt/rcagent/nas_service:strlen
+squashfs-root/opt/rcagent/rcagentd:strlen
+squashfs-root/opt/remote/remote:strlen
+squashfs-root/opt/remote/run_remote:strlen
+squashfs-root/opt/usi/usi:strlen
+squashfs-root/opt/xagent/genie_handler:strlen
+squashfs-root/opt/xagent/xagent:strlen
+squashfs-root/opt/xagent/xagent_control:strlen
+squashfs-root/sbin/acos_service:strlen
+squashfs-root/sbin/bd:strlen
+squashfs-root/sbin/c_arno-iptables-firewall:strlen
+squashfs-root/sbin/curl:strlen
+squashfs-root/sbin/dhcp6c:strlen
+squashfs-root/sbin/dhcp6r:strlen
+squashfs-root/sbin/dhcp6s:strlen
+squashfs-root/sbin/hd-idle:strlen
+squashfs-root/sbin/hdparm:strlen
+squashfs-root/sbin/htmlget:strlen
+squashfs-root/sbin/ndppd:strlen
+squashfs-root/sbin/pppd:strlen
+squashfs-root/sbin/radvd:strlen
+squashfs-root/sbin/rc:strlen
+squashfs-root/sbin/udevtrigger:strlen
+squashfs-root/sbin/wdhcp6c:strlen
+squashfs-root/sbin/wdhcp6s:strlen
+squashfs-root/sbin/wps_pbcd:strlen
+squashfs-root/usr/bin/bst_daemon:strlen
+squashfs-root/usr/bin/d2:strlen
+squashfs-root/usr/bin/d2d:strlen
+squashfs-root/usr/bin/dal_ash:strlen
+squashfs-root/usr/bin/dal_cfu:strlen
+squashfs-root/usr/bin/dal_ra:strlen
+squashfs-root/usr/bin/dalh:strlen
+squashfs-root/usr/bin/diltest:strlen
+squashfs-root/usr/bin/fing_dil:strlen
+squashfs-root/usr/bin/iperf:strlen
+squashfs-root/usr/bin/mpstat:strlen
+squashfs-root/usr/bin/taskset:strlen
+squashfs-root/usr/bin/tcpdump.4.99.1:strlen
+squashfs-root/usr/bin/tcpdump:strlen
+squashfs-root/usr/bin/upagent:strlen
+squashfs-root/usr/lib/libacos_dal.so:strlen
+squashfs-root/usr/lib/libacos_shared.so:strlen
+squashfs-root/usr/lib/libbcm.so:strlen
+squashfs-root/usr/lib/libbcmcrypto.so:strlen
+squashfs-root/usr/lib/libbshared.so:strlen
+squashfs-root/usr/lib/libcjson.so.1:strlen
+squashfs-root/usr/lib/libcurl.a:strlen
+squashfs-root/usr/lib/libcurl.so.4.5.0:strlen
+squashfs-root/usr/lib/libcurl.so.4:strlen
+squashfs-root/usr/lib/libcurl.so:strlen
+squashfs-root/usr/lib/libd2dil.a:strlen
+squashfs-root/usr/lib/libd2dynlog.so:strlen
+squashfs-root/usr/lib/libd2lib.so:strlen
+squashfs-root/usr/lib/libdalcjson.a:strlen
+squashfs-root/usr/lib/libdillib.so:strlen
+squashfs-root/usr/lib/libevent-2.1.so.6.0.2:strlen
+squashfs-root/usr/lib/libevent_core-2.1.so.6.0.2:strlen
+squashfs-root/usr/lib/libevent_extra-2.1.so.6.0.2:strlen
+squashfs-root/usr/lib/libfwcheck.a:strlen
+squashfs-root/usr/lib/libfwcheck.so:strlen
+squashfs-root/usr/lib/libieee1905.so:strlen
+squashfs-root/usr/lib/libjson-c.so.2.0.1:strlen
+squashfs-root/usr/lib/libnat.so:strlen
+squashfs-root/usr/lib/libnetconf.so:strlen
+squashfs-root/usr/lib/libshared.so:strlen
+squashfs-root/usr/lib/libsqlite3.so.0.8.6:strlen
+squashfs-root/usr/lib/libupnp.so:strlen
+squashfs-root/usr/lib/libusi.so:strlen
+squashfs-root/usr/lib/libwbdshared.so:strlen
+squashfs-root/usr/lib/libwpa_client.so:strlen
+squashfs-root/usr/lib/libxml2.so.2.9.0:strlen
+squashfs-root/usr/local/lib/openvpn/plugins/openvpn-plugin-down-root.so:strlen
+squashfs-root/usr/local/samba/nmbd:strlen
+squashfs-root/usr/local/samba/pdbedit:strlen
+squashfs-root/usr/local/sbin/openvpn:strlen
+squashfs-root/usr/sbin/IPv6-relay:strlen
+squashfs-root/usr/sbin/acos_wpsd:strlen
+squashfs-root/usr/sbin/acsd2:strlen
+squashfs-root/usr/sbin/acsd:strlen
+squashfs-root/usr/sbin/appeventd:strlen
+squashfs-root/usr/sbin/arno_nat_cli:strlen
+squashfs-root/usr/sbin/aspmd:strlen
+squashfs-root/usr/sbin/bftpd:strlen
+squashfs-root/usr/sbin/bsd:strlen
+squashfs-root/usr/sbin/bzip2:strlen
+squashfs-root/usr/sbin/check_db:strlen
+squashfs-root/usr/sbin/check_fw:strlen
+squashfs-root/usr/sbin/check_ra:strlen
+squashfs-root/usr/sbin/curl:strlen
+squashfs-root/usr/sbin/ddnsd:strlen
+squashfs-root/usr/sbin/device_detect:strlen
+squashfs-root/usr/sbin/device_detect_d:strlen
+squashfs-root/usr/sbin/device_detect_netbios:strlen
+squashfs-root/usr/sbin/dhd:strlen
+squashfs-root/usr/sbin/dnsmasq:strlen
+squashfs-root/usr/sbin/email:strlen
+squashfs-root/usr/sbin/emf:strlen
+squashfs-root/usr/sbin/eventd:strlen
+squashfs-root/usr/sbin/ftpc:strlen
+squashfs-root/usr/sbin/heartbeat:strlen
+squashfs-root/usr/sbin/hostapd:strlen
+squashfs-root/usr/sbin/hostapd_cli:strlen
+squashfs-root/usr/sbin/httpd:strlen
+squashfs-root/usr/sbin/i5ctl:strlen
+squashfs-root/usr/sbin/ieee1905:strlen
+squashfs-root/usr/sbin/igd:strlen
+squashfs-root/usr/sbin/ip:strlen
+squashfs-root/usr/sbin/iqos_cli:strlen
+squashfs-root/usr/sbin/iw:strlen
+squashfs-root/usr/sbin/l2tpd:strlen
+squashfs-root/usr/sbin/lld2d:strlen
+squashfs-root/usr/sbin/lld2test:strlen
+squashfs-root/usr/sbin/log_cli:strlen
+squashfs-root/usr/sbin/map_d:strlen
+squashfs-root/usr/sbin/mevent:strlen
+squashfs-root/usr/sbin/minidlna.exe:strlen
+squashfs-root/usr/sbin/mld:strlen
+squashfs-root/usr/sbin/nas:strlen
+squashfs-root/usr/sbin/ncap:strlen
+squashfs-root/usr/sbin/ookla:strlen
+squashfs-root/usr/sbin/pot:strlen
+squashfs-root/usr/sbin/pppoecd:strlen
+squashfs-root/usr/sbin/pptp:strlen
+squashfs-root/usr/sbin/sample.bin:strlen
+squashfs-root/usr/sbin/scheact:strlen
+squashfs-root/usr/sbin/shn_ctrl:strlen
+squashfs-root/usr/sbin/soapd:strlen
+squashfs-root/usr/sbin/speedtest:strlen
+squashfs-root/usr/sbin/speedtest_cli:strlen
+squashfs-root/usr/sbin/ssd:strlen
+squashfs-root/usr/sbin/tc:strlen
+squashfs-root/usr/sbin/tcd:strlen
+squashfs-root/usr/sbin/tdts_rule_agent:strlen
+squashfs-root/usr/sbin/telnetenabled:strlen
+squashfs-root/usr/sbin/tfmeter:strlen
+squashfs-root/usr/sbin/toad:strlen
+squashfs-root/usr/sbin/toast:strlen
+squashfs-root/usr/sbin/udhcpd:strlen
+squashfs-root/usr/sbin/unzip:strlen
+squashfs-root/usr/sbin/unzipsfx:strlen
+squashfs-root/usr/sbin/update_device_info:strlen
+squashfs-root/usr/sbin/upnpd:strlen
+squashfs-root/usr/sbin/usb_disk_port:strlen
+squashfs-root/usr/sbin/vconfig:strlen
+squashfs-root/usr/sbin/vis-datacollector:strlen
+squashfs-root/usr/sbin/vis-dcon:strlen
+squashfs-root/usr/sbin/wandetect:strlen
+squashfs-root/usr/sbin/wb_cli:strlen
+squashfs-root/usr/sbin/wbd_master:strlen
+squashfs-root/usr/sbin/wbd_slave:strlen
+squashfs-root/usr/sbin/wl:strlen
+squashfs-root/usr/sbin/wl_server_socket:strlen
+squashfs-root/usr/sbin/wlconf:strlen
+squashfs-root/usr/sbin/wpa_cli:strlen
+squashfs-root/usr/sbin/wpa_supplicant:strlen
+squashfs-root/usr/sbin/zeroconf:strlen
+squashfs-root/usr/sbin/zip:strlen
+squashfs-root/usr/sbin/zipcloak:strlen
+squashfs-root/usr/sbin/zipinfo:strlen
+squashfs-root/usr/sbin/zipnote:strlen
+squashfs-root/usr/sbin/zipsplit:strlen
+squashfs-root/www/cgi-bin/genie.cgi:strlen
+squashfs-root/bin/busybox:memcpy
+squashfs-root/bin/ceventd:memcpy
+squashfs-root/bin/circled:memcpy
+squashfs-root/bin/eapd:memcpy
+squashfs-root/bin/ethtool:memcpy
+squashfs-root/bin/flash_erase:memcpy
+squashfs-root/bin/gbsd:memcpy
+squashfs-root/bin/hspotap:memcpy
+squashfs-root/bin/iostat:memcpy
+squashfs-root/bin/ip:memcpy
+squashfs-root/bin/libnetlink_app:memcpy
+squashfs-root/bin/mcpd:memcpy
+squashfs-root/bin/mpstat:memcpy
+squashfs-root/bin/mtdinfo:memcpy
+squashfs-root/bin/nanddump:memcpy
+squashfs-root/bin/nandwrite:memcpy
+squashfs-root/bin/openssl:memcpy
+squashfs-root/bin/pcretest:memcpy
+squashfs-root/bin/pidstat:memcpy
+squashfs-root/bin/pppd_245:memcpy
+squashfs-root/bin/ripd:memcpy
+squashfs-root/bin/ripngd:memcpy
+squashfs-root/bin/sqlite3:memcpy
+squashfs-root/bin/swmdk:memcpy
+squashfs-root/bin/tc:memcpy
+squashfs-root/bin/tmctl:memcpy
+squashfs-root/bin/tmsctl:memcpy
+squashfs-root/bin/ubiattach:memcpy
+squashfs-root/bin/ubidetach:memcpy
+squashfs-root/bin/ubiformat:memcpy
+squashfs-root/bin/ubimkvol:memcpy
+squashfs-root/bin/ubinfo:memcpy
+squashfs-root/bin/ubirename:memcpy
+squashfs-root/bin/ubirmvol:memcpy
+squashfs-root/bin/ubirsvol:memcpy
+squashfs-root/bin/ubiupdatevol:memcpy
+squashfs-root/bin/urlfilterd:memcpy
+squashfs-root/bin/vpmstats:memcpy
+squashfs-root/bin/wget:memcpy
+squashfs-root/bin/wps_monitor:memcpy
+squashfs-root/bin/xtables-multi:memcpy
+squashfs-root/bin/zebra:memcpy
+squashfs-root/lib/engines/lib4758cca.so:memcpy
+squashfs-root/lib/engines/libcswift.so:memcpy
+squashfs-root/lib/engines/libgost.so:memcpy
+squashfs-root/lib/engines/libsureware.so:memcpy
+squashfs-root/lib/ld-linux-aarch64.so.1:memcpy
+squashfs-root/lib/libFLAC.so.8:memcpy
+squashfs-root/lib/libaddns-samba4.so:memcpy
+squashfs-root/lib/libads-samba4.so:memcpy
+squashfs-root/lib/libairiq.so.2.6:memcpy
+squashfs-root/lib/libairiq_sirp.so.2.6:memcpy
+squashfs-root/lib/libasn1-samba4.so.8:memcpy
+squashfs-root/lib/libasn1util-samba4.so:memcpy
+squashfs-root/lib/libauth-sam-reply-samba4.so:memcpy
+squashfs-root/lib/libauth-samba4.so:memcpy
+squashfs-root/lib/libauthkrb5-samba4.so:memcpy
+squashfs-root/lib/libavcodec.so.57:memcpy
+squashfs-root/lib/libavdevice.so.57:memcpy
+squashfs-root/lib/libavfilter.so.6:memcpy
+squashfs-root/lib/libavformat.so.57:memcpy
+squashfs-root/lib/libavutil.so.55:memcpy
+squashfs-root/lib/libb_playback_ip.so:memcpy
+squashfs-root/lib/libbcm_boardctl.so:memcpy
+squashfs-root/lib/libbcm_flashutil.so:memcpy
+squashfs-root/lib/libbcm_sslconf.so:memcpy
+squashfs-root/lib/libbcmmcast.so:memcpy
+squashfs-root/lib/libbdbroker.so:memcpy
+squashfs-root/lib/libbdlna-dms-aal.so:memcpy
+squashfs-root/lib/libbdlna-dms.so:memcpy
+squashfs-root/lib/libbdlna.so:memcpy
+squashfs-root/lib/libbmedia.so:memcpy
+squashfs-root/lib/libbr_device_detect.so:memcpy
+squashfs-root/lib/libc.so.6:memcpy
+squashfs-root/lib/libcli-cldap-samba4.so:memcpy
+squashfs-root/lib/libcli-ldap-common-samba4.so:memcpy
+squashfs-root/lib/libcli-nbt-samba4.so:memcpy
+squashfs-root/lib/libcli-smb-common-samba4.so:memcpy
+squashfs-root/lib/libcli-spoolss-samba4.so:memcpy
+squashfs-root/lib/libcliauth-samba4.so:memcpy
+squashfs-root/lib/libcrypt.so.1:memcpy
+squashfs-root/lib/libcrypto.so.1.0.0:memcpy
+squashfs-root/lib/libcrypto.so.1.1:memcpy
+squashfs-root/lib/libdbwrap-samba4.so:memcpy
+squashfs-root/lib/libdcerpc-samba-samba4.so:memcpy
+squashfs-root/lib/libethswctl.so:memcpy
+squashfs-root/lib/libexif.so.12:memcpy
+squashfs-root/lib/libexpat.so.1.6.0:memcpy
+squashfs-root/lib/libexpat.so.1:memcpy
+squashfs-root/lib/libexpat.so:memcpy
+squashfs-root/lib/libgcc_s.so.1:memcpy
+squashfs-root/lib/libgensec-samba4.so:memcpy
+squashfs-root/lib/libgse-samba4.so:memcpy
+squashfs-root/lib/libgssapi-samba4.so.2:memcpy
+squashfs-root/lib/libhcrypto-samba4.so.5:memcpy
+squashfs-root/lib/libheimbase-samba4.so.1:memcpy
+squashfs-root/lib/libhx509-samba4.so.5:memcpy
+squashfs-root/lib/libid3tag.so.0:memcpy
+squashfs-root/lib/libinterfaces-samba4.so:memcpy
+squashfs-root/lib/libiov-buf-samba4.so:memcpy
+squashfs-root/lib/libjpeg.so.7:memcpy
+squashfs-root/lib/libjpeg.so.9:memcpy
+squashfs-root/lib/libjson-c.so.3.0.1:memcpy
+squashfs-root/lib/libkrb5-samba4.so.26:memcpy
+squashfs-root/lib/libkrb5samba-samba4.so:memcpy
+squashfs-root/lib/libldb.so.1:memcpy
+squashfs-root/lib/libldbsamba-samba4.so:memcpy
+squashfs-root/lib/liblibcli-netlogon3-samba4.so:memcpy
+squashfs-root/lib/liblibsmb-samba4.so:memcpy
+squashfs-root/lib/libmessages-dgm-samba4.so:memcpy
+squashfs-root/lib/libmnl.so.0.2.0:memcpy
+squashfs-root/lib/libmsghdr-samba4.so:memcpy
+squashfs-root/lib/libmsrpc3-samba4.so:memcpy
+squashfs-root/lib/libndr-samba4.so:memcpy
+squashfs-root/lib/libndr-standard.so.0:memcpy
+squashfs-root/lib/libndr.so.0:memcpy
+squashfs-root/lib/libnetapi.so.0:memcpy
+squashfs-root/lib/libnl-nf-3.so.200.20.0:memcpy
+squashfs-root/lib/libnpa-tstream-samba4.so:memcpy
+squashfs-root/lib/libnsl.so.1:memcpy
+squashfs-root/lib/libnss_dns.so.2:memcpy
+squashfs-root/lib/libnss_files.so.2:memcpy
+squashfs-root/lib/libnvram.so:memcpy
+squashfs-root/lib/libogg.so.0:memcpy
+squashfs-root/lib/libpcre.so.1.2.5:memcpy
+squashfs-root/lib/libpcrecpp.so.0.0.1:memcpy
+squashfs-root/lib/libpopt-samba4.so:memcpy
+squashfs-root/lib/libpthread.so.0:memcpy
+squashfs-root/lib/libreplace-samba4.so:memcpy
+squashfs-root/lib/libresolv.so.2:memcpy
+squashfs-root/lib/libroken-samba4.so.19:memcpy
+squashfs-root/lib/librt.so.1:memcpy
+squashfs-root/lib/libsamba-credentials.so.0:memcpy
+squashfs-root/lib/libsamba-debug-samba4.so:memcpy
+squashfs-root/lib/libsamba-passdb.so.0:memcpy
+squashfs-root/lib/libsamba-security-samba4.so:memcpy
+squashfs-root/lib/libsamba-sockets-samba4.so:memcpy
+squashfs-root/lib/libsamba-util.so.0:memcpy
+squashfs-root/lib/libsamba3-util-samba4.so:memcpy
+squashfs-root/lib/libsamdb-common-samba4.so:memcpy
+squashfs-root/lib/libsamdb.so.0:memcpy
+squashfs-root/lib/libsecrets3-samba4.so:memcpy
+squashfs-root/lib/libserver-id-db-samba4.so:memcpy
+squashfs-root/lib/libsmb-transport-samba4.so:memcpy
+squashfs-root/lib/libsmbconf.so.0:memcpy
+squashfs-root/lib/libsmbd-base-samba4.so:memcpy
+squashfs-root/lib/libsmbregistry-samba4.so:memcpy
+squashfs-root/lib/libsqlite3.so.0.8.6:memcpy
+squashfs-root/lib/libsqlite3.so.0:memcpy
+squashfs-root/lib/libssl.so.1.0.0:memcpy
+squashfs-root/lib/libssl.so.1.1:memcpy
+squashfs-root/lib/libswresample.so.2:memcpy
+squashfs-root/lib/libsys-rw-samba4.so:memcpy
+squashfs-root/lib/libtalloc.so.2:memcpy
+squashfs-root/lib/libtdb.so.1:memcpy
+squashfs-root/lib/libtevent.so.0:memcpy
+squashfs-root/lib/libtmctl.so:memcpy
+squashfs-root/lib/libutil-tdb-samba4.so:memcpy
+squashfs-root/lib/libvlanctl.so:memcpy
+squashfs-root/lib/libvolume_id.so.0.78.0:memcpy
+squashfs-root/lib/libvorbis.so.0:memcpy
+squashfs-root/lib/libwbclient.so.0:memcpy
+squashfs-root/lib/libwebsockets.so:memcpy
+squashfs-root/lib/libwind-samba4.so.0:memcpy
+squashfs-root/lib/libwlcsm.so:memcpy
+squashfs-root/lib/libz-samba4.so:memcpy
+squashfs-root/lib/libz.so.1:memcpy
+squashfs-root/lib/libzebra.so.1:memcpy
+squashfs-root/lib/modules/4.1.49/extra/tdts_udbfw.ko:memcpy
+squashfs-root/lib/modules/4.1.51/extra/jnl.ko:memcpy
+squashfs-root/lib/modules/4.1.51/extra/tdts_udbfw.ko:memcpy
+squashfs-root/lib/modules/4.1.51/extra/ufsd.ko:memcpy
+squashfs-root/lib/pptp.so.0.0.0:memcpy
+squashfs-root/lib64/gpl/libebtc.so:memcpy
+squashfs-root/lib64/libc.so.6:memcpy
+squashfs-root/lib64/libnss_dns.so.2:memcpy
+squashfs-root/lib64/libnss_files.so.2:memcpy
+squashfs-root/opt/leafp2p/leafp2p:memcpy
+squashfs-root/opt/rcagent/cgi_processor:memcpy
+squashfs-root/opt/rcagent/nas_service:memcpy
+squashfs-root/opt/remote/remote:memcpy
+squashfs-root/opt/usi/usi:memcpy
+squashfs-root/opt/xagent/genie_handler:memcpy
+squashfs-root/opt/xagent/xagent:memcpy
+squashfs-root/opt/xagent/xagent_control:memcpy
+squashfs-root/sbin/abFifo:memcpy
+squashfs-root/sbin/acos_service:memcpy
+squashfs-root/sbin/bd:memcpy
+squashfs-root/sbin/curl:memcpy
+squashfs-root/sbin/dhcp6c:memcpy
+squashfs-root/sbin/dhcp6r:memcpy
+squashfs-root/sbin/dhcp6s:memcpy
+squashfs-root/sbin/hd-idle:memcpy
+squashfs-root/sbin/hdparm:memcpy
+squashfs-root/sbin/ndppd:memcpy
+squashfs-root/sbin/pppd:memcpy
+squashfs-root/sbin/radvd:memcpy
+squashfs-root/sbin/rc:memcpy
+squashfs-root/sbin/ubdcmd:memcpy
+squashfs-root/sbin/udevtrigger:memcpy
+squashfs-root/sbin/wdhcp6c:memcpy
+squashfs-root/sbin/wdhcp6s:memcpy
+squashfs-root/usr/bin/d2:memcpy
+squashfs-root/usr/bin/d2d:memcpy
+squashfs-root/usr/bin/dal_cb_handler:memcpy
+squashfs-root/usr/bin/dalh:memcpy
+squashfs-root/usr/bin/diltest:memcpy
+squashfs-root/usr/bin/fing_dil:memcpy
+squashfs-root/usr/bin/iperf:memcpy
+squashfs-root/usr/bin/mpstat:memcpy
+squashfs-root/usr/bin/taskset:memcpy
+squashfs-root/usr/bin/tcpdump.4.99.1:memcpy
+squashfs-root/usr/bin/tcpdump:memcpy
+squashfs-root/usr/bin/upagent:memcpy
+squashfs-root/usr/lib/libacos_dal.so:memcpy
+squashfs-root/usr/lib/libacos_shared.so:memcpy
+squashfs-root/usr/lib/libbcmcrypto.so:memcpy
+squashfs-root/usr/lib/libcjson.so.1:memcpy
+squashfs-root/usr/lib/libcurl.a:memcpy
+squashfs-root/usr/lib/libcurl.so.4.5.0:memcpy
+squashfs-root/usr/lib/libcurl.so.4:memcpy
+squashfs-root/usr/lib/libcurl.so:memcpy
+squashfs-root/usr/lib/libd2dil.a:memcpy
+squashfs-root/usr/lib/libd2lib.so:memcpy
+squashfs-root/usr/lib/libdalcjson.a:memcpy
+squashfs-root/usr/lib/libdillib.so:memcpy
+squashfs-root/usr/lib/libevent-2.1.so.6.0.2:memcpy
+squashfs-root/usr/lib/libevent_core-2.1.so.6.0.2:memcpy
+squashfs-root/usr/lib/libevent_extra-2.1.so.6.0.2:memcpy
+squashfs-root/usr/lib/libfwcheck.a:memcpy
+squashfs-root/usr/lib/libfwcheck.so:memcpy
+squashfs-root/usr/lib/libieee1905.so:memcpy
+squashfs-root/usr/lib/libjson-c.so.2.0.1:memcpy
+squashfs-root/usr/lib/libnat.so:memcpy
+squashfs-root/usr/lib/libnetconf.so:memcpy
+squashfs-root/usr/lib/libshared.so:memcpy
+squashfs-root/usr/lib/libsqlite3.so.0.8.6:memcpy
+squashfs-root/usr/lib/libupnp.so:memcpy
+squashfs-root/usr/lib/libusi.so:memcpy
+squashfs-root/usr/lib/libwbdshared.so:memcpy
+squashfs-root/usr/lib/libwpa_client.so:memcpy
+squashfs-root/usr/lib/libxml2.so.2.9.0:memcpy
+squashfs-root/usr/local/samba/nmbd:memcpy
+squashfs-root/usr/local/samba/pdbedit:memcpy
+squashfs-root/usr/local/sbin/openvpn:memcpy
+squashfs-root/usr/sbin/IPv6-relay:memcpy
+squashfs-root/usr/sbin/acsd2:memcpy
+squashfs-root/usr/sbin/acsd:memcpy
+squashfs-root/usr/sbin/airiq_app:memcpy
+squashfs-root/usr/sbin/airiq_service:memcpy
+squashfs-root/usr/sbin/appeventd:memcpy
+squashfs-root/usr/sbin/arno_nat_cli:memcpy
+squashfs-root/usr/sbin/arp_check:memcpy
+squashfs-root/usr/sbin/bftpd:memcpy
+squashfs-root/usr/sbin/bsd:memcpy
+squashfs-root/usr/sbin/check_db:memcpy
+squashfs-root/usr/sbin/check_fw:memcpy
+squashfs-root/usr/sbin/curl:memcpy
+squashfs-root/usr/sbin/ddnsd:memcpy
+squashfs-root/usr/sbin/device_detect:memcpy
+squashfs-root/usr/sbin/device_detect_d:memcpy
+squashfs-root/usr/sbin/device_detect_netbios:memcpy
+squashfs-root/usr/sbin/dhd:memcpy
+squashfs-root/usr/sbin/dnsRedirectReplyd:memcpy
+squashfs-root/usr/sbin/dnsmasq:memcpy
+squashfs-root/usr/sbin/email:memcpy
+squashfs-root/usr/sbin/emf:memcpy
+squashfs-root/usr/sbin/epi_ttcp:memcpy
+squashfs-root/usr/sbin/eventd:memcpy
+squashfs-root/usr/sbin/ftpc:memcpy
+squashfs-root/usr/sbin/funzip:memcpy
+squashfs-root/usr/sbin/hostapd:memcpy
+squashfs-root/usr/sbin/hostapd_cli:memcpy
+squashfs-root/usr/sbin/httpd:memcpy
+squashfs-root/usr/sbin/i5ctl:memcpy
+squashfs-root/usr/sbin/ieee1905:memcpy
+squashfs-root/usr/sbin/igd:memcpy
+squashfs-root/usr/sbin/igdnat:memcpy
+squashfs-root/usr/sbin/igs:memcpy
+squashfs-root/usr/sbin/ip:memcpy
+squashfs-root/usr/sbin/iqos_cli:memcpy
+squashfs-root/usr/sbin/iw:memcpy
+squashfs-root/usr/sbin/l2tpd:memcpy
+squashfs-root/usr/sbin/lld2d:memcpy
+squashfs-root/usr/sbin/lld2test:memcpy
+squashfs-root/usr/sbin/log_cli:memcpy
+squashfs-root/usr/sbin/map_d:memcpy
+squashfs-root/usr/sbin/mevent:memcpy
+squashfs-root/usr/sbin/minidlna.exe:memcpy
+squashfs-root/usr/sbin/nas:memcpy
+squashfs-root/usr/sbin/ookla:memcpy
+squashfs-root/usr/sbin/pppoecd:memcpy
+squashfs-root/usr/sbin/pptp:memcpy
+squashfs-root/usr/sbin/sample.bin:memcpy
+squashfs-root/usr/sbin/shn_ctrl:memcpy
+squashfs-root/usr/sbin/soapd:memcpy
+squashfs-root/usr/sbin/speedtest:memcpy
+squashfs-root/usr/sbin/speedtest_cli:memcpy
+squashfs-root/usr/sbin/tc:memcpy
+squashfs-root/usr/sbin/tdts_rule_agent:memcpy
+squashfs-root/usr/sbin/telnetenabled:memcpy
+squashfs-root/usr/sbin/tfmeter:memcpy
+squashfs-root/usr/sbin/udhcpd:memcpy
+squashfs-root/usr/sbin/unzip:memcpy
+squashfs-root/usr/sbin/unzipsfx:memcpy
+squashfs-root/usr/sbin/update_device_info:memcpy
+squashfs-root/usr/sbin/upnpd:memcpy
+squashfs-root/usr/sbin/vconfig:memcpy
+squashfs-root/usr/sbin/vis-datacollector:memcpy
+squashfs-root/usr/sbin/vis-dcon:memcpy
+squashfs-root/usr/sbin/wandetect:memcpy
+squashfs-root/usr/sbin/wbd_master:memcpy
+squashfs-root/usr/sbin/wbd_slave:memcpy
+squashfs-root/usr/sbin/wl:memcpy
+squashfs-root/usr/sbin/wl_server_socket:memcpy
+squashfs-root/usr/sbin/wlconf:memcpy
+squashfs-root/usr/sbin/wpa_cli:memcpy
+squashfs-root/usr/sbin/wpa_supplicant:memcpy
+squashfs-root/usr/sbin/zeroconf:memcpy
+squashfs-root/usr/sbin/zip:memcpy
+squashfs-root/usr/sbin/zipcloak:memcpy
+squashfs-root/usr/sbin/zipinfo:memcpy
+squashfs-root/usr/sbin/zipnote:memcpy
+squashfs-root/usr/sbin/zipsplit:memcpy
+squashfs-root/www/cgi-bin/genie.cgi:memcpy
+squashfs-root/bin/brctl:memcmp
+squashfs-root/bin/busybox:memcmp
+squashfs-root/bin/circled:memcmp
+squashfs-root/bin/eapd:memcmp
+squashfs-root/bin/flash_erase:memcmp
+squashfs-root/bin/flashcp:memcmp
+squashfs-root/bin/gbsd:memcmp
+squashfs-root/bin/hspotap:memcmp
+squashfs-root/bin/ip:memcmp
+squashfs-root/bin/mtdinfo:memcmp
+squashfs-root/bin/nanddump:memcmp
+squashfs-root/bin/nandtest:memcmp
+squashfs-root/bin/nandwrite:memcmp
+squashfs-root/bin/openssl:memcmp
+squashfs-root/bin/pppd_245:memcmp
+squashfs-root/bin/ripd:memcmp
+squashfs-root/bin/ripngd:memcmp
+squashfs-root/bin/sqlite3:memcmp
+squashfs-root/bin/swmdk:memcmp
+squashfs-root/bin/tc:memcmp
+squashfs-root/bin/ubiformat:memcmp
+squashfs-root/bin/wget:memcmp
+squashfs-root/bin/wps_monitor:memcmp
+squashfs-root/bin/xtables-multi:memcmp
+squashfs-root/bin/zebra:memcmp
+squashfs-root/lib/engines/libgost.so:memcmp
+squashfs-root/lib/ld-linux-aarch64.so.1:memcmp
+squashfs-root/lib/libFLAC.so.8:memcmp
+squashfs-root/lib/libads-samba4.so:memcmp
+squashfs-root/lib/libairiq.so.2.6:memcmp
+squashfs-root/lib/libasn1-samba4.so.8:memcmp
+squashfs-root/lib/libauth-samba4.so:memcmp
+squashfs-root/lib/libauthkrb5-samba4.so:memcmp
+squashfs-root/lib/libavcodec.so.57:memcmp
+squashfs-root/lib/libavformat.so.57:memcmp
+squashfs-root/lib/libavutil.so.55:memcmp
+squashfs-root/lib/libb_playback_ip.so:memcmp
+squashfs-root/lib/libbcm_boardctl.so:memcmp
+squashfs-root/lib/libbcm_flashutil.so:memcmp
+squashfs-root/lib/libbdbroker.so:memcmp
+squashfs-root/lib/libbdlna-dms-aal.so:memcmp
+squashfs-root/lib/libbdlna-dms.so:memcmp
+squashfs-root/lib/libbr_device_detect.so:memcmp
+squashfs-root/lib/libcli-smb-common-samba4.so:memcmp
+squashfs-root/lib/libcliauth-samba4.so:memcmp
+squashfs-root/lib/libcrypto.so.1.0.0:memcmp
+squashfs-root/lib/libcrypto.so.1.1:memcmp
+squashfs-root/lib/libdbwrap-samba4.so:memcmp
+squashfs-root/lib/libdcerpc-binding.so.0:memcmp
+squashfs-root/lib/libethswctl.so:memcmp
+squashfs-root/lib/libexif.so.12:memcmp
+squashfs-root/lib/libexpat.so.1.6.0:memcmp
+squashfs-root/lib/libexpat.so.1:memcmp
+squashfs-root/lib/libexpat.so:memcmp
+squashfs-root/lib/libgensec-samba4.so:memcmp
+squashfs-root/lib/libgse-samba4.so:memcmp
+squashfs-root/lib/libinterfaces-samba4.so:memcmp
+squashfs-root/lib/libjson-c.so.3.0.1:memcmp
+squashfs-root/lib/libkrb5samba-samba4.so:memcmp
+squashfs-root/lib/libldb.so.1:memcmp
+squashfs-root/lib/libldbsamba-samba4.so:memcmp
+squashfs-root/lib/libmsrpc3-samba4.so:memcmp
+squashfs-root/lib/libndr.so.0:memcmp
+squashfs-root/lib/libnpa-tstream-samba4.so:memcmp
+squashfs-root/lib/libnsl.so.1:memcmp
+squashfs-root/lib/libnss_dns.so.2:memcmp
+squashfs-root/lib/libnss_files.so.2:memcmp
+squashfs-root/lib/libogg.so.0:memcmp
+squashfs-root/lib/libpcre.so.1.2.5:memcmp
+squashfs-root/lib/libresolv.so.2:memcmp
+squashfs-root/lib/libsamba-security-samba4.so:memcmp
+squashfs-root/lib/libsamba-sockets-samba4.so:memcmp
+squashfs-root/lib/libsamba-util.so.0:memcmp
+squashfs-root/lib/libsmbconf.so.0:memcmp
+squashfs-root/lib/libsmbd-base-samba4.so:memcmp
+squashfs-root/lib/libsmbregistry-samba4.so:memcmp
+squashfs-root/lib/libsqlite3.so.0.8.6:memcmp
+squashfs-root/lib/libsqlite3.so.0:memcmp
+squashfs-root/lib/libssl.so.1.0.0:memcmp
+squashfs-root/lib/libtdb.so.1:memcmp
+squashfs-root/lib/libutil-tdb-samba4.so:memcmp
+squashfs-root/lib/libvolume_id.so.0.78.0:memcmp
+squashfs-root/lib/libvorbis.so.0:memcmp
+squashfs-root/lib/libzebra.so.1:memcmp
+squashfs-root/lib/modules/4.1.49/extra/tdts_udbfw.ko:memcmp
+squashfs-root/lib/modules/4.1.51/extra/tdts_udbfw.ko:memcmp
+squashfs-root/lib/modules/4.1.51/extra/ufsd.ko:memcmp
+squashfs-root/lib/udev/vol_id:memcmp
+squashfs-root/lib64/gpl/libebtc.so:memcmp
+squashfs-root/lib64/libc.so.6:memcmp
+squashfs-root/lib64/libnss_dns.so.2:memcmp
+squashfs-root/lib64/libnss_files.so.2:memcmp
+squashfs-root/opt/rcagent/cgi_processor:memcmp
+squashfs-root/opt/rcagent/nas_service:memcmp
+squashfs-root/opt/rcagent/rcagentd:memcmp
+squashfs-root/sbin/acos_service:memcmp
+squashfs-root/sbin/curl:memcmp
+squashfs-root/sbin/dhcp6c:memcmp
+squashfs-root/sbin/dhcp6s:memcmp
+squashfs-root/sbin/hdparm:memcmp
+squashfs-root/sbin/ndppd:memcmp
+squashfs-root/sbin/pppd:memcmp
+squashfs-root/sbin/radvd:memcmp
+squashfs-root/sbin/radvdump:memcmp
+squashfs-root/sbin/rc:memcmp
+squashfs-root/sbin/udevtrigger:memcmp
+squashfs-root/sbin/wdhcp6c:memcmp
+squashfs-root/sbin/wdhcp6s:memcmp
+squashfs-root/usr/bin/d2d:memcmp
+squashfs-root/usr/bin/dalh:memcmp
+squashfs-root/usr/bin/fing_dil:memcmp
+squashfs-root/usr/bin/iperf:memcmp
+squashfs-root/usr/bin/taskset:memcmp
+squashfs-root/usr/bin/tcpdump.4.99.1:memcmp
+squashfs-root/usr/bin/tcpdump:memcmp
+squashfs-root/usr/lib/libacos_shared.so:memcmp
+squashfs-root/usr/lib/libbcmcrypto.so:memcmp
+squashfs-root/usr/lib/libcurl.a:memcmp
+squashfs-root/usr/lib/libcurl.so.4.5.0:memcmp
+squashfs-root/usr/lib/libcurl.so.4:memcmp
+squashfs-root/usr/lib/libcurl.so:memcmp
+squashfs-root/usr/lib/libd2dil.a:memcmp
+squashfs-root/usr/lib/libdillib.so:memcmp
+squashfs-root/usr/lib/libevent-2.1.so.6.0.2:memcmp
+squashfs-root/usr/lib/libevent_core-2.1.so.6.0.2:memcmp
+squashfs-root/usr/lib/libieee1905.so:memcmp
+squashfs-root/usr/lib/libnetconf.so:memcmp
+squashfs-root/usr/lib/libshared.so:memcmp
+squashfs-root/usr/lib/libsqlite3.so.0.8.6:memcmp
+squashfs-root/usr/lib/libupnp.so:memcmp
+squashfs-root/usr/lib/libwbdshared.so:memcmp
+squashfs-root/usr/lib/libwpa_client.so:memcmp
+squashfs-root/usr/lib/libxml2.so.2.9.0:memcmp
+squashfs-root/usr/local/samba/nmbd:memcmp
+squashfs-root/usr/local/sbin/openvpn:memcmp
+squashfs-root/usr/sbin/acsd2:memcmp
+squashfs-root/usr/sbin/acsd:memcmp
+squashfs-root/usr/sbin/airiq_service:memcmp
+squashfs-root/usr/sbin/appeventd:memcmp
+squashfs-root/usr/sbin/arp_check:memcmp
+squashfs-root/usr/sbin/bsd:memcmp
+squashfs-root/usr/sbin/curl:memcmp
+squashfs-root/usr/sbin/device_detect:memcmp
+squashfs-root/usr/sbin/device_detect_d:memcmp
+squashfs-root/usr/sbin/device_detect_netbios:memcmp
+squashfs-root/usr/sbin/dhd:memcmp
+squashfs-root/usr/sbin/dnsmasq:memcmp
+squashfs-root/usr/sbin/epi_ttcp:memcmp
+squashfs-root/usr/sbin/eventd:memcmp
+squashfs-root/usr/sbin/hostapd:memcmp
+squashfs-root/usr/sbin/hostapd_cli:memcmp
+squashfs-root/usr/sbin/httpd:memcmp
+squashfs-root/usr/sbin/ieee1905:memcmp
+squashfs-root/usr/sbin/ip:memcmp
+squashfs-root/usr/sbin/iw:memcmp
+squashfs-root/usr/sbin/l2tpd:memcmp
+squashfs-root/usr/sbin/mevent:memcmp
+squashfs-root/usr/sbin/minidlna.exe:memcmp
+squashfs-root/usr/sbin/nas:memcmp
+squashfs-root/usr/sbin/ookla:memcmp
+squashfs-root/usr/sbin/pppoecd:memcmp
+squashfs-root/usr/sbin/pptp:memcmp
+squashfs-root/usr/sbin/rtsol:memcmp
+squashfs-root/usr/sbin/scheact:memcmp
+squashfs-root/usr/sbin/soapd:memcmp
+squashfs-root/usr/sbin/tc:memcmp
+squashfs-root/usr/sbin/tcd:memcmp
+squashfs-root/usr/sbin/telnetenabled:memcmp
+squashfs-root/usr/sbin/udhcpd:memcmp
+squashfs-root/usr/sbin/unzip:memcmp
+squashfs-root/usr/sbin/unzipsfx:memcmp
+squashfs-root/usr/sbin/upnpd:memcmp
+squashfs-root/usr/sbin/vis-datacollector:memcmp
+squashfs-root/usr/sbin/wandetect:memcmp
+squashfs-root/usr/sbin/wbd_master:memcmp
+squashfs-root/usr/sbin/wbd_slave:memcmp
+squashfs-root/usr/sbin/wl:memcmp
+squashfs-root/usr/sbin/wlconf:memcmp
+squashfs-root/usr/sbin/wpa_cli:memcmp
+squashfs-root/usr/sbin/wpa_supplicant:memcmp
+squashfs-root/usr/sbin/zeroconf:memcmp
+squashfs-root/usr/sbin/zipinfo:memcmp
+squashfs-root/bin/bcm_boot_launcher:memset
+squashfs-root/bin/bcmmserver:memset
+squashfs-root/bin/bdmf_shell:memset
+squashfs-root/bin/blogctl:memset
+squashfs-root/bin/bpmctl:memset
+squashfs-root/bin/brctl:memset
+squashfs-root/bin/busybox:memset
+squashfs-root/bin/ceventc:memset
+squashfs-root/bin/circled:memset
+squashfs-root/bin/dnsspoof:memset
+squashfs-root/bin/doc_loadbios:memset
+squashfs-root/bin/dry:memset
+squashfs-root/bin/eapd:memset
+squashfs-root/bin/ethctl:memset
+squashfs-root/bin/ethswctl:memset
+squashfs-root/bin/ethtool:memset
+squashfs-root/bin/fcctl:memset
+squashfs-root/bin/flash_erase:memset
+squashfs-root/bin/ftl_format:memset
+squashfs-root/bin/gbsd:memset
+squashfs-root/bin/hspotap:memset
+squashfs-root/bin/iostat:memset
+squashfs-root/bin/ip:memset
+squashfs-root/bin/ipset:memset
+squashfs-root/bin/libnetlink_app:memset
+squashfs-root/bin/mcpctl:memset
+squashfs-root/bin/mcpd:memset
+squashfs-root/bin/mpstat:memset
+squashfs-root/bin/mtdinfo:memset
+squashfs-root/bin/nanddump:memset
+squashfs-root/bin/nandwrite:memset
+squashfs-root/bin/nvram:memset
+squashfs-root/bin/openssl:memset
+squashfs-root/bin/pcretest:memset
+squashfs-root/bin/pidstat:memset
+squashfs-root/bin/pppd_245:memset
+squashfs-root/bin/psictl:memset
+squashfs-root/bin/pwrctl:memset
+squashfs-root/bin/rawSocketTest:memset
+squashfs-root/bin/readycloud_nvram:memset
+squashfs-root/bin/ripd:memset
+squashfs-root/bin/ripngd:memset
+squashfs-root/bin/scratchpadctl:memset
+squashfs-root/bin/sqlite3:memset
+squashfs-root/bin/stress:memset
+squashfs-root/bin/swmdk:memset
+squashfs-root/bin/tc:memset
+squashfs-root/bin/tmctl:memset
+squashfs-root/bin/tmsctl:memset
+squashfs-root/bin/ubiattach:memset
+squashfs-root/bin/ubiformat:memset
+squashfs-root/bin/ubimkvol:memset
+squashfs-root/bin/ubinfo:memset
+squashfs-root/bin/ubirename:memset
+squashfs-root/bin/ubirmvol:memset
+squashfs-root/bin/ubirsvol:memset
+squashfs-root/bin/ubiupdatevol:memset
+squashfs-root/bin/urlfilterd:memset
+squashfs-root/bin/vpmstats:memset
+squashfs-root/bin/wdtctl:memset
+squashfs-root/bin/wget:memset
+squashfs-root/bin/wps_monitor:memset
+squashfs-root/bin/xtables-multi:memset
+squashfs-root/bin/zebra:memset
+squashfs-root/etc/init.d/dilboot:memset
+squashfs-root/lib/engines/lib4758cca.so:memset
+squashfs-root/lib/engines/libatalla.so:memset
+squashfs-root/lib/engines/libcswift.so:memset
+squashfs-root/lib/engines/libgost.so:memset
+squashfs-root/lib/engines/libsureware.so:memset
+squashfs-root/lib/ld-linux-aarch64.so.1:memset
+squashfs-root/lib/libFLAC.so.8:memset
+squashfs-root/lib/libacos_wps.so:memset
+squashfs-root/lib/libaddns-samba4.so:memset
+squashfs-root/lib/libads-samba4.so:memset
+squashfs-root/lib/libairiq.so.2.6:memset
+squashfs-root/lib/libairiq_sirp.so.2.6:memset
+squashfs-root/lib/libasn1-samba4.so.8:memset
+squashfs-root/lib/libasn1util-samba4.so:memset
+squashfs-root/lib/libauth-sam-reply-samba4.so:memset
+squashfs-root/lib/libauth-samba4.so:memset
+squashfs-root/lib/libauthkrb5-samba4.so:memset
+squashfs-root/lib/libavcodec.so.57:memset
+squashfs-root/lib/libavdevice.so.57:memset
+squashfs-root/lib/libavfilter.so.6:memset
+squashfs-root/lib/libavformat.so.57:memset
+squashfs-root/lib/libavutil.so.55:memset
+squashfs-root/lib/libb_playback_ip.so:memset
+squashfs-root/lib/libbcm_boardctl.so:memset
+squashfs-root/lib/libbcm_flashutil.so:memset
+squashfs-root/lib/libbcm_sslconf.so:memset
+squashfs-root/lib/libbcmmcast.so:memset
+squashfs-root/lib/libbdbroker.so:memset
+squashfs-root/lib/libbdlna-dms-aal.so:memset
+squashfs-root/lib/libbdlna-dms.so:memset
+squashfs-root/lib/libbdlna.so:memset
+squashfs-root/lib/libbdmf.so:memset
+squashfs-root/lib/libbmedia.so:memset
+squashfs-root/lib/libbr_device_detect.so:memset
+squashfs-root/lib/libbridgeutil.so:memset
+squashfs-root/lib/libcli-cldap-samba4.so:memset
+squashfs-root/lib/libcli-ldap-common-samba4.so:memset
+squashfs-root/lib/libcli-smb-common-samba4.so:memset
+squashfs-root/lib/libcli-spoolss-samba4.so:memset
+squashfs-root/lib/libcliauth-samba4.so:memset
+squashfs-root/lib/libcrypt.so.1:memset
+squashfs-root/lib/libcrypto.so.1.0.0:memset
+squashfs-root/lib/libcrypto.so.1.1:memset
+squashfs-root/lib/libdbwrap-samba4.so:memset
+squashfs-root/lib/libdcerpc-binding.so.0:memset
+squashfs-root/lib/libdcerpc-samba-samba4.so:memset
+squashfs-root/lib/libethswctl.so:memset
+squashfs-root/lib/libexif.so.12:memset
+squashfs-root/lib/libexpat.so.1.6.0:memset
+squashfs-root/lib/libexpat.so.1:memset
+squashfs-root/lib/libexpat.so:memset
+squashfs-root/lib/libfcctl.so:memset
+squashfs-root/lib/libgcc_s.so.1:memset
+squashfs-root/lib/libgensec-samba4.so:memset
+squashfs-root/lib/libgse-samba4.so:memset
+squashfs-root/lib/libgssapi-samba4.so.2:memset
+squashfs-root/lib/libhcrypto-samba4.so.5:memset
+squashfs-root/lib/libhx509-samba4.so.5:memset
+squashfs-root/lib/libid3tag.so.0:memset
+squashfs-root/lib/libinterfaces-samba4.so:memset
+squashfs-root/lib/libipset.so.3.6.0:memset
+squashfs-root/lib/libjpeg.so.7:memset
+squashfs-root/lib/libjpeg.so.9:memset
+squashfs-root/lib/libkrb5-samba4.so.26:memset
+squashfs-root/lib/libkrb5samba-samba4.so:memset
+squashfs-root/lib/libldb.so.1:memset
+squashfs-root/lib/libldbsamba-samba4.so:memset
+squashfs-root/lib/liblibcli-lsa3-samba4.so:memset
+squashfs-root/lib/liblibsmb-samba4.so:memset
+squashfs-root/lib/libm.so.6:memset
+squashfs-root/lib/libmessages-dgm-samba4.so:memset
+squashfs-root/lib/libmnl.so.0.2.0:memset
+squashfs-root/lib/libmsrpc3-samba4.so:memset
+squashfs-root/lib/libndr-nbt.so.0:memset
+squashfs-root/lib/libndr-samba-samba4.so:memset
+squashfs-root/lib/libndr-samba4.so:memset
+squashfs-root/lib/libndr-standard.so.0:memset
+squashfs-root/lib/libndr.so.0:memset
+squashfs-root/lib/libnetapi.so.0:memset
+squashfs-root/lib/libnl-3.so.200.20.0:memset
+squashfs-root/lib/libnl-cli-3.so.200.20.0:memset
+squashfs-root/lib/libnl-idiag-3.so.200.20.0:memset
+squashfs-root/lib/libnl-route-3.so.200.20.0:memset
+squashfs-root/lib/libnpa-tstream-samba4.so:memset
+squashfs-root/lib/libnsl.so.1:memset
+squashfs-root/lib/libnvram.so:memset
+squashfs-root/lib/libogg.so.0:memset
+squashfs-root/lib/libpcre.so.1.2.5:memset
+squashfs-root/lib/libpcrecpp.so.0.0.1:memset
+squashfs-root/lib/libpopt-samba3-samba4.so:memset
+squashfs-root/lib/libpopt-samba4.so:memset
+squashfs-root/lib/libprinting-migrate-samba4.so:memset
+squashfs-root/lib/libpthread.so.0:memset
+squashfs-root/lib/libpwrctl.so:memset
+squashfs-root/lib/librdpactl.so:memset
+squashfs-root/lib/libresolv.so.2:memset
+squashfs-root/lib/libroken-samba4.so.19:memset
+squashfs-root/lib/librt.so.1:memset
+squashfs-root/lib/libsamba-credentials.so.0:memset
+squashfs-root/lib/libsamba-passdb.so.0:memset
+squashfs-root/lib/libsamba-security-samba4.so:memset
+squashfs-root/lib/libsamba-sockets-samba4.so:memset
+squashfs-root/lib/libsamba-util.so.0:memset
+squashfs-root/lib/libsamba3-util-samba4.so:memset
+squashfs-root/lib/libsamdb-common-samba4.so:memset
+squashfs-root/lib/libsamdb.so.0:memset
+squashfs-root/lib/libsecrets3-samba4.so:memset
+squashfs-root/lib/libsmbconf.so.0:memset
+squashfs-root/lib/libsmbd-base-samba4.so:memset
+squashfs-root/lib/libsmbd-conn-samba4.so:memset
+squashfs-root/lib/libsqlite3.so.0.8.6:memset
+squashfs-root/lib/libsqlite3.so.0:memset
+squashfs-root/lib/libssl.so.1.0.0:memset
+squashfs-root/lib/libssl.so.1.1:memset
+squashfs-root/lib/libswresample.so.2:memset
+squashfs-root/lib/libtalloc.so.2:memset
+squashfs-root/lib/libtdb.so.1:memset
+squashfs-root/lib/libtevent.so.0:memset
+squashfs-root/lib/libtmctl.so:memset
+squashfs-root/lib/libutil-cmdline-samba4.so:memset
+squashfs-root/lib/libvlanctl.so:memset
+squashfs-root/lib/libvolume_id.so.0.78.0:memset
+squashfs-root/lib/libvorbis.so.0:memset
+squashfs-root/lib/libwbclient.so.0:memset
+squashfs-root/lib/libwebsockets.so:memset
+squashfs-root/lib/libwinbind-client-samba4.so:memset
+squashfs-root/lib/libwlcsm.so:memset
+squashfs-root/lib/libz-samba4.so:memset
+squashfs-root/lib/libz.so.1:memset
+squashfs-root/lib/libzebra.so.1:memset
+squashfs-root/lib/modules/4.1.49/extra/tdts_udbfw.ko:memset
+squashfs-root/lib/modules/4.1.51/extra/jnl.ko:memset
+squashfs-root/lib/modules/4.1.51/extra/tdts_udbfw.ko:memset
+squashfs-root/lib/modules/4.1.51/extra/ufsd.ko:memset
+squashfs-root/lib/pptp.so.0.0.0:memset
+squashfs-root/lib64/gpl/libebtc.so:memset
+squashfs-root/lib64/libc.so.6:memset
+squashfs-root/lib64/libm.so.6:memset
+squashfs-root/opt/leafp2p/leafp2p:memset
+squashfs-root/opt/rcagent/cgi_processor:memset
+squashfs-root/opt/rcagent/rcagentd:memset
+squashfs-root/opt/remote/remote:memset
+squashfs-root/opt/usi/usi:memset
+squashfs-root/opt/xagent/genie_handler:memset
+squashfs-root/opt/xagent/xagent:memset
+squashfs-root/opt/xagent/xagent_control:memset
+squashfs-root/sbin/abFifo:memset
+squashfs-root/sbin/acos_service:memset
+squashfs-root/sbin/bd:memset
+squashfs-root/sbin/c_arno-iptables-firewall:memset
+squashfs-root/sbin/curl:memset
+squashfs-root/sbin/dhcp6c:memset
+squashfs-root/sbin/dhcp6r:memset
+squashfs-root/sbin/dhcp6s:memset
+squashfs-root/sbin/hd-idle:memset
+squashfs-root/sbin/hdparm:memset
+squashfs-root/sbin/htmlget:memset
+squashfs-root/sbin/ndppd:memset
+squashfs-root/sbin/ntpclient:memset
+squashfs-root/sbin/pppd:memset
+squashfs-root/sbin/radvd:memset
+squashfs-root/sbin/radvdump:memset
+squashfs-root/sbin/rc:memset
+squashfs-root/sbin/ubdcmd:memset
+squashfs-root/sbin/udevtrigger:memset
+squashfs-root/sbin/wdhcp6c:memset
+squashfs-root/sbin/wdhcp6s:memset
+squashfs-root/sbin/wps_pbcd:memset
+squashfs-root/usr/bin/bst_daemon:memset
+squashfs-root/usr/bin/bsttest:memset
+squashfs-root/usr/bin/d2d:memset
+squashfs-root/usr/bin/dal_ash:memset
+squashfs-root/usr/bin/dal_cfu:memset
+squashfs-root/usr/bin/dal_ra:memset
+squashfs-root/usr/bin/dal_service:memset
+squashfs-root/usr/bin/dalh:memset
+squashfs-root/usr/bin/diltest:memset
+squashfs-root/usr/bin/fing_dil:memset
+squashfs-root/usr/bin/iperf:memset
+squashfs-root/usr/bin/jsontest:memset
+squashfs-root/usr/bin/mpstat:memset
+squashfs-root/usr/bin/pushntftest:memset
+squashfs-root/usr/bin/taskset:memset
+squashfs-root/usr/bin/tcpdump.4.99.1:memset
+squashfs-root/usr/bin/tcpdump:memset
+squashfs-root/usr/bin/upagent:memset
+squashfs-root/usr/lib/libacos_dal.so:memset
+squashfs-root/usr/lib/libacos_shared.so:memset
+squashfs-root/usr/lib/libbcmcrypto.so:memset
+squashfs-root/usr/lib/libbshared.so:memset
+squashfs-root/usr/lib/libcjson.so.1:memset
+squashfs-root/usr/lib/libcurl.a:memset
+squashfs-root/usr/lib/libcurl.so.4.5.0:memset
+squashfs-root/usr/lib/libcurl.so.4:memset
+squashfs-root/usr/lib/libcurl.so:memset
+squashfs-root/usr/lib/libd2bst.a:memset
+squashfs-root/usr/lib/libd2bst.so:memset
+squashfs-root/usr/lib/libd2dil.a:memset
+squashfs-root/usr/lib/libd2dynlog.so:memset
+squashfs-root/usr/lib/libd2lib.so:memset
+squashfs-root/usr/lib/libdalcjson.a:memset
+squashfs-root/usr/lib/libdillib.so:memset
+squashfs-root/usr/lib/libdjson.so:memset
+squashfs-root/usr/lib/libevent-2.1.so.6.0.2:memset
+squashfs-root/usr/lib/libevent_core-2.1.so.6.0.2:memset
+squashfs-root/usr/lib/libevent_extra-2.1.so.6.0.2:memset
+squashfs-root/usr/lib/libfwcheck.a:memset
+squashfs-root/usr/lib/libfwcheck.so:memset
+squashfs-root/usr/lib/libieee1905.so:memset
+squashfs-root/usr/lib/libnat.so:memset
+squashfs-root/usr/lib/libnetconf.so:memset
+squashfs-root/usr/lib/libshared.so:memset
+squashfs-root/usr/lib/libsqlite3.so.0.8.6:memset
+squashfs-root/usr/lib/libupnp.so:memset
+squashfs-root/usr/lib/libusi.so:memset
+squashfs-root/usr/lib/libwbdshared.so:memset
+squashfs-root/usr/lib/libwpa_client.so:memset
+squashfs-root/usr/lib/libxml2.so.2.9.0:memset
+squashfs-root/usr/local/samba/nmbd:memset
+squashfs-root/usr/local/samba/pdbedit:memset
+squashfs-root/usr/local/samba/smbd:memset
+squashfs-root/usr/local/sbin/openvpn:memset
+squashfs-root/usr/sbin/acos_wpsd:memset
+squashfs-root/usr/sbin/acs_cli2:memset
+squashfs-root/usr/sbin/acs_cli:memset
+squashfs-root/usr/sbin/acsd2:memset
+squashfs-root/usr/sbin/acsd:memset
+squashfs-root/usr/sbin/airiq_app:memset
+squashfs-root/usr/sbin/airiq_service:memset
+squashfs-root/usr/sbin/appeventd:memset
+squashfs-root/usr/sbin/arno_nat_cli:memset
+squashfs-root/usr/sbin/arp_check:memset
+squashfs-root/usr/sbin/aspmd:memset
+squashfs-root/usr/sbin/autoipd:memset
+squashfs-root/usr/sbin/bftpd:memset
+squashfs-root/usr/sbin/bsd:memset
+squashfs-root/usr/sbin/check_db:memset
+squashfs-root/usr/sbin/check_fw:memset
+squashfs-root/usr/sbin/check_ra:memset
+squashfs-root/usr/sbin/curl:memset
+squashfs-root/usr/sbin/ddnsd:memset
+squashfs-root/usr/sbin/debug_monitor:memset
+squashfs-root/usr/sbin/device_detect:memset
+squashfs-root/usr/sbin/device_detect_d:memset
+squashfs-root/usr/sbin/device_detect_netbios:memset
+squashfs-root/usr/sbin/dhd:memset
+squashfs-root/usr/sbin/dlnad:memset
+squashfs-root/usr/sbin/dnsRedirectReplyd:memset
+squashfs-root/usr/sbin/dnsmasq:memset
+squashfs-root/usr/sbin/email:memset
+squashfs-root/usr/sbin/emf:memset
+squashfs-root/usr/sbin/eventd:memset
+squashfs-root/usr/sbin/ftpc:memset
+squashfs-root/usr/sbin/funzip:memset
+squashfs-root/usr/sbin/heartbeat:memset
+squashfs-root/usr/sbin/hostapd:memset
+squashfs-root/usr/sbin/hostapd_cli:memset
+squashfs-root/usr/sbin/httpd:memset
+squashfs-root/usr/sbin/i5ctl:memset
+squashfs-root/usr/sbin/ieee1905:memset
+squashfs-root/usr/sbin/igd:memset
+squashfs-root/usr/sbin/igdnat:memset
+squashfs-root/usr/sbin/igs:memset
+squashfs-root/usr/sbin/ip:memset
+squashfs-root/usr/sbin/iqos_cli:memset
+squashfs-root/usr/sbin/iw:memset
+squashfs-root/usr/sbin/l2tpd:memset
+squashfs-root/usr/sbin/lld2d:memset
+squashfs-root/usr/sbin/lld2test:memset
+squashfs-root/usr/sbin/log_cli:memset
+squashfs-root/usr/sbin/map_d:memset
+squashfs-root/usr/sbin/mevent:memset
+squashfs-root/usr/sbin/minidlna.exe:memset
+squashfs-root/usr/sbin/mld:memset
+squashfs-root/usr/sbin/nas:memset
+squashfs-root/usr/sbin/ncap:memset
+squashfs-root/usr/sbin/ntgr_srv_chkd:memset
+squashfs-root/usr/sbin/ntpclient:memset
+squashfs-root/usr/sbin/ookla:memset
+squashfs-root/usr/sbin/pot:memset
+squashfs-root/usr/sbin/pppoecd:memset
+squashfs-root/usr/sbin/pptp:memset
+squashfs-root/usr/sbin/rtsol:memset
+squashfs-root/usr/sbin/sample.bin:memset
+squashfs-root/usr/sbin/scheact:memset
+squashfs-root/usr/sbin/shn_ctrl:memset
+squashfs-root/usr/sbin/soapd:memset
+squashfs-root/usr/sbin/speedtest:memset
+squashfs-root/usr/sbin/speedtest_cli:memset
+squashfs-root/usr/sbin/tc:memset
+squashfs-root/usr/sbin/tcd:memset
+squashfs-root/usr/sbin/tdts_rule_agent:memset
+squashfs-root/usr/sbin/telnetenabled:memset
+squashfs-root/usr/sbin/tfmeter:memset
+squashfs-root/usr/sbin/timesync:memset
+squashfs-root/usr/sbin/toad:memset
+squashfs-root/usr/sbin/udhcpd:memset
+squashfs-root/usr/sbin/unzip:memset
+squashfs-root/usr/sbin/unzipsfx:memset
+squashfs-root/usr/sbin/update_device_info:memset
+squashfs-root/usr/sbin/upnpd:memset
+squashfs-root/usr/sbin/utelnetd:memset
+squashfs-root/usr/sbin/vconfig:memset
+squashfs-root/usr/sbin/vis-datacollector:memset
+squashfs-root/usr/sbin/vis-dcon:memset
+squashfs-root/usr/sbin/wandetect:memset
+squashfs-root/usr/sbin/wb_cli:memset
+squashfs-root/usr/sbin/wbd_master:memset
+squashfs-root/usr/sbin/wbd_slave:memset
+squashfs-root/usr/sbin/wl:memset
+squashfs-root/usr/sbin/wlBrIfSel:memset
+squashfs-root/usr/sbin/wl_server_socket:memset
+squashfs-root/usr/sbin/wlconf:memset
+squashfs-root/usr/sbin/wpa_cli:memset
+squashfs-root/usr/sbin/wpa_supplicant:memset
+squashfs-root/usr/sbin/xml_create:memset
+squashfs-root/usr/sbin/zeroconf:memset
+squashfs-root/usr/sbin/zip:memset
+squashfs-root/usr/sbin/zipinfo:memset
+squashfs-root/usr/sbin/zipsplit:memset
+squashfs-root/bin/bcm_flasher:fopen
+squashfs-root/bin/bcmmcastctl:fopen
+squashfs-root/bin/bdmf_shell:fopen
+squashfs-root/bin/brctl:fopen
+squashfs-root/bin/ceventd:fopen
+squashfs-root/bin/circled:fopen
+squashfs-root/bin/eapd:fopen
+squashfs-root/bin/ethtool:fopen
+squashfs-root/bin/hspotap:fopen
+squashfs-root/bin/iostat:fopen
+squashfs-root/bin/ip:fopen
+squashfs-root/bin/ipset:fopen
+squashfs-root/bin/mcpd:fopen
+squashfs-root/bin/mpstat:fopen
+squashfs-root/bin/mtd_debug:fopen
+squashfs-root/bin/openssl:fopen
+squashfs-root/bin/pcregrep:fopen
+squashfs-root/bin/pcretest:fopen
+squashfs-root/bin/pidstat:fopen
+squashfs-root/bin/pppd_245:fopen
+squashfs-root/bin/tc:fopen
+squashfs-root/bin/tmsctl:fopen
+squashfs-root/bin/urlfilterd:fopen
+squashfs-root/bin/vpmstats:fopen
+squashfs-root/bin/wps_monitor:fopen
+squashfs-root/lib/libairiq.so.2.6:fopen
+squashfs-root/lib/libairiq_sirp.so.2.6:fopen
+squashfs-root/lib/libbcm_flashutil.so:fopen
+squashfs-root/lib/libbcm_sslconf.so:fopen
+squashfs-root/lib/libbdbroker.so:fopen
+squashfs-root/lib/libbdlna-dms-aal.so:fopen
+squashfs-root/lib/libbdlna-dms.so:fopen
+squashfs-root/lib/libbridgeutil.so:fopen
+squashfs-root/lib/libcrypto.so.1.0.0:fopen
+squashfs-root/lib/libcrypto.so.1.1:fopen
+squashfs-root/lib/libethswctl.so:fopen
+squashfs-root/lib/libexif.so.12:fopen
+squashfs-root/lib/libid3tag.so.0:fopen
+squashfs-root/lib/libnl-3.so.200.20.0:fopen
+squashfs-root/lib/libnl-route-3.so.200.20.0:fopen
+squashfs-root/lib/libnsl.so.1:fopen
+squashfs-root/lib/libnss_files.so.2:fopen
+squashfs-root/lib/libpthread.so.0:fopen
+squashfs-root/lib/libpwrctl.so:fopen
+squashfs-root/lib/libresolv.so.2:fopen
+squashfs-root/lib/libtmctl.so:fopen
+squashfs-root/lib/libwlcsm.so:fopen
+squashfs-root/lib/pptp.so.0.0.0:fopen
+squashfs-root/lib64/gpl/libebtc.so:fopen
+squashfs-root/lib64/libnss_files.so.2:fopen
+squashfs-root/opt/leafp2p/leafp2p:fopen
+squashfs-root/opt/remote/remote:fopen
+squashfs-root/opt/usi/usi:fopen
+squashfs-root/opt/xagent/genie_handler:fopen
+squashfs-root/opt/xagent/xagent:fopen
+squashfs-root/opt/xagent/xagent_control:fopen
+squashfs-root/sbin/acos_service:fopen
+squashfs-root/sbin/bd:fopen
+squashfs-root/sbin/c_arno-iptables-firewall:fopen
+squashfs-root/sbin/dhcp6c:fopen
+squashfs-root/sbin/dhcp6r:fopen
+squashfs-root/sbin/dhcp6s:fopen
+squashfs-root/sbin/hd-idle:fopen
+squashfs-root/sbin/hdparm:fopen
+squashfs-root/sbin/pppd:fopen
+squashfs-root/sbin/radvd:fopen
+squashfs-root/sbin/radvdump:fopen
+squashfs-root/sbin/rc:fopen
+squashfs-root/sbin/wdhcp6c:fopen
+squashfs-root/sbin/wdhcp6s:fopen
+squashfs-root/sbin/wps_pbcd:fopen
+squashfs-root/usr/bin/bst_daemon:fopen
+squashfs-root/usr/bin/caller:fopen
+squashfs-root/usr/bin/dal_ash:fopen
+squashfs-root/usr/bin/dal_ra:fopen
+squashfs-root/usr/bin/dalh:fopen
+squashfs-root/usr/bin/fing_dil:fopen
+squashfs-root/usr/bin/iperf:fopen
+squashfs-root/usr/bin/mpstat:fopen
+squashfs-root/usr/bin/tcpdump.4.99.1:fopen
+squashfs-root/usr/bin/tcpdump:fopen
+squashfs-root/usr/bin/upagent:fopen
+squashfs-root/usr/lib/libacos_shared.so:fopen
+squashfs-root/usr/lib/libd2dynlog.so:fopen
+squashfs-root/usr/lib/libfwcheck.so:fopen
+squashfs-root/usr/lib/libieee1905.so:fopen
+squashfs-root/usr/lib/libnat.so:fopen
+squashfs-root/usr/lib/libshared.so:fopen
+squashfs-root/usr/lib/libupnp.so:fopen
+squashfs-root/usr/lib/libusi.so:fopen
+squashfs-root/usr/lib/libwbdshared.so:fopen
+squashfs-root/usr/lib/libwpa_client.so:fopen
+squashfs-root/usr/lib/tc/q_netem.so:fopen
+squashfs-root/usr/local/sbin/openvpn:fopen
+squashfs-root/usr/sbin/airiq_app:fopen
+squashfs-root/usr/sbin/airiq_service:fopen
+squashfs-root/usr/sbin/arno_nat_cli:fopen
+squashfs-root/usr/sbin/aspmd:fopen
+squashfs-root/usr/sbin/bcmiqosd:fopen
+squashfs-root/usr/sbin/bftpd:fopen
+squashfs-root/usr/sbin/bsd:fopen
+squashfs-root/usr/sbin/check_ra:fopen
+squashfs-root/usr/sbin/debug_monitor:fopen
+squashfs-root/usr/sbin/dhd:fopen
+squashfs-root/usr/sbin/epi_ttcp:fopen
+squashfs-root/usr/sbin/funzip:fopen
+squashfs-root/usr/sbin/hostapd:fopen
+squashfs-root/usr/sbin/hostapd_cli:fopen
+squashfs-root/usr/sbin/httpd:fopen
+squashfs-root/usr/sbin/i5ctl:fopen
+squashfs-root/usr/sbin/ieee1905:fopen
+squashfs-root/usr/sbin/igd:fopen
+squashfs-root/usr/sbin/ip:fopen
+squashfs-root/usr/sbin/iqos_cli:fopen
+squashfs-root/usr/sbin/iw:fopen
+squashfs-root/usr/sbin/l2tpd:fopen
+squashfs-root/usr/sbin/ookla:fopen
+squashfs-root/usr/sbin/pppoecd:fopen
+squashfs-root/usr/sbin/pptp:fopen
+squashfs-root/usr/sbin/sample.bin:fopen
+squashfs-root/usr/sbin/shn_ctrl:fopen
+squashfs-root/usr/sbin/speedtest_cli:fopen
+squashfs-root/usr/sbin/tc:fopen
+squashfs-root/usr/sbin/tcd:fopen
+squashfs-root/usr/sbin/tdts_rule_agent:fopen
+squashfs-root/usr/sbin/udhcpd:fopen
+squashfs-root/usr/sbin/unzip:fopen
+squashfs-root/usr/sbin/unzipsfx:fopen
+squashfs-root/usr/sbin/utelnetd:fopen
+squashfs-root/usr/sbin/vis-datacollector:fopen
+squashfs-root/usr/sbin/vis-dcon:fopen
+squashfs-root/usr/sbin/wl:fopen
+squashfs-root/usr/sbin/wl_server_socket:fopen
+squashfs-root/usr/sbin/wpa_cli:fopen
+squashfs-root/usr/sbin/wpa_supplicant:fopen
+squashfs-root/usr/sbin/zeroconf:fopen
+squashfs-root/usr/sbin/zip:fopen
+squashfs-root/usr/sbin/zipcloak:fopen
+squashfs-root/usr/sbin/zipinfo:fopen
+squashfs-root/usr/sbin/zipnote:fopen
+squashfs-root/usr/sbin/zipsplit:fopen
+squashfs-root/www/cgi-bin/genie.cgi:fopen
+squashfs-root/bin/hspotap:gets
+squashfs-root/lib/libc.so.6:gets
+squashfs-root/lib/libcrypto.so.1.0.0:gets
+squashfs-root/lib/libcrypto.so.1.1:gets
+squashfs-root/lib64/libc.so.6:gets
+squashfs-root/sbin/hdparm:gets
+squashfs-root/usr/bin/upagent:gets
+squashfs-root/usr/etc/bftpd.conf:gets
+squashfs-root/usr/lib/libevent-2.1.so.6.0.2:gets
+squashfs-root/usr/lib/libevent_core-2.1.so.6.0.2:gets
+squashfs-root/usr/sbin/WlGetDriverCfg.sh:gets
+squashfs-root/usr/sbin/arno-iptables-firewall:gets
+squashfs-root/usr/sbin/carno-iptables-firewall.sh:gets
+squashfs-root/usr/sbin/curl:gets
+squashfs-root/usr/sbin/ufsd:gets
+squashfs-root/usr/sbin/wl:gets
+squashfs-root/usr/sbin/wpa_supplicant:gets
+squashfs-root/lib/libc.so.6:getwd
+squashfs-root/lib/libsamba-hostconfig.so.0:getwd
+squashfs-root/lib64/libc.so.6:getwd
+squashfs-root/bin/ubiformat:scanf
+
+[00;33m### IMPORTANT BINARIES ###################################[00m
+lrwxrwxrwx 1 remnux remnux 17 Oct 26 11:08 squashfs-root/usr/bin/tftp -> ../../bin/busybox
+-rwxr-xr-x 1 remnux remnux 379604 Oct  4  2025 squashfs-root/bin/busybox
+lrwxrwxrwx 1 remnux remnux 17 Oct 26 11:08 squashfs-root/usr/bin/telnet -> ../../bin/busybox
+lrwxrwxrwx 1 remnux remnux 17 Oct 26 11:08 squashfs-root/usr/sbin/telnetd -> ../../bin/busybox
+-rwxr-xr-x 1 remnux remnux 531408 Oct  4  2025 squashfs-root/bin/openssl
+lrwxrwxrwx 1 remnux remnux 17 Oct 26 11:08 squashfs-root/usr/bin/ftpget -> ../../bin/busybox
+-rwxr-xr-x 1 remnux remnux 476556 Oct  4  2025 squashfs-root/usr/sbin/upnpd
+lrwxrwxrwx 1 remnux remnux 12 Oct 26 11:08 squashfs-root/sbin/firewall -> acos_service
+-rwxr-xr-x 1 remnux remnux 203068 Oct  4  2025 squashfs-root/sbin/acos_service
+-rwxrwxr-x 1 remnux remnux 1125032 Oct  4  2025 squashfs-root/usr/sbin/wpa_supplicant
+
+squashfs-root/bin/busybox: ELF 32-bit LSB executable, ARM, EABI5 version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux.so.3, for GNU/Linux 4.1.0, stripped
+Partial RELRO   No canary found   NX enabled    No PIE          No RPATH   No RUNPATH   squashfs-root/bin/busybox
+squashfs-root/usr/sbin/upnpd: ELF 32-bit LSB executable, ARM, EABI5 version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux.so.3, for GNU/Linux 4.1.0, stripped
+Partial RELRO   No canary found   NX enabled    No PIE          No RPATH   No RUNPATH   squashfs-root/usr/sbin/upnpd
+squashfs-root/sbin/acos_service: ELF 32-bit LSB executable, ARM, EABI5 version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux.so.3, for GNU/Linux 4.1.0, stripped
+Partial RELRO   No canary found   NX enabled    No PIE          No RPATH   No RUNPATH   squashfs-root/sbin/acos_service
+squashfs-root/usr/sbin/wpa_supplicant: ELF 32-bit LSB executable, ARM, EABI5 version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux.so.3, for GNU/Linux 4.1.0, with debug_info, not stripped
+Partial RELRO   Canary found      NX enabled    No PIE          No RPATH   No RUNPATH   squashfs-root/usr/sbin/wpa_supplicant
+
+BusyBox v1.28.3 (2025-10-04 07:51:04 CST)
+upnpd: V1.0.11.148
+acos_service: V1.0.11.148
+
+[00;33m### WEBFILES #############################################[00m
+squashfs-root/share/doc/pcre/html/pcre_assign_jit_stack.html
+squashfs-root/share/doc/pcre/html/pcreapi.html
+squashfs-root/share/doc/pcre/html/pcreunicode.html
+squashfs-root/share/doc/pcre/html/pcre_maketables.html
+squashfs-root/share/doc/pcre/html/pcrebuild.html
+squashfs-root/share/doc/pcre/html/pcrejit.html
+squashfs-root/share/doc/pcre/html/pcrecpp.html
+squashfs-root/share/doc/pcre/html/pcrelimits.html
+squashfs-root/share/doc/pcre/html/pcre-config.html
+squashfs-root/share/doc/pcre/html/pcre_copy_substring.html
+squashfs-root/share/doc/pcre/html/pcre_pattern_to_host_byte_order.html
+squashfs-root/share/doc/pcre/html/pcre_copy_named_substring.html
+squashfs-root/share/doc/pcre/html/pcre_get_stringnumber.html
+squashfs-root/share/doc/pcre/html/pcre_free_substring.html
+squashfs-root/share/doc/pcre/html/pcrestack.html
+squashfs-root/share/doc/pcre/html/pcre_version.html
+squashfs-root/share/doc/pcre/html/pcretest.html
+squashfs-root/share/doc/pcre/html/pcresyntax.html
+squashfs-root/share/doc/pcre/html/pcre_free_substring_list.html
+squashfs-root/share/doc/pcre/html/pcre_jit_exec.html
+squashfs-root/share/doc/pcre/html/pcre_refcount.html
+squashfs-root/share/doc/pcre/html/pcre16.html
+squashfs-root/share/doc/pcre/html/pcre32.html
+squashfs-root/share/doc/pcre/html/pcre_free_study.html
+squashfs-root/share/doc/pcre/html/pcrepartial.html
+squashfs-root/share/doc/pcre/html/pcre.html
+squashfs-root/share/doc/pcre/html/pcre_utf32_to_host_byte_order.html
+squashfs-root/share/doc/pcre/html/pcrematching.html
+squashfs-root/share/doc/pcre/html/pcre_utf16_to_host_byte_order.html
+squashfs-root/share/doc/pcre/html/pcreperform.html
+squashfs-root/share/doc/pcre/html/pcre_config.html
+squashfs-root/share/doc/pcre/html/pcregrep.html
+squashfs-root/share/doc/pcre/html/pcreposix.html
+squashfs-root/share/doc/pcre/html/pcre_get_substring.html
+squashfs-root/share/doc/pcre/html/pcrecallout.html
+squashfs-root/share/doc/pcre/html/pcre_dfa_exec.html
+squashfs-root/share/doc/pcre/html/pcre_compile2.html
+squashfs-root/share/doc/pcre/html/pcre_exec.html
+squashfs-root/share/doc/pcre/html/pcreprecompile.html
+squashfs-root/share/doc/pcre/html/pcre_jit_stack_alloc.html
+squashfs-root/share/doc/pcre/html/pcre_jit_stack_free.html
+squashfs-root/share/doc/pcre/html/pcrepattern.html
+squashfs-root/share/doc/pcre/html/pcre_get_named_substring.html
+squashfs-root/share/doc/pcre/html/index.html
+squashfs-root/share/doc/pcre/html/pcredemo.html
+squashfs-root/share/doc/pcre/html/pcre_get_substring_list.html
+squashfs-root/share/doc/pcre/html/pcre_study.html
+squashfs-root/share/doc/pcre/html/pcre_fullinfo.html
+squashfs-root/share/doc/pcre/html/pcrecompat.html
+squashfs-root/share/doc/pcre/html/pcresample.html
+squashfs-root/share/doc/pcre/html/pcre_get_stringtable_entries.html
+squashfs-root/share/doc/pcre/html/pcre_compile.html
+squashfs-root/www/CheckNewFW.html
+squashfs-root/www/NoInternetConn.html
+squashfs-root/www/OpenSourceLicense.html
+squashfs-root/www/NoInternet.html
+squashfs-root/webs/html_root/index.html
+squashfs-root/usr/sbin/flash_policy.xml
+squashfs-root/www/Public_UPNP_Layer3F.xml
+squashfs-root/www/Public_UPNP_WANEtherLinkCfg.xml
+squashfs-root/www/Public_UPNP_WANPPPConn.xml
+squashfs-root/www/Public_UPNP_WAND.xml
+squashfs-root/www/Public_UPNP_LANHostCfgMag.xml
+squashfs-root/www/Public_UPNP_WANIPConn.xml
+squashfs-root/www/Public_UPNP_gatedesc.xml
+squashfs-root/etc/openssl/sslconf.xml
+squashfs-root/www/jquery.js
+squashfs-root/www/msg.js
+squashfs-root/www/browser.js
+squashfs-root/www/jquery.alerts.js
+squashfs-root/www/script/jScrollPane.js
+squashfs-root/www/script/bas_ipv4.js
+squashfs-root/www/script/bas_ipv6.js
+squashfs-root/www/script/jquery.jscrollpane.min.js
+squashfs-root/www/script/script.js
+squashfs-root/www/script/sorttable.js
+squashfs-root/www/script/bas_script.js
+squashfs-root/www/script/jquery.flexbox.min.js
+squashfs-root/www/script/jquery.mousewheel.js
+squashfs-root/www/script/jquery.min.js
+squashfs-root/www/script/highcharts.js
+squashfs-root/www/jquery-1.8.js
+squashfs-root/www/dtree.js
+squashfs-root/www/utility.js
+squashfs-root/www/jquery-1.11.2.js
+squashfs-root/www/effect.js
+squashfs-root/www/changeUrl.js
+squashfs-root/www/md5.js
+squashfs-root/www/jquery.ui.core.js
+squashfs-root/www/jquery.ui.tabs.js
+squashfs-root/www/wep.js
+squashfs-root/www/func.js
+squashfs-root/www/jquery.ui.widget.js
+squashfs-root/www/jquery-ui-1.11.2.js
+squashfs-root/www/jquery-ui.js
+squashfs-root/webs/jquery.js
+squashfs-root/webs/excanvas.js
+squashfs-root/webs/html_root/js/class.js
+squashfs-root/webs/html_root/js/add.js
+squashfs-root/webs/html_root/js/index.js
+squashfs-root/webs/tablesorter/jquery.tablesorter.min.js
+squashfs-root/webs/jquery.jqplot.js
+squashfs-root/webs/plugins/jqplot.pyramidRenderer.js
+squashfs-root/webs/plugins/jqplot.categoryAxisRenderer.js
+squashfs-root/webs/plugins/jqplot.ciParser.js
+squashfs-root/webs/plugins/jqplot.bubbleRenderer.js
+squashfs-root/webs/plugins/jqplot.BezierCurveRenderer.js
+squashfs-root/webs/plugins/jqplot.dateAxisRenderer.js
+squashfs-root/webs/plugins/jqplot.blockRenderer.js
+squashfs-root/webs/plugins/jqplot.pointLabels.js
+squashfs-root/webs/plugins/jqplot.cursor.js
+squashfs-root/webs/plugins/jqplot.meterGaugeRenderer.js
+squashfs-root/webs/plugins/jqplot.pieRenderer.js
+squashfs-root/webs/plugins/jqplot.donutRenderer.js
+squashfs-root/webs/plugins/jqplot.trendline.js
+squashfs-root/webs/plugins/jqplot.canvasOverlay.js
+squashfs-root/webs/plugins/jqplot.barRenderer.js
+squashfs-root/webs/plugins/jqplot.canvasTextRenderer.js
+squashfs-root/webs/plugins/jqplot.mekkoAxisRenderer.js
+squashfs-root/webs/plugins/jqplot.funnelRenderer.js
+squashfs-root/webs/plugins/jqplot.pyramidAxisRenderer.js
+squashfs-root/webs/plugins/jqplot.canvasAxisLabelRenderer.js
+squashfs-root/webs/plugins/jqplot.json2.js
+squashfs-root/webs/plugins/jqplot.dragable.js
+squashfs-root/webs/plugins/jqplot.logAxisRenderer.js
+squashfs-root/webs/plugins/jqplot.highlighter.js
+squashfs-root/webs/plugins/jqplot.ohlcRenderer.js
+squashfs-root/webs/plugins/jqplot.enhancedLegendRenderer.js
+squashfs-root/webs/plugins/jqplot.mekkoRenderer.js
+squashfs-root/webs/plugins/jqplot.pyramidGridRenderer.js
+squashfs-root/webs/plugins/jqplot.mobile.js
+squashfs-root/webs/plugins/jqplot.canvasAxisTickRenderer.js
+squashfs-root/webs/treetable/jquery.treetable.js
+squashfs-root/webs/jquery-ui/jquery.effects.blind.min.js
+squashfs-root/webs/jquery-ui/jquery-ui.min.js
+squashfs-root/webs/jquery-ui/jquery.effects.core.min.js
+squashfs-root/webs/gauge.min.js
+squashfs-root/share/devices.json
+squashfs-root/share/macaddress_oui.json
+squashfs-root/www_orbi/device_type.json
+squashfs-root/etc/d2/RGenieCfg.000.json
+squashfs-root/etc/d2/XagentCfg.000.json
+squashfs-root/etc/d2/UpCfg.000.json
+squashfs-root/www/cgi-bin/genie.cgi
+squashfs-root/opt/rcagent/cgi/rccommand.cgi
+
+[00;33m### IP ADDRESSES #########################################[00m
+0.0.0.0
+0.9.6.1
+1.0.10.140
+1.0.11.148
+1.0.3.49
+1.03.2.3
+1.1.2.2
+1.2.3.0
+1.2.3.4
+10.0.0.0
+10.0.0.123
+10.0.0.138
+10.0.0.140
+10.0.1.0
+10.1.0.1
+10.1.0.2
+10.10.0.1
+10.123.234.1
+10.4.0.1
+10.4.0.2
+10.46.79.9
+10.64.0.0
+10.8.0.0
+10.8.0.1
+10.8.0.128
+10.8.0.2
+10.8.0.251
+10.8.0.253
+10.8.0.254
+10.8.0.4
+127.0.0.0
+127.0.0.1
+127.255.255.255
+128.0.0.0
+128.3.254.6
+128.3.254.68
+128.32.137.3
+144.1.209.2
+169.254.0.0
+172.16.0.0
+192.0.2.1
+192.0.2.25
+192.0.2.42
+192.168.0.0
+192.168.0.8
+192.168.1.1
+192.168.1.10
+192.168.1.100
+192.168.1.2
+192.168.1.254
+192.168.1.4
+192.168.1.7
+192.168.100.2
+192.168.100.33
+192.168.100.76
+192.168.23.245
+192.168.3.5
+192.168.4.0
+198.162.10.0
+198.162.10.14
+198.19.34.56
+198.19.36.99
+2.1.46.1
+2.2.2.0
+2.2.2.1
+2.2.2.2
+2.6.36.4
+208.67.220.220
+208.67.222.222
+224.0.0.0
+224.0.0.1
+239.0.0.0
+24.218.156.1
+24.218.156.183
+240.0.0.0
+255.0.0.0
+255.255.0.0
+255.255.255.0
+255.255.255.252
+255.255.255.255
+3.3.3.0
+3.3.3.1
+3.3.3.3
+4.4.4.4
+45.33.58.123
+45.56.85.133
+
+[00;33m### URLS #################################################[00m
+http://.<br><a name=http_name id=http_name><
+http://10.0.0.123:8080<
+http://192.168.1.100
+http://I don't know.asp
+http://abeautifulsite.net
+http://adomas.org
+http://api.jqueryui.com
+http://blindsignals.com
+http://brandonaaron.net)
+http://bugs.jquery.com
+http://bugs.jqueryui.com
+http://club.netgear.cn
+http://code.jquery.com
+http://daneden.me
+http://dean.edwards.name
+http://designs.galaxyweblinks.com
+http://dev.jquery.com
+http://dev.jqueryui.com
+http://dev.w3.org
+http://developer.apple.com
+http://docs.jquery.com
+http://documentation.netgear.com
+http://download.meetcircle.co
+http://downloadcenter.netgear.com
+http://dyndns.org
+http://ejohn.org
+http://en.wikipedia.org
+http://erik.eae.net
+http://flowplayer.org
+http://fluidproject.org
+http://fontforge.org)
+http://freshmeat.net
+http://fsf.org
+http://gearhead.netgear.com
+http://github.com
+http://helpful.knobs-dials.com
+http://hg.mozilla.org
+http://interface.eyecon.ro
+http://javascript.nwbox.com
+http://jquery.com
+http://jquery.offput.ca
+http://jquery.org
+http://jqueryui.com
+http://jscrollpane.kelvinluck.com
+http://json.org
+http://jsperf.com
+http://kb.netgear.com
+http://kbserver.netgear.com
+http://labs.hoffmanlabs.com
+http://ludovandenboom.com
+http://msdn.microsoft.com
+http://netgear.opendns.com
+http://nighthawk-app.com
+http://openvpn.net
+http://pajhome.org.uk
+http://polbox.com
+http://ppp.samba.org
+http://readycloud.netgear.com
+http://readycloud.netgear.com<
+http://rocky.eld.leidenuniv.nl
+http://routerlogin.com
+http://routerlogin.net
+http://schemas.microsoft.com
+http://sfo.speedtest.net
+http://sites.inka.de
+http://sizzlejs.com
+http://sourceforge.net
+http://support.netgear.cn
+http://support.netgear.com
+http://tools.ietf.org
+http://ui.jquery.com
+http://unicode.org
+http://updates1.netgear.com
+http://weblogs.java.net
+http://www.NETGEAR.com
+http://www.NETGEAR.com<
+http://www.OpenSSL.org
+http://www.admuncher.com
+http://www.apache.org
+http://www.cmake.org
+http://www.codeplex.com
+http://www.cs.ucsd.edu
+http://www.cygwin.com
+http://www.domain.dom
+http://www.fairwaytech.com
+http://www.gnu.org
+http://www.greenie.net
+http://www.highcharts.com
+http://www.iana.org
+http://www.ietf.org
+http://www.kryogenix.org
+http://www.lucainvernizzi.net>
+http://www.mathias-bank.de) for a scope bug fix.
+http://www.mingw.org
+http://www.mobileesp.com
+http://www.mysqludf.org
+http://www.netgear.com
+http://www.netgear.jp
+http://www.oberhumer.com
+http://www.opensource.org
+http://www.openssl.org
+http://www.openssl.org).
+http://www.oray.cn
+http://www.php.net
+http://www.php.net&gt;.<
+http://www.rexegg.com
+http://www.robertpenner.com
+http://www.routerlogin.com
+http://www.routerlogin.net
+http://www.routerlogin.net<
+http://www.rwblackburn.com>
+http://www.speedtest.net
+http://www.vpngate.net
+http://www.vsoft-software.com
+http://www.w3.org
+http://www.zaconsultants.net
+http://www.zend.com&gt;.<
+https://advisor.dev.ngxcld.com
+https://advisor.ngxcld.com
+https://advisor.qa.ngxcld.com
+https://bugs.webkit.org
+https://bugzilla.mozilla.org
+https://code.google.com
+https://community.openvpn.net
+https://devcom-dev.up.netgear.com
+https://devcom-qa.up.netgear.com
+https://devcom-staging.up.netgear.com
+https://devcom.up.netgear.com
+https://developer.mozilla.org
+https://download.samba.org
+https://en.wikipedia.org
+https://fontawesome.com
+https://genie.netgear.com
+https://genieremote-dev.netgear.com
+https://genieremote-qa.netgear.com
+https://genieremote.netgear.com
+https://getbootstrap.com
+https://github.com
+https://http.fw.updates1.netgear.com
+https://itunes.apple.com
+https://lists.exim.org
+https://media.ccc.de
+https://netgearup-dev.s3-us-west-2.amazonaws.com
+https://netgearup-qa.s3-us-west-2.amazonaws.com
+https://openvpn.net
+https://play.google.com
+https://popper.js.org)
+https://presence.dev.ngxcld.com
+https://presence.ngxcld.com
+https://presence.qa.ngxcld.com
+https://readycloud.netgear.com
+https://registration.dev.ngxcld.com
+https://registration.ngxcld.com
+https://registration.qa.ngxcld.com
+https://sketchapp.com -->
+https://sourceforge.net
+https://wetten.overheid.nl
+https://www.iana.org
+https://www.jp.NETGEAR.com
+https://www.jp.netgear.com
+https://www.netgear.com
+https://www.noip.com
+https://www.oberhumer.com
+https://www.openssl.org
+https://www.slideshare.net
+https://www.tcpdump.org
+ftp:// or http:
+ftp://192.168.1.100
+ftp://<hostip>
+ftp://ftp.csx.cam.ac.uk
+ftp://ftp.ee.lbl.gov
+ftp://ftp.stratus.com
+tftp://192.168.1.100
+
+[00;33m### EMAILS ###############################################[00m
+Holger.Berger@rus.uni-stuttgart.de
+Jackie@myISP.com
+JerAB@ISP.com
+LEGAL@NETGEAR.COM
+LEGAL@NETGEAR.COM.
+NeonSurge@abyss.com
+Tom_Titchener@groove.net
+W.Lugmayr@infosys.tuwien.ac.at
+WIN_PREFIX@libpcreposix.dll.a
+WIN_PREFIX@pcreposix.dll.a
+acabaleiro@marineinstruments.es
+andrei@flemsys.com
+anthony.hand@gmail.com
+appro@fy.chalmers.se
+chris@mumac.de
+christophe.renou@edelweb.fr
+cmetz@inner.net
+daniel@haxx.se.
+david.hopwood@zetnet.co.uk
+eay@cryptsoft.com
+ekr@rtfm.com
+fdonahoe@wilkes1.wilkes.edu
+geoff@geoffthorpe.net
+group@php.net.
+heiko.hund@sophos.com
+info@openvpn.net
+info@rievtech.com
+isJerAB@ISP.com
+james@openvpn.net
+jim@jtan.com
+jloup@gzip.org
+kay.sievers@vrfy.org
+legal@NETGEAR.com
+legal@NETGEAR.com.
+legal@NETGEAR.com으로
+legal@netgear.com
+legal@netgear.com으로
+lf@elemental.net
+licensing@OpenSSL.org.
+lutchann@litech.org
+m.okuyama@amaki.co.jp
+madler@alumni.caltech.edu
+markus@oberhumer.com
+me@myhost.mydoma
+mikhus@gmail.com
+ml1050@freemail.c3.hu
+myllynen@lut.fi
+nagendra@cs.stanford.edu
+openssl-core@OpenSSL.org.
+openssl-core@openssl.org.
+ortalo@laas.fr
+patr@x509.com
+pcre-dev@exim.org.
+pde@sd.inri.com
+pekkas@netcore.fi
+peter.sylvester@edelweb.fr
+pgut001@cs.auckland.ac.nz
+poile@edwards.usask.ca
+richard@levitte.org
+roque@di.fc.ul.pt
+sales09@sfxhd.com
+sales@openvpn.net
+sales@rievtech.com
+sandmann@clio.rice.edu
+schoch@sheba.arc.nasa.gov
+security@tcpdump.org.
+shenson@bigfoot.com
+staatsvr@asc.hpc.mil
+steve@openssl.org
+support@netgear.com
+support@netgear.com.
+tjh@cryptsoft.com
+tridge@samba.org
+wmagro@TC.Cornell.EDU
+zglozik@opentsa.org
+zglozik@stones.com
+
+[00;33m### SCAN COMPLETE ########################################[00m
