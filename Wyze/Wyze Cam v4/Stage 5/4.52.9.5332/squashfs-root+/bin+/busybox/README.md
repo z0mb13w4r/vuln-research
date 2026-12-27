@@ -5,6 +5,12 @@ file bin/busybox
 ![file](IMAGE-01.png)
 
 ```bash
+readelf-ng -h bin/busybox
+```
+
+![readelf-ng](IMAGE-05.png)
+
+```bash
 checksec-ng.sh --file bin/busybox
 ```
 
