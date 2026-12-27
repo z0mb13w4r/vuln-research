@@ -1,6 +1,6 @@
 # Tools
 
-## Install Vim
+## Install Vim & Meld
 
 ```bash
 sudo apt-get install vim-gtk3 meld \
@@ -10,18 +10,26 @@ sudo apt-get install vim-gtk3 meld \
 ## Install General Tools
 
 ```bash
-sudo apt-get install zlib1g-dev liblzma-dev liblzo2-dev python3-lzo lzop \
-  && sudo apt-get install python3-scapy python3-pyx \
-  && sudo apt-get install device-tree-compiler \
-  && sudo apt-get install screen john
+sudo apt-get install 7zip zstd srecord tar unzip sleuthkit cabextract curl wget git lz4 \
+  lzop unrar unyaffs build-essential clang liblzo2-dev libucl-dev liblz4-dev libbz2-dev \
+  zlib1g-dev libfontconfig1-dev liblzma-dev libssl-dev cpio device-tree-compiler
 ```
 
-## Install UBI Reader Scripts
+```bash
+sudo apt-get install python3-lzo python3-scapy python3-pyx python3-pip
+```
+
+```bash
+  sudo apt-get install screen john
+```
+
+## Install UBI Reader & Jefferson Scripts
 
 ```bash
 python3 -m venv env-tools \
   && source /home/remnux/env-tools/bin/activate \
-  && pip install ubi_reader
+  && pip install ubi_reader \
+  && pip install jefferson
 ```
 
 ## Install Wordlists
@@ -40,6 +48,30 @@ curl -L -C - -O https://github.com/danielmiessler/SecLists/archive/master.zip \
 ```
 
 ## Install Firmware Analysis Tools
+
+```bash
+curl -O https://raw.githubusercontent.com/z0mb13w4r/objtools/refs/heads/main/bin/binwalk3 \
+  && chmod +x binwalk3 \
+  && sudo mv binwalk3 /usr/bin
+```
+
+```bash
+curl -O https://raw.githubusercontent.com/z0mb13w4r/objtools/refs/heads/main/bin/sasquatch \
+  && chmod +x sasquatch \
+  && sudo mv sasquatch /usr/bin
+```
+
+```bash
+curl -O https://raw.githubusercontent.com/z0mb13w4r/objtools/refs/heads/main/bin/sasquatch-v4be \
+  && chmod +x sasquatch-v4be \
+  && sudo mv sasquatch-v4be /usr/bin
+```
+
+```bash
+curl -O https://raw.githubusercontent.com/z0mb13w4r/objtools/refs/heads/main/bin/checksec-ng.sh \
+  && chmod +x checksec-ng.sh \
+  && sudo mv checksec-ng.sh /usr/local/bin
+```
 
 ```bash
 curl -O https://raw.githubusercontent.com/z0mb13w4r/objtools/refs/heads/main/bin/firmwalker-ng.sh \
