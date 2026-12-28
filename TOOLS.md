@@ -20,7 +20,11 @@ sudo apt-get install python3-lzo python3-scapy python3-pyx python3-pip
 ```
 
 ```bash
-  sudo apt-get install screen john
+sudo apt-get install qemu-system qemu-user-static qemu-utils
+```
+
+```bash
+sudo apt-get install screen john
 ```
 
 ## Install UBI Reader & Jefferson Scripts
