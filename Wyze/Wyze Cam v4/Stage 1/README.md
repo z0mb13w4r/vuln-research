@@ -1,5 +1,7 @@
 # Information Gathering and Reconnaissance
 
+Acquire all relative technical and documentation details pertaining to the target device's firmware.
+
 ## 2.5K Camera with Night Vision & Spotlight
 
 ![Wi-Fi Wyze Cam v4](IMAGE-01.png)

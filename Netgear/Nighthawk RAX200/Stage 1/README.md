@@ -1,5 +1,7 @@
 # Information Gathering and Reconnaissance
 
+Acquire all relative technical and documentation details pertaining to the target device's firmware.
+
 ## RAX200 - Nighthawk Tri-Band AX12 12-Stream WiFi Router
 
 ![Nighthawk RAX200](IMAGE-01.jpg)

@@ -1,5 +1,7 @@
 # Obtaining Firmware
 
+Attain firmware using one or more of the proposed methods listed.
+
 ## Download Archer AX53 v2
 
 ```bash

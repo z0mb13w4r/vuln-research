@@ -1,5 +1,7 @@
 # Information Gathering and Reconnaissance
 
+Acquire all relative technical and documentation details pertaining to the target device's firmware.
+
 ## AX3000 Dual Band Gigabit Wi-Fi 6 Router
 
 ![Archer AX53 v2](IMAGE-01.jpg)

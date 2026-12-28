@@ -1,5 +1,7 @@
 # Obtaining Firmware
 
+Attain firmware using one or more of the proposed methods listed.
+
 ## Download RLC 810A
 
 ```bash
