@@ -28,3 +28,9 @@ firmwalker-ng.sh --file bin/busybox
 
 ![firmwalker-ng.sh](IMAGE-05.png)
 
+```bash
+readelf-ng -S bin/busybox
+```
+
+![readelf-ng](IMAGE-06.png)
+
