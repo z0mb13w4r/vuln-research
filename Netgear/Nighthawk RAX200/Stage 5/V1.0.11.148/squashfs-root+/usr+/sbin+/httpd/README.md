@@ -11,20 +11,27 @@ checksec-ng.sh --file usr/sbin/httpd
 ![checksec-ng.sh](IMAGE-02.png)
 
 ```bash
-readelf-ng -h usr/sbin/httpd
+strings usr/sbin/httpd | grep -E '^V[0-9]+[.][0-9]+'
 ```
 
-![readelf-ng](IMAGE-03.png)
+![strings](IMAGE-03.png)
+
 
 ```bash
-readelf-ng -S usr/sbin/appeventd
+readelf-ng -h usr/sbin/httpd
 ```
 
 ![readelf-ng](IMAGE-04.png)
 
 ```bash
-firmwalker-ng.sh --file usr/sbin/appeventd
+readelf-ng -S usr/sbin/httpd
 ```
 
-![firmwalker-ng.sh](IMAGE-05.png)
+![readelf-ng](IMAGE-05.png)
+
+```bash
+firmwalker-ng.sh --file usr/sbin/httpd
+```
+
+![firmwalker-ng.sh](IMAGE-06.png)
 
