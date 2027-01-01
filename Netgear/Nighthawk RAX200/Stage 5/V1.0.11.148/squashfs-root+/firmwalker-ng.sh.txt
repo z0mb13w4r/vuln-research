@@ -1,9 +1,9 @@
-firmwalker-ng.sh v1.3
+firmwalker-ng.sh v1.4
 [00;33m### SYSTEM FILES #########################################[00m
 [00;32mls -al squashfs-root/etc/:[00m
 total 1352
 drwxr-xr-x 18 remnux remnux  4096 Oct  4  2025 .
-drwxrwxrwx 28 remnux remnux  4096 Oct  4  2025 ..
+drwxrwxrwx 28 remnux remnux  4096 Jan  1 07:11 ..
 -rw-rw-r--  1 remnux remnux 14218 Oct  4  2025 AX11000
 -rwxr-xr-x  1 remnux remnux    28 Oct  4  2025 BRCM_IP_TAG.txt
 -rw-rw-r--  1 remnux remnux 73825 Oct  4  2025 Eng_string_table
@@ -20,7 +20,7 @@ drwxrwxrwx 28 remnux remnux  4096 Oct  4  2025 ..
 -rw-rw-r--  1 remnux remnux 81037 Oct  4  2025 RU_string_table
 -rw-rw-r--  1 remnux remnux 77811 Oct  4  2025 SP_string_table
 -rw-rw-r--  1 remnux remnux 78295 Oct  4  2025 SV_string_table
-lrwxrwxrwx  1 remnux remnux     7 Oct 26 11:08 TZ -> /var/TZ
+lrwxrwxrwx  1 remnux remnux     7 Dec 27 15:02 TZ -> /var/TZ
 drwxrwxr-x  2 remnux remnux  4096 Oct  4  2025 adsl
 -r-xr-xr-x  1 remnux remnux   315 Oct  4  2025 airiq.cfg
 -rw-rw-r--  1 remnux remnux   499 Oct  3  2025 arl
@@ -34,12 +34,12 @@ drwxrwxr-x  2 remnux remnux  4096 Oct  4  2025 dhcp
 -rw-rw-r--  1 remnux remnux   185 Oct  3  2025 dhcp6c.conf.sample
 -rw-rw-r--  1 remnux remnux   256 Oct  3  2025 dhcp6s.conf.sample
 drwxr-xr-x  2 remnux remnux  4096 Oct  4  2025 dil
-lrwxrwxrwx  1 remnux remnux    13 Oct 26 11:08 dms.conf -> /var/dms.conf
+lrwxrwxrwx  1 remnux remnux    13 Dec 27 15:02 dms.conf -> /var/dms.conf
 -rwxrwxr-x  1 remnux remnux   489 Oct  3  2025 dyndscp.sh
 -rw-r--r--  1 remnux remnux  1317 Oct  3  2025 ethertypes
 -rw-rw-r--  1 remnux remnux    15 Oct  3  2025 filesystems
 -r-xr-xr-x  1 remnux remnux   219 Oct  4  2025 fstab
-lrwxrwxrwx  1 remnux remnux    20 Oct 26 11:08 gateway.conf -> /var/fyi/sys/gateway
+lrwxrwxrwx  1 remnux remnux    20 Dec 27 15:02 gateway.conf -> /var/fyi/sys/gateway
 -rwxr-xr-x  1 remnux remnux    41 Oct  4  2025 group
 -rwxrwxr-x  1 remnux remnux    20 Oct  4  2025 hosts
 -rwxrwxr-x  1 remnux remnux   291 Oct  3  2025 hp_wrapper.sh
@@ -51,39 +51,39 @@ drwxr-xr-x  2 remnux remnux  4096 Oct  4  2025 iproute2
 -rw-rw-r--  1 remnux remnux   586 Oct  3  2025 ipv6_start.sample
 -rwxr-xr-x  1 remnux remnux 23558 Oct  4  2025 large.ico
 -rwxr-xr-x  1 remnux remnux    52 Oct  4  2025 lld2d.conf
-lrwxrwxrwx  1 remnux remnux    14 Oct 26 11:08 localtime -> /var/localtime
+lrwxrwxrwx  1 remnux remnux    14 Dec 27 15:02 localtime -> /var/localtime
 -rwxrwxr-x  1 remnux remnux   139 Oct  3  2025 make_mmc_links.sh
 -rwxrwxr-x  1 remnux remnux  2269 Oct  3  2025 make_static_devnodes.sh
 -rw-rw-r--  1 remnux remnux   970 Oct  3  2025 mdev.conf
 -rwxrwxr-x  1 remnux remnux    20 Oct  3  2025 mdk
 -rwxrwxr-x  1 remnux remnux  3770 Oct  3  2025 mptcp.sh
-lrwxrwxrwx  1 remnux remnux     9 Oct 26 11:08 mtab -> /var/mtab
-lrwxrwxrwx  1 remnux remnux    15 Oct 26 11:08 ndppd.conf -> /tmp/ndppd.conf
+lrwxrwxrwx  1 remnux remnux     9 Dec 27 15:02 mtab -> /var/mtab
+lrwxrwxrwx  1 remnux remnux    15 Dec 27 15:02 ndppd.conf -> /tmp/ndppd.conf
 drwxrwxr-x  2 remnux remnux  4096 Oct  4  2025 openssl
 -rw-rw-r--  1 remnux remnux  5354 Oct  3  2025 openssl.cnf
-lrwxrwxrwx  1 remnux remnux    27 Oct 26 11:08 passwd -> ../tmp/samba/private/passwd
+lrwxrwxrwx  1 remnux remnux    27 Dec 27 15:02 passwd -> ../tmp/samba/private/passwd
 drwxrwxr-x  7 remnux remnux  4096 Oct  3  2025 ppp
-lrwxrwxrwx  1 remnux remnux    15 Oct 26 11:08 pppmsg -> /var/ppp/pppmsg
+lrwxrwxrwx  1 remnux remnux    15 Dec 27 15:02 pppmsg -> /var/ppp/pppmsg
 -rwxrwxr-x  1 remnux remnux   279 Oct  3  2025 profile
 -rw-rw-r--  1 remnux remnux  1871 Oct  3  2025 radvd.conf.sample
 drwxrwxr-x  2 remnux remnux  4096 Oct  4  2025 rc3.d
 -rwxr-xr-x  1 remnux remnux   303 Oct  4  2025 rdpa_init.sh
 -rwxrwxr-x  1 remnux remnux  1369 Oct  3  2025 redsocks.sh
-lrwxrwxrwx  1 remnux remnux    16 Oct 26 11:08 resolv.conf -> /tmp/resolv.conf
-lrwxrwxrwx  1 remnux remnux    10 Oct 26 11:08 samba -> /var/samba
+lrwxrwxrwx  1 remnux remnux    16 Dec 27 15:02 resolv.conf -> /tmp/resolv.conf
+lrwxrwxrwx  1 remnux remnux    10 Dec 27 15:02 samba -> /var/samba
 -rwxrwxr-x  1 remnux remnux  5685 Oct  3  2025 services
-lrwxrwxrwx  1 remnux remnux    18 Oct 26 11:08 shadow -> /tmp/config/shadow
+lrwxrwxrwx  1 remnux remnux    18 Dec 27 15:02 shadow -> /tmp/config/shadow
 -rwxr-xr-x  1 remnux remnux 23558 Oct  4  2025 small.ico
 drwxrwxr-x  2 remnux remnux  4096 Oct  3  2025 snmp
 -rw-rw-r--  1 remnux remnux   555 Oct  3  2025 soft_bridge
 drwxrwxr-x  2 remnux remnux  4096 Oct  3  2025 ssl
 -rwxr-xr-x  1 remnux remnux  1866 Oct  4  2025 start_crond.sh
-lrwxrwxrwx  1 remnux remnux    11 Oct 26 11:08 sysmsg -> /var/sysmsg
+lrwxrwxrwx  1 remnux remnux    11 Dec 27 15:02 sysmsg -> /var/sysmsg
 -rw-rw-r--  1 remnux remnux 63025 Oct  3  2025 test_sig.trf
-lrwxrwxrwx  1 remnux remnux    13 Oct 26 11:08 timezone -> /var/timezone
+lrwxrwxrwx  1 remnux remnux    13 Dec 27 15:02 timezone -> /var/timezone
 drwxr-xr-x  2 remnux remnux  4096 Oct  4  2025 udev
-lrwxrwxrwx  1 remnux remnux    23 Oct 26 11:08 udhcpd.conf -> /var/udhcpd/udhcpd.conf
-lrwxrwxrwx  1 remnux remnux    25 Oct 26 11:08 udhcpd.leases -> /var/udhcpd/udhcpd.leases
+lrwxrwxrwx  1 remnux remnux    23 Dec 27 15:02 udhcpd.conf -> /var/udhcpd/udhcpd.conf
+lrwxrwxrwx  1 remnux remnux    25 Dec 27 15:02 udhcpd.leases -> /var/udhcpd/udhcpd.leases
 -rw-rw-r--  1 remnux remnux    31 Oct  3  2025 version.txt
 -rw-rw-r--  1 remnux remnux   273 Oct  3  2025 vlan
 drwxrwxr-x  3 remnux remnux  4096 Oct  4  2025 wlan
@@ -332,58 +332,58 @@ tproxy		8081/udp			# Transparent Proxy
 [00;32mls -al squashfs-root/proc/:[00m
 total 8
 drwxrwxr-x  2 remnux remnux 4096 Oct  4  2025 .
-drwxrwxrwx 28 remnux remnux 4096 Oct  4  2025 ..
+drwxrwxrwx 28 remnux remnux 4096 Jan  1 07:11 ..
 
 [00;32mls -al squashfs-root/home/:[00m
 total 12
 drwxrwxr-x  3 remnux remnux 4096 Oct  4  2025 .
-drwxrwxrwx 28 remnux remnux 4096 Oct  4  2025 ..
+drwxrwxrwx 28 remnux remnux 4096 Jan  1 07:11 ..
 drwxrwxr-x  3 remnux remnux 4096 Oct  4  2025 paul
 
 [00;32mls -al squashfs-root/bin/:[00m
 total 7068
 drwxr-xr-x  2 remnux remnux    4096 Oct  4  2025 .
-drwxrwxrwx 28 remnux remnux    4096 Oct  4  2025 ..
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 ash -> busybox
+drwxrwxrwx 28 remnux remnux    4096 Jan  1 07:11 ..
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 ash -> busybox
 -rwxr-xr-x  1 remnux remnux    9728 Oct  4  2025 bcm_boot_launcher
 -rwxr-xr-x  1 remnux remnux    9668 Oct  4  2025 bcm_bootstate
 -rwxr-xr-x  1 remnux remnux    5608 Oct  4  2025 bcm_flasher
--rwxr-xr-x  1 remnux remnux   10084 Oct  4  2025 bcmmcastctl
+-rwxr-xr-x  1 remnux remnux   10084 Oct 26 11:08 bcmmcastctl
 -rwxr-xr-x  1 remnux remnux    9756 Oct  4  2025 bcmmserver
 -rwxr-xr-x  1 remnux remnux   13904 Oct  4  2025 bdmf_shell
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 blog -> blogctl
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 blog -> blogctl
 -rwxr-xr-x  1 remnux remnux   10032 Oct  4  2025 blogctl
-lrwxrwxrwx  1 remnux remnux      11 Oct 26 11:08 bmc -> bcmmcastctl
-lrwxrwxrwx  1 remnux remnux       6 Oct 26 11:08 bpm -> bpmctl
+lrwxrwxrwx  1 remnux remnux      11 Dec 27 15:02 bmc -> bcmmcastctl
+lrwxrwxrwx  1 remnux remnux       6 Dec 27 15:02 bpm -> bpmctl
 -rwxr-xr-x  1 remnux remnux   10116 Oct  4  2025 bpmctl
 -rwxr-xr-x  1 remnux remnux   26172 Oct  4  2025 brctl
 -rwxr-xr-x  1 remnux remnux      56 Oct  4  2025 bs
 -rwxr-xr-x  1 remnux remnux      53 Oct  4  2025 bsi
--rwxr-xr-x  1 remnux remnux  379604 Oct  4  2025 busybox
+-rwxr-xr-x  1 remnux remnux  379604 Oct 26 11:08 busybox
 -rwxr-xr-x  1 remnux remnux    5258 Oct  4  2025 c_rehash
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 cat -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 cat -> busybox
 -rwxr-xr-x  1 remnux remnux   13896 Oct  4  2025 ceventc
 -rwxr-xr-x  1 remnux remnux   39468 Oct  4  2025 ceventd
 -rwxrwxr-x  1 remnux remnux    3245 Oct  4  2025 change_cloud_server.sh
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 chmod -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 chmod -> busybox
 -rwxrwxr-x  1 remnux remnux   51100 Oct  4  2025 circled
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 cp -> busybox
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 date -> busybox
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 dd -> busybox
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 df -> busybox
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 dmesg -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 cp -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 date -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 dd -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 df -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 dmesg -> busybox
 -rwxr-xr-x  1 remnux remnux    5584 Oct  4  2025 dnsspoof
 -rwxrwxr-x  1 remnux remnux    5544 Oct  4  2025 doc_loadbios
 -rwxr-xr-x  1 remnux remnux   17888 Oct  4  2025 dry
 -rwxrwxr-x  1 remnux remnux   50996 Oct  4  2025 eapd
 -rwxr-xr-x  1 remnux remnux   10136 Oct  3  2025 ebtables
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 echo -> busybox
--rwxr-xr-x  1 remnux remnux   22016 Oct  4  2025 ethctl
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 echo -> busybox
+-rwxr-xr-x  1 remnux remnux   22016 Oct 26 11:08 ethctl
 -rwxr-xr-x  1 remnux remnux   76652 Oct  4  2025 ethswctl
 -rwxr-xr-x  1 remnux remnux  264608 Oct  4  2025 ethtool
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 false -> busybox
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 fatattr -> busybox
-lrwxrwxrwx  1 remnux remnux       5 Oct 26 11:08 fc -> fcctl
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 false -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 fatattr -> busybox
+lrwxrwxrwx  1 remnux remnux       5 Dec 27 15:02 fc -> fcctl
 -rwxr-xr-x  1 remnux remnux   22820 Oct  4  2025 fcctl
 -rwxrwxr-x  1 remnux remnux   26140 Oct  4  2025 flash_erase
 -rwxrwxr-x  1 remnux remnux    5516 Oct  4  2025 flash_otp_dump
@@ -391,86 +391,86 @@ lrwxrwxrwx  1 remnux remnux       5 Oct 26 11:08 fc -> fcctl
 -rwxrwxr-x  1 remnux remnux    9692 Oct  4  2025 flashcp
 -rwxrwxr-x  1 remnux remnux    9660 Oct  4  2025 ftl_format
 -rwxrwxr-x  1 remnux remnux   99464 Oct  4  2025 gbsd
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 grep -> busybox
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 gunzip -> busybox
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 gzip -> busybox
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 hostname -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 grep -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 gunzip -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 gzip -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 hostname -> busybox
 -rwxr-xr-x  1 remnux remnux 1117136 Oct  4  2025 hspotap
 -rwxr-xr-x  1 remnux remnux   42792 Oct  4  2025 iostat
 -rwxr-xr-x  1 remnux remnux  334816 Oct  3  2025 ip
-lrwxrwxrwx  1 remnux remnux      13 Oct 26 11:08 ip6tables -> xtables-multi
-lrwxrwxrwx  1 remnux remnux      13 Oct 26 11:08 ip6tables-restore -> xtables-multi
-lrwxrwxrwx  1 remnux remnux      13 Oct 26 11:08 ip6tables-save -> xtables-multi
+lrwxrwxrwx  1 remnux remnux      13 Dec 27 15:02 ip6tables -> xtables-multi
+lrwxrwxrwx  1 remnux remnux      13 Dec 27 15:02 ip6tables-restore -> xtables-multi
+lrwxrwxrwx  1 remnux remnux      13 Dec 27 15:02 ip6tables-save -> xtables-multi
 -rwxrwxr-x  1 remnux remnux  136404 Oct  4  2025 ipset
-lrwxrwxrwx  1 remnux remnux      13 Oct 26 11:08 iptables -> xtables-multi
-lrwxrwxrwx  1 remnux remnux      13 Oct 26 11:08 iptables-restore -> xtables-multi
-lrwxrwxrwx  1 remnux remnux      13 Oct 26 11:08 iptables-save -> xtables-multi
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 kill -> busybox
+lrwxrwxrwx  1 remnux remnux      13 Dec 27 15:02 iptables -> xtables-multi
+lrwxrwxrwx  1 remnux remnux      13 Dec 27 15:02 iptables-restore -> xtables-multi
+lrwxrwxrwx  1 remnux remnux      13 Dec 27 15:02 iptables-save -> xtables-multi
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 kill -> busybox
 -rwxr-xr-x  1 remnux remnux   17944 Oct  4  2025 libnetlink_app
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 linux32 -> busybox
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 linux64 -> busybox
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 ln -> busybox
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 login -> busybox
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 ls -> busybox
-lrwxrwxrwx  1 remnux remnux       6 Oct 26 11:08 mcp -> mcpctl
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 linux32 -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 linux64 -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 ln -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 login -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 ls -> busybox
+lrwxrwxrwx  1 remnux remnux       6 Dec 27 15:02 mcp -> mcpctl
 -rwxr-xr-x  1 remnux remnux    9832 Oct  4  2025 mcpctl
 -rwxr-xr-x  1 remnux remnux   84320 Oct  4  2025 mcpd
 -rwxr-xr-x  1 remnux remnux    9736 Oct  4  2025 mdkshell
 -rwxr-xr-x  1 remnux remnux    5640 Oct  4  2025 memaccess
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 mkdir -> busybox
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 mknod -> busybox
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 more -> busybox
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 mount -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 mkdir -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 mknod -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 more -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 mount -> busybox
 -rwxr-xr-x  1 remnux remnux   42792 Oct  4  2025 mpstat
 -rwxrwxr-x  1 remnux remnux    9652 Oct  4  2025 mtd_debug
 -rwxrwxr-x  1 remnux remnux   30172 Oct  4  2025 mtdinfo
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 mv -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 mv -> busybox
 -rwxrwxr-x  1 remnux remnux   26148 Oct  4  2025 nanddump
 -rwxrwxr-x  1 remnux remnux    9648 Oct  4  2025 nandtest
 -rwxrwxr-x  1 remnux remnux   30240 Oct  4  2025 nandwrite
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 netstat -> busybox
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 nice -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 netstat -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 nice -> busybox
 -rwxr-xr-x  1 remnux remnux   14244 Oct  4  2025 nvram
 -rwxr-xr-x  1 remnux remnux  531408 Oct  4  2025 openssl
 -rwxr-xr-x  1 remnux remnux    2441 Oct  4  2025 pcre-config
 -rwxr-xr-x  1 remnux remnux   27352 Oct  4  2025 pcregrep
 -rwxr-xr-x  1 remnux remnux   50824 Oct  4  2025 pcretest
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 pidof -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 pidof -> busybox
 -rwxr-xr-x  1 remnux remnux   46932 Oct  4  2025 pidstat
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 ping -> busybox
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 ping6 -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 ping -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 ping6 -> busybox
 -rwxr-xr-x  1 remnux remnux    1012 Oct  4  2025 pinmux
 -rwxr-xr-x  1 remnux remnux  213080 Oct  4  2025 pppd_245
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 printenv -> busybox
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 ps -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 printenv -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 ps -> busybox
 -rwxr-xr-x  1 remnux remnux    9752 Oct  4  2025 psictl
-lrwxrwxrwx  1 remnux remnux      13 Oct 26 11:08 pspctl -> scratchpadctl
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 pwd -> busybox
-lrwxrwxrwx  1 remnux remnux       6 Oct 26 11:08 pwr -> pwrctl
+lrwxrwxrwx  1 remnux remnux      13 Dec 27 15:02 pspctl -> scratchpadctl
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 pwd -> busybox
+lrwxrwxrwx  1 remnux remnux       6 Dec 27 15:02 pwr -> pwrctl
 -rwxr-xr-x  1 remnux remnux   11544 Oct  4  2025 pwrctl
 -rwxr-xr-x  1 remnux remnux    7092 Oct  4  2025 rawSocketTest
 -rwxr-xr-x  1 remnux remnux   14244 Oct  4  2025 readycloud_nvram
 -rwxr-xr-x  1 remnux remnux  104512 Oct  4  2025 ripd
 -rwxr-xr-x  1 remnux remnux   82680 Oct  4  2025 ripngd
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 rm -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 rm -> busybox
 -rwxr-xr-x  1 remnux remnux     585 Oct  4  2025 runner
 -rwxr-xr-x  1 remnux remnux    9672 Oct  4  2025 scratchpadctl
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 sed -> busybox
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 sh -> busybox
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 sleep -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 sed -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 sh -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 sleep -> busybox
 -rwxr-xr-x  1 remnux remnux     460 Oct  3  2025 spu_blog_enable
 -rwxr-xr-x  1 remnux remnux  694268 Oct  4  2025 sqlite3
 -rwxrwxr-x  1 remnux remnux    3618 Oct  4  2025 startcircle
 -rwxr-xr-x  1 remnux remnux   18320 Oct  4  2025 stress
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 stty -> busybox
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 su -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 stty -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 su -> busybox
 -rwxr-xr-x  1 remnux remnux  126512 Oct  4  2025 swmdk
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 sync -> busybox
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 tar -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 sync -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 tar -> busybox
 -rwxr-xr-x  1 remnux remnux  296008 Oct  3  2025 tc
 -rwxr-xr-x  1 remnux remnux   36452 Oct  4  2025 tmctl
 -rwxr-xr-x  1 remnux remnux   57032 Oct  4  2025 tmsctl
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 true -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 true -> busybox
 -rwxrwxr-x  1 remnux remnux   22036 Oct  4  2025 ubiattach
 -rwxrwxr-x  1 remnux remnux    9624 Oct  4  2025 ubicrc32
 -rwxrwxr-x  1 remnux remnux   13828 Oct  4  2025 ubidetach
@@ -481,15 +481,15 @@ lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 true -> busybox
 -rwxrwxr-x  1 remnux remnux   17932 Oct  4  2025 ubirmvol
 -rwxrwxr-x  1 remnux remnux   17960 Oct  4  2025 ubirsvol
 -rwxrwxr-x  1 remnux remnux   17876 Oct  4  2025 ubiupdatevol
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 umount -> busybox
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 uname -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 umount -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 uname -> busybox
 -rwxr-xr-x  1 remnux remnux   22068 Oct  4  2025 urlfilterd
-lrwxrwxrwx  1 remnux remnux       7 Oct 26 11:08 vi -> busybox
+lrwxrwxrwx  1 remnux remnux       7 Dec 27 15:02 vi -> busybox
 -rwxr-xr-x  1 remnux remnux   30420 Oct  4  2025 vlanctl
 -rwxr-xr-x  1 remnux remnux    9756 Oct  4  2025 vpmstats
 -rwxr-xr-x  1 remnux remnux    9748 Oct  4  2025 wdtctl
 -rwxr-xr-x  1 remnux remnux  388332 Oct  4  2025 wget
-lrwxrwxrwx  1 remnux remnux       9 Oct 26 11:08 wget-device -> /bin/wget
+lrwxrwxrwx  1 remnux remnux       9 Dec 27 15:02 wget-device -> /bin/wget
 -rwxr-xr-x  1 remnux remnux  215880 Oct  4  2025 wps_monitor
 -rwxr-xr-x  1 remnux remnux  342948 Oct  4  2025 xtables-multi
 -rwxr-xr-x  1 remnux remnux  293148 Oct  4  2025 zebra
@@ -527,6 +527,7 @@ squashfs-root/opt/xagent/certs/server2.crt
 [00;33m### SSH RELATED FILES ####################################[00m
 
 [00;33m### CONFIG RELATED FILES #################################[00m
+squashfs-root/usr/sbin/netgear.config
 squashfs-root/usr/local/samba/lib/smb.conf
 squashfs-root/usr/minidlna.conf
 squashfs-root/usr/etc/bftpd.conf
@@ -1299,6 +1300,25 @@ squashfs-root/www/jquery-ui.js:exec
 squashfs-root/www/jquery.js:exec
 squashfs-root/www/script/highcharts.js:exec
 squashfs-root/www/script/jquery.min.js:exec
+squashfs-root/include/openssl/bn.h:assert
+squashfs-root/include/pcre_scanner.h:assert
+squashfs-root/include/pcrecpp.h:assert
+squashfs-root/share/doc/pcre/html/pcrecompat.html:assert
+squashfs-root/share/doc/pcre/html/pcrecpp.html:assert
+squashfs-root/share/doc/pcre/html/pcrepattern.html:assert
+squashfs-root/share/doc/pcre/html/pcresyntax.html:assert
+squashfs-root/share/doc/pcre/pcre.txt:assert
+squashfs-root/share/man/man3/pcrecompat.3:assert
+squashfs-root/share/man/man3/pcrecpp.3:assert
+squashfs-root/share/man/man3/pcrepattern.3:assert
+squashfs-root/share/man/man3/pcresyntax.3:assert
+squashfs-root/usr/local/share/doc/openvpn/Changes.rst:ASSERT
+squashfs-root/www/jquery-1.11.2.js:assert
+squashfs-root/www/jquery-ui.js:assert
+squashfs-root/share/doc/pcre/ChangeLog:fopen
+squashfs-root/bin/c_rehash:unlink
+squashfs-root/www/Nighthawk_App_files/all.css:unlink
+squashfs-root/www/fonts/fontawesome-webfont.svg:unlink
 squashfs-root/bin/c_rehash:eval
 squashfs-root/etc/init.d/pm.sh:eval
 squashfs-root/opt/rcagent/scripts/comm.sh:eval
@@ -3421,21 +3441,24 @@ squashfs-root/lib64/libc.so.6:getwd
 squashfs-root/bin/ubiformat:scanf
 
 [00;33m### IMPORTANT BINARIES ###################################[00m
-lrwxrwxrwx 1 remnux remnux 17 Oct 26 11:08 squashfs-root/usr/bin/tftp -> ../../bin/busybox
--rwxr-xr-x 1 remnux remnux 379604 Oct  4  2025 squashfs-root/bin/busybox
-lrwxrwxrwx 1 remnux remnux 17 Oct 26 11:08 squashfs-root/usr/bin/telnet -> ../../bin/busybox
-lrwxrwxrwx 1 remnux remnux 17 Oct 26 11:08 squashfs-root/usr/sbin/telnetd -> ../../bin/busybox
+lrwxrwxrwx 1 remnux remnux 17 Dec 27 15:02 squashfs-root/usr/bin/tftp -> ../../bin/busybox
+-rwxr-xr-x 1 remnux remnux 379604 Oct 26 11:08 squashfs-root/bin/busybox
+lrwxrwxrwx 1 remnux remnux 17 Dec 27 15:02 squashfs-root/usr/bin/telnet -> ../../bin/busybox
+lrwxrwxrwx 1 remnux remnux 17 Dec 27 15:02 squashfs-root/usr/sbin/telnetd -> ../../bin/busybox
 -rwxr-xr-x 1 remnux remnux 531408 Oct  4  2025 squashfs-root/bin/openssl
-lrwxrwxrwx 1 remnux remnux 17 Oct 26 11:08 squashfs-root/usr/bin/ftpget -> ../../bin/busybox
+lrwxrwxrwx 1 remnux remnux 17 Dec 27 15:02 squashfs-root/usr/bin/ftpget -> ../../bin/busybox
 -rwxr-xr-x 1 remnux remnux 476556 Oct  4  2025 squashfs-root/usr/sbin/upnpd
-lrwxrwxrwx 1 remnux remnux 12 Oct 26 11:08 squashfs-root/sbin/firewall -> acos_service
--rwxr-xr-x 1 remnux remnux 203068 Oct  4  2025 squashfs-root/sbin/acos_service
+lrwxrwxrwx 1 remnux remnux 12 Dec 27 15:02 squashfs-root/sbin/firewall -> acos_service
+-rwxr-xr-x 1 remnux remnux 18080 Oct  4  2025 squashfs-root/usr/sbin/acos_wpsd
+-rwxr-xr-x 1 remnux remnux 203068 Oct 26 11:08 squashfs-root/sbin/acos_service
 -rwxrwxr-x 1 remnux remnux 1125032 Oct  4  2025 squashfs-root/usr/sbin/wpa_supplicant
 
 squashfs-root/bin/busybox: ELF 32-bit LSB executable, ARM, EABI5 version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux.so.3, for GNU/Linux 4.1.0, stripped
 Partial RELRO   No canary found   NX enabled    No PIE          No RPATH   No RUNPATH   squashfs-root/bin/busybox
 squashfs-root/usr/sbin/upnpd: ELF 32-bit LSB executable, ARM, EABI5 version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux.so.3, for GNU/Linux 4.1.0, stripped
 Partial RELRO   No canary found   NX enabled    No PIE          No RPATH   No RUNPATH   squashfs-root/usr/sbin/upnpd
+squashfs-root/usr/sbin/acos_wpsd: ELF 32-bit LSB executable, ARM, EABI5 version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux.so.3, for GNU/Linux 4.1.0, stripped
+Partial RELRO   No canary found   NX enabled    No PIE          No RPATH   No RUNPATH   squashfs-root/usr/sbin/acos_wpsd
 squashfs-root/sbin/acos_service: ELF 32-bit LSB executable, ARM, EABI5 version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux.so.3, for GNU/Linux 4.1.0, stripped
 Partial RELRO   No canary found   NX enabled    No PIE          No RPATH   No RUNPATH   squashfs-root/sbin/acos_service
 squashfs-root/usr/sbin/wpa_supplicant: ELF 32-bit LSB executable, ARM, EABI5 version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux.so.3, for GNU/Linux 4.1.0, with debug_info, not stripped
