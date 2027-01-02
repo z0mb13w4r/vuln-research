@@ -11,6 +11,12 @@ checksec-ng.sh --file usr/sbin/hostapd
 ![checksec-ng.sh](IMAGE-02.png)
 
 ```bash
+strings usr/sbin/hostapd | grep -E 'hostapd v[0-9]+\.[0-9]+'
+```
+
+![strings](IMAGE-06.png)
+
+```bash
 readelf-ng -h usr/sbin/hostapd
 ```
 
